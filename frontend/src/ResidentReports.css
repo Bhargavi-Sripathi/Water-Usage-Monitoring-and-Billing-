@@ -1,0 +1,1744 @@
+.resident-reports-page {
+    padding: 28px;
+    background: #f5f8fc;
+    min-height: calc(100vh - 70px);
+    color: #172b4d;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.resident-reports-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 25px;
+    margin-bottom: 25px;
+}
+
+.resident-reports-eyebrow {
+    display: block;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 1.4px;
+    color: #1683c5;
+    margin-bottom: 6px;
+}
+
+.resident-reports-header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 750;
+    color: #152a46;
+}
+
+.resident-reports-header p {
+    margin: 7px 0 0;
+    color: #718096;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   DOWNLOAD
+========================================================= */
+
+.resident-report-download {
+    border: none;
+    background: #087f95;
+    color: white;
+    padding: 12px 18px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 700;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    white-space: nowrap;
+    box-shadow: 0 4px 12px rgba(8, 127, 149, 0.16);
+    transition: 0.2s ease;
+}
+
+.resident-report-download:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 7px 16px rgba(8, 127, 149, 0.22);
+}
+
+.resident-report-download span {
+    font-size: 17px;
+}
+
+
+/* =========================================================
+   SUMMARY CARDS
+========================================================= */
+
+.resident-report-summary-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.resident-report-summary-card {
+    background: white;
+    border: 1px solid #e4eaf2;
+    border-radius: 12px;
+    padding: 18px;
+    display: flex;
+    gap: 13px;
+    align-items: flex-start;
+    box-shadow: 0 3px 12px rgba(30, 55, 90, 0.04);
+}
+
+.resident-report-summary-icon {
+    width: 42px;
+    height: 42px;
+    min-width: 42px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.resident-report-summary-icon.blue {
+    background: #e4f3ff;
+    color: #1676bd;
+}
+
+.resident-report-summary-icon.purple {
+    background: #eee9ff;
+    color: #7157c8;
+}
+
+.resident-report-summary-icon.green {
+    background: #e6f7ed;
+    color: #25844c;
+}
+
+.resident-report-summary-icon.orange {
+    background: #fff1dd;
+    color: #d98519;
+}
+
+.resident-report-summary-card span {
+    display: block;
+    color: #7a8799;
+    font-size: 12px;
+    margin-bottom: 5px;
+}
+
+.resident-report-summary-card strong {
+    display: block;
+    color: #172b4d;
+    font-size: 22px;
+    line-height: 1.2;
+}
+
+.resident-report-summary-card small {
+    display: block;
+    margin-top: 5px;
+    color: #8a96a7;
+    font-size: 11px;
+}
+
+.green-text {
+    color: #25844c !important;
+}
+
+.orange-text {
+    color: #d27b12 !important;
+}
+
+
+/* =========================================================
+   SCORE
+========================================================= */
+
+.resident-report-score-card {
+    background: linear-gradient(
+            100deg,
+            #e8f6ff,
+            #f4fbff
+    );
+    border: 1px solid #cfe8f7;
+    border-radius: 14px;
+    padding: 20px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 20px;
+}
+
+.resident-report-score-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.resident-report-score-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 12px;
+    background: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #1683c5;
+    font-size: 22px;
+    box-shadow: 0 4px 12px rgba(20, 100, 150, 0.08);
+}
+
+.resident-report-score-left span {
+    color: #1683c5;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.resident-report-score-left h2 {
+    margin: 4px 0;
+    font-size: 18px;
+}
+
+.resident-report-score-left p {
+    margin: 0;
+    color: #708095;
+    font-size: 12px;
+}
+
+.resident-report-score {
+    display: flex;
+    align-items: baseline;
+}
+
+.resident-report-score strong {
+    font-size: 34px;
+    color: #1876b4;
+}
+
+.resident-report-score span {
+    color: #789;
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   TABS
+========================================================= */
+
+.resident-report-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 18px;
+    overflow-x: auto;
+    padding-bottom: 3px;
+}
+
+.resident-report-tabs button {
+    border: 1px solid #dce4ed;
+    background: white;
+    color: #66758a;
+    padding: 10px 14px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 650;
+    white-space: nowrap;
+    cursor: pointer;
+}
+
+.resident-report-tabs button:hover {
+    background: #f4f9fd;
+}
+
+.resident-report-tabs button.active {
+    background: #e8f4ff;
+    color: #1479b9;
+    border-color: #a8d8f5;
+}
+
+
+/* =========================================================
+   MAIN GRID
+========================================================= */
+
+.resident-report-main-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 18px;
+}
+
+.resident-report-panel {
+    background: white;
+    border: 1px solid #e2e8f0;
+    border-radius: 13px;
+    padding: 20px;
+    box-shadow: 0 3px 12px rgba(30, 55, 90, 0.04);
+}
+
+.resident-report-panel.full {
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.resident-report-panel-header {
+    margin-bottom: 18px;
+}
+
+.resident-report-panel-header h2 {
+    margin: 0;
+    font-size: 16px;
+    color: #1b304c;
+}
+
+.resident-report-panel-header p {
+    margin: 5px 0 0;
+    color: #8290a2;
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   BENCHMARK
+========================================================= */
+
+.benchmark-chart {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.benchmark-row {
+    display: grid;
+    grid-template-columns: 125px 1fr 75px;
+    align-items: center;
+    gap: 10px;
+}
+
+.benchmark-row > span {
+    font-size: 12px;
+    color: #66758a;
+}
+
+.benchmark-row strong {
+    font-size: 12px;
+    text-align: right;
+}
+
+.benchmark-track {
+    height: 17px;
+    background: #edf2f6;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.benchmark-bar {
+    height: 100%;
+    border-radius: 20px;
+}
+
+.benchmark-bar.resident {
+    background: #1789c7;
+}
+
+.benchmark-bar.average {
+    background: #8c9bb0;
+}
+
+.benchmark-bar.target {
+    background: #25ae77;
+}
+
+.resident-report-insight {
+    margin-top: 22px;
+    padding: 13px 15px;
+    background: #f4f7f8;
+    border-radius: 8px;
+    display: flex;
+    gap: 10px;
+    color: #b55d3f;
+    font-size: 12px;
+}
+
+.resident-report-insight span {
+    font-weight: 800;
+}
+
+/* =========================================================
+   MINI CONSUMPTION CHART
+========================================================= */
+
+.mini-consumption-chart-scroll {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 6px;
+}
+
+.mini-consumption-chart {
+    height: 230px;
+    display: flex;
+    align-items: stretch;
+    gap: 18px;
+    border-bottom: 1px solid #dfe6ed;
+    padding: 15px 8px 0;
+
+    /*
+     * Six bars are visible at a time.
+     * Each month keeps the same fixed width.
+     * Additional months extend horizontally
+     * and can be viewed using horizontal scroll.
+     */
+    min-width: 600px;
+}
+
+.mini-chart-column {
+    flex: 0 0 72px;
+    width: 72px;
+    min-width: 72px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.mini-chart-value {
+    height: 20px;
+    font-size: 10px;
+    color: #708095;
+    white-space: nowrap;
+}
+
+.mini-chart-bar-wrapper {
+    width: 100%;
+    height: 170px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.mini-chart-bar {
+    width: 28px;
+    min-height: 3px;
+    background: #1789c7;
+    border-radius: 5px 5px 0 0;
+}
+
+.mini-chart-column > span {
+    margin-top: 8px;
+    color: #7c8999;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   SLABS
+========================================================= */
+
+.slab-grid {
+    display: grid;
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.slab-card {
+    border: 1px solid #e2e8ef;
+    border-radius: 10px;
+    padding: 17px;
+    background: #fbfcfd;
+}
+
+.slab-card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.slab-card-top span {
+    font-weight: 750;
+    color: #1c324d;
+}
+
+.slab-card-top strong {
+    font-size: 11px;
+    color: #738196;
+}
+
+.slab-progress {
+    height: 9px;
+    margin: 18px 0;
+    background: #e9eef3;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.slab-progress div {
+    height: 100%;
+    background: #1789c7;
+    border-radius: 20px;
+}
+
+.slab-card-bottom {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #78869a;
+}
+
+.slab-card-bottom strong {
+    color: #263b55;
+}
+
+
+/* =========================================================
+   DAILY TELEMETRY
+========================================================= */
+
+.daily-chart {
+    height: 300px;
+    display: flex;
+    gap: 8px;
+    align-items: stretch;
+    border-bottom: 1px solid #dfe6ed;
+    padding: 10px 5px 0;
+}
+
+.daily-column {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.daily-value {
+    font-size: 9px;
+    color: #6f7e92;
+    height: 20px;
+}
+
+.daily-bar-area {
+    height: 245px;
+    width: 100%;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.daily-bar {
+    width: 65%;
+    max-width: 32px;
+    background: #1789c7;
+    border-radius: 5px 5px 0 0;
+}
+
+.daily-bar.outlier {
+    background: #e28a3b;
+}
+
+.daily-column > span {
+    font-size: 10px;
+    color: #7d8999;
+    margin-top: 8px;
+}
+
+.outlier-note {
+    display: flex;
+    gap: 12px;
+    background: #fff7ed;
+    border: 1px solid #f5dfc2;
+    padding: 14px;
+    border-radius: 9px;
+    margin-top: 18px;
+}
+
+.outlier-note > span {
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background: #f2a354;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+}
+
+.outlier-note strong {
+    display: block;
+    color: #9a5b20;
+    font-size: 12px;
+}
+
+.outlier-note p {
+    margin: 4px 0 0;
+    color: #8b7b67;
+    font-size: 11px;
+}
+
+/* =========================================================
+   BILLING HISTORY
+========================================================= */
+
+.resident-billing-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    border: 1px solid #e5ebf1;
+    border-radius: 10px;
+}
+
+
+.resident-billing-table {
+    width: 100%;
+    min-width: 760px;
+    border-collapse: collapse;
+}
+
+
+.resident-billing-table th {
+    background: #f7f9fb;
+    color: #748297;
+    font-size: 11px;
+    font-weight: 750;
+    text-align: left;
+    padding: 13px 14px;
+    border-bottom: 1px solid #e4e9ef;
+    white-space: nowrap;
+}
+
+
+.resident-billing-table td {
+    padding: 15px 14px;
+    border-bottom: 1px solid #edf1f5;
+    font-size: 12px;
+    color: #58677b;
+    white-space: nowrap;
+}
+
+
+.resident-billing-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+.resident-billing-table tbody tr:hover {
+    background: #f9fbfd;
+}
+
+
+.resident-billing-table td strong {
+    color: #263b55;
+}
+
+
+/* =========================================================
+   BILLING STATUS
+========================================================= */
+
+.resident-report-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px 10px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 750;
+    white-space: nowrap;
+}
+
+
+.resident-report-status.settled {
+    background: #e5f6eb;
+    color: #25844c;
+}
+
+
+.resident-report-status.unpaid {
+    background: #fff0e8;
+    color: #bd623c;
+}
+
+
+
+
+/* =========================================================
+   MONTHLY CONSUMPTION
+========================================================= */
+
+.monthly-consumption-selector {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 22px;
+    padding: 14px 16px;
+    background: #f7f9fb;
+    border: 1px solid #e5ebf1;
+    border-radius: 10px;
+    margin-right: 4px;
+}
+
+.monthly-consumption-selector label {
+    color: #53647a;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.monthly-consumption-selector select {
+    min-width: 180px;
+    padding: 9px 12px;
+    border: 1px solid #d6e0e9;
+    border-radius: 7px;
+    background: white;
+    color: #263b55;
+    font-size: 12px;
+    font-weight: 600;
+    outline: none;
+    cursor: pointer;
+    margin-left: 750px;
+}
+
+.monthly-consumption-selector select:focus {
+    border-color: #8fc9e8;
+}
+
+.monthly-report-download {
+    margin-left: 4px;
+    white-space: nowrap;
+}
+
+/* =========================================================
+   MONTHLY SUMMARY
+========================================================= */
+
+.monthly-consumption-summary {
+    display: grid;
+    grid-template-columns:
+        repeat(3, minmax(0, 1fr));
+    gap: 14px;
+    margin-bottom: 25px;
+}
+
+.monthly-consumption-card {
+    padding: 17px;
+    background: #fbfcfd;
+    border: 1px solid #e3e9ef;
+    border-radius: 10px;
+}
+
+.monthly-consumption-card span {
+    display: block;
+    color: #7a8799;
+    font-size: 11px;
+    margin-bottom: 7px;
+}
+
+.monthly-consumption-card strong {
+    display: block;
+    color: #1b304c;
+    font-size: 22px;
+    line-height: 1.2;
+}
+
+.monthly-consumption-card small {
+    display: block;
+    margin-top: 5px;
+    color: #8a96a7;
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   MONTHLY CHART SECTION
+========================================================= */
+
+.monthly-consumption-chart-section {
+    padding-top: 22px;
+    border-top: 1px solid #e8edf2;
+}
+
+.monthly-consumption-chart-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 18px;
+}
+
+.monthly-consumption-chart-header h3 {
+    margin: 0;
+    color: #1b304c;
+    font-size: 15px;
+}
+
+.monthly-consumption-chart-header p {
+    margin: 5px 0 0;
+    color: #8290a2;
+    font-size: 11px;
+}
+
+.monthly-consumption-chart-header > span {
+    color: #78879a;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   MONTHLY BAR GRAPH
+========================================================= */
+
+.monthly-consumption-bars {
+    height: 330px;
+    display: flex;
+    align-items: stretch;
+    justify-content: center;
+    gap: 55px;
+    padding: 15px 25px 0;
+    border-bottom: 1px solid #dfe6ed;
+}
+
+.monthly-consumption-bar-column {
+    flex: 0 0 110px;
+    width: 110px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+}
+
+.monthly-consumption-bar-value {
+    height: 24px;
+    color: #64748a;
+    font-size: 10px;
+    font-weight: 650;
+    white-space: nowrap;
+}
+
+.monthly-consumption-bar-area {
+    width: 100%;
+    height: 245px;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+.monthly-consumption-bar {
+    width: 48px;
+    min-height: 4px;
+    border-radius: 6px 6px 0 0;
+    transition: height 0.25s ease;
+}
+
+.monthly-consumption-bar.current {
+    background: #1789c7;
+}
+
+.monthly-consumption-bar.previous {
+    background: #8c9bb0;
+}
+
+.monthly-consumption-bar.community {
+    background: #25ae77;
+}
+
+.monthly-consumption-bar-column > span {
+    margin-top: 9px;
+    color: #68778b;
+    font-size: 10px;
+    font-weight: 600;
+    text-align: center;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   MONTHLY CHANGE
+========================================================= */
+
+.monthly-consumption-change {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    margin-top: 20px;
+    padding: 14px 16px;
+    background: #f7f9fb;
+    border: 1px solid #e5ebf1;
+    border-radius: 9px;
+}
+
+.monthly-consumption-change > div span {
+    display: block;
+    color: #7a8799;
+    font-size: 10px;
+    margin-bottom: 5px;
+}
+
+.monthly-consumption-change > div strong {
+    color: #1b304c;
+    font-size: 20px;
+}
+
+.monthly-consumption-change p {
+    margin: 0;
+    max-width: 65%;
+    color: #6f7e92;
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: right;
+}
+
+
+/* =========================================================
+   MONTHLY INSIGHT
+========================================================= */
+
+.monthly-consumption-insight {
+    display: flex;
+    gap: 12px;
+    margin-top: 16px;
+    padding: 14px 15px;
+    background: #f4f7f8;
+    border-radius: 9px;
+}
+
+.monthly-consumption-insight > span {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+    border-radius: 50%;
+    background: #e3f1f8;
+    color: #1683c5;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+}
+
+.monthly-consumption-insight strong {
+    display: block;
+    color: #30445d;
+    font-size: 12px;
+}
+
+.monthly-consumption-insight p {
+    margin: 4px 0 0;
+    color: #718096;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   MONTHLY EMPTY STATE
+========================================================= */
+
+.monthly-consumption-empty {
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #8793a3;
+    font-size: 12px;
+    background: #fafbfd;
+    border: 1px solid #edf1f5;
+    border-radius: 10px;
+}
+
+
+
+/* =========================================================
+   BILLING CHART SECTION
+========================================================= */
+
+.resident-billing-chart-section {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid #e8edf2;
+}
+
+
+.resident-billing-chart-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+
+.resident-billing-chart-header h3 {
+    margin: 0;
+    font-size: 15px;
+    color: #1b304c;
+}
+
+
+.resident-billing-chart-header p {
+    margin: 5px 0 0;
+    color: #8290a2;
+    font-size: 11px;
+}
+
+
+.resident-billing-chart-header > span {
+    color: #78879a;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   BILLING CHART
+========================================================= */
+.resident-billing-chart-wrapper {
+    position: relative;
+    width: 100%;
+    height: 440px;
+
+    overflow-x: scroll;
+    overflow-y: scroll;
+
+    padding: 0 12px 14px 0;
+
+    box-sizing: border-box;
+
+    scrollbar-width: auto;
+    scrollbar-color: #aebdca #eef2f6;
+}
+
+.resident-billing-chart-wrapper::-webkit-scrollbar {
+    width: 12px;
+    height: 12px;
+}
+
+.resident-billing-chart-wrapper::-webkit-scrollbar-track {
+    background: #eef2f6;
+    border-radius: 10px;
+}
+
+.resident-billing-chart-wrapper::-webkit-scrollbar-thumb {
+    background: #aebdca;
+    border: 3px solid #eef2f6;
+    border-radius: 10px;
+}
+
+.resident-billing-chart-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #899aaa;
+}
+
+.resident-billing-chart-wrapper::-webkit-scrollbar-corner {
+    background: #eef2f6;
+}
+
+
+
+
+
+
+
+
+
+
+/* =========================================================
+   BILLING SVG
+========================================================= */
+
+.resident-billing-chart {
+    display: block;
+    height: 420px;
+    overflow: visible;
+}
+/* =========================================================
+   BILLING CHART SCROLLBARS
+========================================================= */
+
+
+
+
+/* =========================================================
+   CHART GRID
+========================================================= */
+
+.billing-grid-line {
+    stroke: #e8edf2;
+    stroke-width: 1;
+    stroke-dasharray: 4 5;
+}
+
+
+.billing-axis-line {
+    stroke: #cfd8e2;
+    stroke-width: 1;
+}
+
+
+.billing-axis-label {
+    fill: #7d8999;
+    font-size: 11px;
+}
+
+
+.billing-month-label {
+    fill: #68778b;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =========================================================
+   BILLING TREND LINE
+========================================================= */
+
+.billing-trend-line {
+    stroke: #1688c4;
+
+    stroke-width: 3;
+
+    stroke-linecap: round;
+    stroke-linejoin: round;
+
+    fill: none;
+}
+
+
+/* =========================================================
+   INVISIBLE HOVER AREA
+========================================================= */
+
+.billing-hover-area {
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   BILLING TOOLTIP
+========================================================= */
+
+.resident-billing-tooltip {
+    position: absolute;
+
+    z-index: 1000;
+
+    width: 220px;
+    min-width: 220px;
+    max-width: 220px;
+
+    padding: 13px 14px;
+
+    background: #ffffff;
+
+    border: 1px solid #dce5ed;
+
+    border-radius: 9px;
+
+    box-shadow:
+            0 8px 24px
+            rgba(30, 55, 90, 0.16);
+
+    pointer-events: none;
+
+    transform: translate(-50%, -50%);
+
+    box-sizing: border-box;
+
+    white-space: normal;
+}
+
+
+.resident-billing-chart-section {
+    position: relative;
+    overflow: visible;
+}
+
+/* =========================================================
+   TOOLTIP TITLE
+========================================================= */
+
+.resident-billing-tooltip > strong {
+    display: block;
+
+    margin-bottom: 10px;
+
+    color: #1b304c;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   TOOLTIP ROWS
+========================================================= */
+
+.resident-billing-tooltip > div {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 18px;
+
+    margin-top: 7px;
+}
+
+
+.resident-billing-tooltip span {
+    color: #7b8899;
+
+    font-size: 10px;
+}
+
+
+.resident-billing-tooltip b {
+    color: #263b55;
+
+    font-size: 10px;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   EMPTY CHART
+========================================================= */
+
+.resident-billing-empty-chart {
+    height: 380px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #8793a3;
+
+    font-size: 12px;
+
+    background: #fafbfd;
+
+    border: 1px solid #edf1f5;
+
+    border-radius: 10px;
+}
+
+
+
+
+/* =========================================================
+   EMPTY STATES
+========================================================= */
+
+.resident-billing-empty {
+    padding: 45px 20px;
+    text-align: center;
+}
+
+
+.resident-billing-empty h3 {
+    margin: 0;
+    color: #263b55;
+    font-size: 15px;
+}
+
+
+.resident-billing-empty p {
+    margin: 7px 0 0;
+    color: #8793a3;
+    font-size: 12px;
+}
+
+
+.resident-billing-empty-chart {
+    height: 280px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #8793a3;
+    font-size: 12px;
+
+    background: #fafbfd;
+    border: 1px solid #edf1f5;
+    border-radius: 10px;
+}
+
+/* =========================================================
+   HISTORICAL CONSUMPTION
+========================================================= */
+
+.historical-consumption-unit {
+    color: #78879a;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+.historical-consumption-chart-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 12px;
+}
+
+
+.historical-consumption-chart-wrapper::-webkit-scrollbar {
+    height: 10px;
+}
+
+
+.historical-consumption-chart-wrapper::-webkit-scrollbar-track {
+    background: #eef2f6;
+    border-radius: 10px;
+}
+
+
+.historical-consumption-chart-wrapper::-webkit-scrollbar-thumb {
+    background: #aebdca;
+    border-radius: 10px;
+}
+
+
+.historical-consumption-chart-wrapper::-webkit-scrollbar-thumb:hover {
+    background: #899aaa;
+}
+
+
+.historical-consumption-chart {
+    height: 410px;
+    display: flex;
+    padding: 15px 20px 0 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   Y AXIS
+========================================================= */
+
+.historical-y-axis {
+    width: 50px;
+    min-width: 50px;
+    height: 330px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: flex-end;
+    padding-right: 10px;
+    box-sizing: border-box;
+}
+
+
+.historical-y-axis span {
+    color: #7d8999;
+    font-size: 10px;
+    line-height: 1;
+}
+
+
+/* =========================================================
+   CHART AREA
+========================================================= */
+
+.historical-chart-area {
+    position: relative;
+    height: 330px;
+    flex: 1;
+    min-width: 0;
+    border-bottom: 1px solid #cfd8e2;
+}
+
+
+/* =========================================================
+   GRID LINES
+========================================================= */
+
+.historical-grid-line {
+    position: absolute;
+    left: 0;
+    right: 0;
+    border-top: 1px dashed #e3e9ef;
+    pointer-events: none;
+}
+
+
+.historical-grid-line.line-100 {
+    top: 0;
+}
+
+
+.historical-grid-line.line-75 {
+    top: 25%;
+}
+
+
+.historical-grid-line.line-50 {
+    top: 50%;
+}
+
+
+.historical-grid-line.line-25 {
+    top: 75%;
+}
+
+
+.historical-grid-line.line-0 {
+    top: 100%;
+    border-top-style: solid;
+    border-top-color: #cfd8e2;
+}
+
+
+/* =========================================================
+   HISTORICAL BARS
+========================================================= */
+
+.historical-bars {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: stretch;
+    gap: 22px;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+
+.historical-bar-column {
+    flex: 0 0 72px;
+    width: 72px;
+    min-width: 72px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+
+    position: relative;
+    z-index: 2;
+}
+
+
+.historical-bar-value {
+    height: 24px;
+    color: #64748a;
+    font-size: 10px;
+    font-weight: 650;
+    white-space: nowrap;
+    text-align: center;
+}
+
+
+.historical-bar-area {
+    width: 100%;
+    height: 285px;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+}
+
+
+.historical-bar {
+    width: 38px;
+    min-height: 2px;
+    background: #1789c7;
+    border-radius: 6px 6px 0 0;
+    transition:
+            height 0.25s ease,
+            transform 0.2s ease;
+}
+
+
+.historical-bar:hover {
+    transform: translateY(-2px);
+}
+
+
+/* =========================================================
+   X AXIS
+========================================================= */
+
+.historical-month-label {
+    margin-top: 10px;
+    color: #68778b;
+    font-size: 10px;
+    font-weight: 600;
+    white-space: nowrap;
+    text-align: center;
+}
+
+
+/* =========================================================
+   HISTORICAL NOTE
+========================================================= */
+
+.historical-consumption-note {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+
+    margin-top: 20px;
+    padding: 13px 15px;
+
+    background: #f4f7f8;
+    border-radius: 9px;
+}
+
+
+.historical-consumption-note > span {
+    width: 24px;
+    height: 24px;
+    min-width: 24px;
+
+    border-radius: 50%;
+
+    background: #e3f1f8;
+    color: #1683c5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-weight: 800;
+}
+
+
+.historical-consumption-note p {
+    margin: 3px 0 0;
+    color: #718096;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   HISTORICAL EMPTY STATE
+========================================================= */
+
+.historical-consumption-empty {
+    height: 330px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #8793a3;
+    font-size: 12px;
+
+    background: #fafbfd;
+    border: 1px solid #edf1f5;
+    border-radius: 10px;
+}
+
+
+/* =========================================================
+   HISTORICAL CONSUMPTION MOBILE
+========================================================= */
+
+@media (max-width: 750px) {
+
+    .historical-consumption-chart {
+        height: 390px;
+    }
+
+    .historical-y-axis {
+        width: 42px;
+        min-width: 42px;
+        height: 315px;
+        padding-right: 7px;
+    }
+
+    .historical-chart-area {
+        height: 315px;
+    }
+
+    .historical-bar-area {
+        height: 270px;
+    }
+
+    .historical-bars {
+        gap: 18px;
+        padding-left: 12px;
+        padding-right: 12px;
+    }
+
+    .historical-bar-column {
+        flex: 0 0 65px;
+        width: 65px;
+        min-width: 65px;
+    }
+
+    .historical-bar {
+        width: 34px;
+    }
+
+    .historical-consumption-unit {
+        display: none;
+    }
+
+}
+
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 1150px) {
+
+    .resident-report-summary-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+    .resident-report-main-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+@media (max-width: 750px) {
+
+    .resident-reports-page {
+        padding: 18px;
+    }
+
+    .resident-reports-header {
+        flex-direction: column;
+    }
+
+    .resident-report-download {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .resident-report-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .resident-report-score-card {
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .resident-report-tabs {
+        width: 100%;
+    }
+
+    .slab-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .benchmark-row {
+        grid-template-columns:
+            90px 1fr 55px;
+    }
+
+    .benchmark-row > span {
+        font-size: 10px;
+    }
+
+    .benchmark-row strong {
+        font-size: 10px;
+    }
+
+}
+
+/* =========================================================
+   BILLING CHART MOBILE
+========================================================= */
+
+@media (max-width: 750px) {
+
+    .resident-billing-chart-wrapper {
+        height: 400px;
+
+        overflow-x: scroll;
+        overflow-y: scroll;
+
+        scrollbar-gutter: stable both-edges;
+    }
+
+    .resident-billing-chart {
+        min-width: 900px;
+        height: 380px;
+    }
+
+    .resident-billing-chart-wrapper::-webkit-scrollbar {
+        width: 12px;
+        height: 12px;
+    }
+
+    .resident-billing-chart-wrapper::-webkit-scrollbar-track {
+        background: #eef2f6;
+    }
+
+    .resident-billing-chart-wrapper::-webkit-scrollbar-thumb {
+        background: #aebdca;
+        border: 3px solid #eef2f6;
+        border-radius: 10px;
+    }
+
+    .resident-billing-chart-header {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+    .monthly-consumption-selector {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .monthly-consumption-selector select {
+        width: 100%;
+    }
+
+    .monthly-consumption-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .monthly-consumption-bars {
+        gap: 25px;
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .monthly-consumption-bar-column {
+        flex: 0 0 85px;
+        width: 85px;
+    }
+
+    .monthly-consumption-change {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .monthly-consumption-change p {
+        max-width: 100%;
+        text-align: left;
+    }
+
+    .monthly-consumption-chart-header {
+        flex-direction: column;
+        gap: 5px;
+    }
+
+}

@@ -1,0 +1,757 @@
+/* =========================================================
+   COMMUNITY ADMIN - SUPPORT & CONCERNS
+========================================================= */
+
+.admin-support-page {
+    width: 100%;
+    min-height: 100%;
+    color: #18324a;
+}
+
+
+
+
+/* =========================================================
+   ACTION CARDS
+========================================================= */
+
+.admin-support-action-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.admin-support-action-card {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+
+    background: #ffffff;
+    border: 1px solid #e2edf2;
+    border-radius: 15px;
+
+    padding: 21px;
+
+    box-shadow: 0 6px 20px rgba(25, 65, 90, 0.05);
+}
+
+.admin-support-action-icon {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+
+    border-radius: 12px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #e8f6fb;
+
+    font-size: 21px;
+}
+
+.admin-support-action-card:nth-child(2)
+.admin-support-action-icon {
+    background: #efebff;
+}
+
+.admin-support-action-card h2 {
+    margin: 0 0 7px;
+    font-size: 16px;
+    color: #18324a;
+}
+
+.admin-support-action-card p {
+    margin: 0 0 14px;
+    font-size: 12px;
+    line-height: 1.55;
+    color: #718592;
+}
+
+.admin-support-action-card button {
+    border: none;
+    border-radius: 8px;
+
+    padding: 9px 15px;
+
+    background: #087fb4;
+    color: #ffffff;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.admin-support-action-card button:hover {
+    background: #066c99;
+}
+
+
+/* =========================================================
+   SECTIONS
+========================================================= */
+
+.admin-support-section {
+    margin-bottom: 24px;
+
+    background: #ffffff;
+    border: 1px solid #e2edf2;
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    box-shadow: 0 6px 20px rgba(25, 65, 90, 0.04);
+}
+
+.admin-support-section-header {
+    min-height: 65px;
+    padding: 15px 19px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    border-bottom: 1px solid #edf2f5;
+}
+
+.admin-support-section-header h2 {
+    margin: 0;
+    font-size: 17px;
+    color: #18324a;
+}
+
+.admin-support-section-header button {
+    border: none;
+    background: transparent;
+
+    color: #087fb4;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.admin-support-section-header button:hover {
+    color: #066c99;
+}
+
+
+/* =========================================================
+   STATE
+========================================================= */
+
+.admin-support-state {
+    padding: 45px 20px;
+    text-align: center;
+
+    color: #82939e;
+    font-size: 12px;
+}
+
+.admin-support-error {
+    color: #c44747;
+    background: #fff8f8;
+}
+
+
+/* =========================================================
+   TABLE
+========================================================= */
+
+.admin-support-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.admin-support-table {
+    width: 100%;
+    min-width: 750px;
+
+    border-collapse: collapse;
+}
+
+.admin-support-table th {
+    padding: 12px 14px;
+
+    background: #f7fafc;
+
+    border-bottom: 1px solid #e7eef2;
+
+    text-align: left;
+
+    color: #728693;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.admin-support-table td {
+    padding: 13px 14px;
+
+    border-bottom: 1px solid #edf2f5;
+
+    color: #536c7c;
+
+    font-size: 11px;
+}
+
+.admin-support-table tbody tr:hover {
+    background: #f8fcfd;
+}
+
+.admin-support-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+/* =========================================================
+   TYPE BADGE
+========================================================= */
+
+.admin-support-type {
+    display: inline-flex;
+
+    padding: 4px 8px;
+
+    border-radius: 20px;
+
+    background: #eaf7fc;
+    color: #087fb4;
+
+    font-size: 9px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.admin-support-status {
+    display: inline-flex;
+
+    padding: 4px 9px;
+
+    border-radius: 20px;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+.admin-support-status-open {
+    background: #eaf3ff;
+    color: #2870c7;
+}
+
+.admin-support-status-progress {
+    background: #fff5dc;
+    color: #a57400;
+}
+
+.admin-support-status-resolved {
+    background: #eaf8ef;
+    color: #27834a;
+}
+
+
+/* =========================================================
+   VIEW BUTTON
+========================================================= */
+
+.admin-support-view-button {
+    border: 1px solid #cfe1e9;
+    border-radius: 7px;
+
+    padding: 6px 9px;
+
+    background: #f8fcfd;
+    color: #087fb4;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.admin-support-view-button:hover {
+    background: #e8f6fb;
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.admin-support-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(16, 40, 56, 0.48);
+
+    box-sizing: border-box;
+}
+
+.admin-support-modal {
+    width: min(540px, 100%);
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    background: #ffffff;
+
+    border-radius: 16px;
+
+    box-shadow: 0 20px 60px rgba(15, 45, 65, 0.2);
+}
+
+
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.admin-support-modal-header {
+    padding: 19px 21px;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    gap: 15px;
+
+    border-bottom: 1px solid #edf2f5;
+}
+
+.admin-support-modal-header span {
+    display: block;
+
+    margin-bottom: 5px;
+
+    color: #087fb4;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    letter-spacing: 0.7px;
+}
+
+.admin-support-modal-header h2 {
+    margin: 0;
+
+    color: #18324a;
+
+    font-size: 18px;
+    line-height: 1.35;
+}
+
+.admin-support-modal-header button {
+    width: 32px;
+    height: 32px;
+
+    flex-shrink: 0;
+
+    border: 1px solid #dfe8ec;
+    border-radius: 8px;
+
+    background: #f8fbfc;
+    color: #607887;
+
+    font-size: 20px;
+
+    cursor: pointer;
+}
+
+.admin-support-modal-header button:hover {
+    background: #eef6f8;
+}
+
+
+/* =========================================================
+   FORM
+========================================================= */
+
+.admin-support-form {
+    padding: 21px;
+}
+
+.admin-support-form label {
+    display: block;
+
+    margin: 0 0 6px;
+
+    color: #607887;
+
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.admin-support-form input,
+.admin-support-form textarea,
+.admin-support-form select {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    margin-bottom: 15px;
+
+    border: 1px solid #dce7ee;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: #18324a;
+
+    padding: 10px 11px;
+
+    font-family: inherit;
+    font-size: 12px;
+
+    outline: none;
+}
+
+.admin-support-form input,
+.admin-support-form select {
+    height: 39px;
+}
+
+.admin-support-form textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.admin-support-form input:focus,
+.admin-support-form textarea:focus,
+.admin-support-form select:focus {
+    border-color: #087fb4;
+    box-shadow: 0 0 0 3px rgba(8, 127, 180, 0.08);
+}
+
+
+/* =========================================================
+   MODAL ACTIONS
+========================================================= */
+
+.admin-support-modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 9px;
+
+    margin-top: 7px;
+}
+
+.admin-support-modal-actions button {
+    min-height: 39px;
+
+    padding: 0 16px;
+
+    border-radius: 8px;
+
+    font-size: 11px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.admin-support-modal-actions button:first-child {
+    border: 1px solid #dce7ee;
+    background: #ffffff;
+    color: #637987;
+}
+
+.admin-support-modal-actions button:last-child {
+    border: none;
+    background: #087fb4;
+    color: #ffffff;
+}
+
+.admin-support-modal-actions button:last-child:hover {
+    background: #066c99;
+}
+
+.admin-support-modal-actions button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   TICKET DETAILS
+========================================================= */
+
+.admin-support-ticket-details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 12px;
+
+    padding: 18px 21px;
+
+    border-bottom: 1px solid #edf2f5;
+}
+
+.admin-support-ticket-details div {
+    min-width: 0;
+}
+
+.admin-support-ticket-details strong {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #91a2ad;
+
+    font-size: 9px;
+    text-transform: uppercase;
+}
+
+.admin-support-ticket-details span {
+    color: #405d6e;
+    font-size: 11px;
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.admin-support-description {
+    padding: 18px 21px;
+
+    border-bottom: 1px solid #edf2f5;
+}
+
+.admin-support-description strong {
+    display: block;
+
+    margin-bottom: 8px;
+
+    color: #29465d;
+
+    font-size: 11px;
+}
+
+.admin-support-description p {
+    margin: 0;
+
+    padding: 12px;
+
+    border-radius: 8px;
+
+    background: #f8fbfc;
+
+    color: #536c7c;
+
+    font-size: 11px;
+    line-height: 1.6;
+
+    white-space: pre-wrap;
+}
+
+
+/* =========================================================
+   RESOLUTION
+========================================================= */
+
+.admin-support-resolution-box {
+    margin: 0 21px 21px;
+
+    padding: 13px;
+
+    background: #f0faf4;
+
+    border: 1px solid #d9eee1;
+    border-radius: 9px;
+}
+
+.admin-support-resolution-box strong {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #258552;
+
+    font-size: 10px;
+}
+
+.admin-support-resolution-box p {
+    margin: 0;
+
+    color: #526f5e;
+
+    font-size: 11px;
+    line-height: 1.55;
+}
+
+
+/* =========================================================
+   TICKET SEARCH + FILTER TOOLS
+========================================================= */
+
+.admin-support-ticket-tools {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+
+    padding: 15px 19px;
+
+    background: #fbfdfe;
+
+    border-bottom: 1px solid #edf2f5;
+}
+
+.admin-support-search-box {
+    flex: 1;
+}
+
+.admin-support-search-box input {
+    width: 100%;
+    height: 38px;
+
+    box-sizing: border-box;
+
+    padding: 0 11px;
+
+    border: 1px solid #dce7ee;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: #18324a;
+
+    font-family: inherit;
+    font-size: 11px;
+
+    outline: none;
+}
+
+.admin-support-search-box input:focus {
+    border-color: #087fb4;
+
+    box-shadow:
+            0 0 0 3px rgba(8, 127, 180, 0.08);
+}
+
+.admin-support-filter-box {
+    width: 180px;
+}
+
+.admin-support-filter-box label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #607887;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.admin-support-filter-box select {
+    width: 100%;
+    height: 38px;
+
+    box-sizing: border-box;
+
+    padding: 0 10px;
+
+    border: 1px solid #dce7ee;
+    border-radius: 8px;
+
+    background: #ffffff;
+    color: #18324a;
+
+    font-family: inherit;
+    font-size: 11px;
+
+    outline: none;
+
+    cursor: pointer;
+}
+
+.admin-support-filter-box select:focus {
+    border-color: #087fb4;
+
+    box-shadow:
+            0 0 0 3px rgba(8, 127, 180, 0.08);
+}
+
+
+/* =========================================================
+   SEARCH / FILTER RESPONSIVE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .admin-support-ticket-tools {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .admin-support-filter-box {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 800px) {
+
+    .admin-support-action-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    .admin-support-action-card {
+        padding: 17px;
+    }
+
+    .admin-support-section-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .admin-support-modal-overlay {
+        padding: 12px;
+    }
+
+    .admin-support-modal-header,
+    .admin-support-form {
+        padding: 17px;
+    }
+
+    .admin-support-ticket-details {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-support-modal-actions {
+        flex-direction: column-reverse;
+    }
+
+    .admin-support-modal-actions button {
+        width: 100%;
+    }
+}

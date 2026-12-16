@@ -1,0 +1,1977 @@
+/* =========================================================
+   WATER MASTER - BILLING MANAGEMENT
+========================================================= */
+
+.billing-page {
+    width: 100%;
+    padding-bottom: 35px;
+    color: #153b52;
+    font-family: "Inter", "Segoe UI", Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+========================================================= */
+
+.billing-page-header {
+    margin-top: 3px;
+
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+
+    gap: 20px;
+}
+
+.billing-label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #1593ad;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+.billing-page-header h2 {
+    margin: 0;
+
+    color: #153b52;
+
+    font-size: 22px;
+    font-weight: 750;
+}
+
+.billing-page-header p {
+    margin: 6px 0 0;
+
+    color: #8198a2;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   CREATE CYCLE BUTTON
+========================================================= */
+
+.create-cycle-btn {
+    padding: 10px 16px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: #087fa5;
+    color: white;
+
+    font-family: inherit;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition:
+            background 0.2s ease,
+            transform 0.2s ease;
+}
+
+.create-cycle-btn:hover {
+    background: #066d8e;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   MESSAGES
+========================================================= */
+
+.billing-message {
+    margin-top: 17px;
+
+    padding: 11px 14px;
+
+    border-radius: 9px;
+
+    font-size: 10px;
+    font-weight: 600;
+}
+
+.success-message {
+    border: 1px solid #ccecef;
+
+    background: #effbfc;
+    color: #087fa5;
+}
+
+.error-message {
+    border: 1px solid #f1d8d8;
+
+    background: #fff5f5;
+    color: #b64a4a;
+}
+
+
+/* =========================================================
+   STATISTICS
+========================================================= */
+
+.billing-stats {
+    margin-top: 20px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 14px;
+}
+
+.billing-stat-card {
+    min-width: 0;
+
+    padding: 17px;
+
+    border: 1px solid #dfedef;
+    border-radius: 13px;
+
+    background: white;
+
+    box-shadow:
+            0 4px 15px rgba(21, 59, 82, 0.025);
+
+    transition:
+            transform 0.2s ease,
+            box-shadow 0.2s ease;
+}
+
+.billing-stat-card:hover {
+    transform: translateY(-2px);
+
+    box-shadow:
+            0 9px 24px rgba(21, 59, 82, 0.07);
+}
+
+.billing-stat-icon {
+    width: 33px;
+    height: 33px;
+
+    margin-bottom: 11px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #eaf7f9;
+    color: #087fa5;
+
+    font-size: 14px;
+    font-weight: 750;
+}
+
+.billing-stat-card span {
+    display: block;
+
+    color: #81959e;
+
+    font-size: 9px;
+    font-weight: 500;
+}
+
+.billing-stat-card strong {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #153b52;
+
+    font-size: 18px;
+    font-weight: 750;
+}
+
+
+/* =========================================================
+   SECTIONS
+========================================================= */
+
+.billing-section {
+    margin-top: 27px;
+}
+
+.billing-section-heading {
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    margin-bottom: 13px;
+
+    gap: 15px;
+}
+
+.billing-section-heading span {
+    color: #48a5b9;
+
+    font-size: 9px;
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+.billing-section-heading h3 {
+    margin: 5px 0 0;
+
+    color: #153b52;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.billing-section-heading p {
+    margin: 6px 0 0;
+
+    color: #8198a2;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   CURRENT BILLING CYCLE
+========================================================= */
+
+.current-cycle-card {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    padding: 20px 22px;
+
+    display: grid;
+
+    grid-template-columns:
+        1.35fr
+        1fr
+        1fr
+        1fr
+        0.85fr;
+
+    gap: 18px;
+
+    align-items: center;
+
+    border: 1px solid #dceff2;
+    border-radius: 13px;
+
+    background:
+            linear-gradient(
+                    120deg,
+                    #e7f7f9,
+                    #f7fcfd
+            );
+}
+
+
+/* =========================================================
+   CURRENT CYCLE FIELD
+========================================================= */
+
+.cycle-info-item {
+    min-width: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    justify-content: center;
+}
+
+.cycle-info-item > span {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #8198a2;
+
+    font-size: 9px;
+
+    line-height: 1.3;
+}
+
+.cycle-info-item > strong {
+    display: block;
+
+    margin: 0;
+
+    color: #153b52;
+
+    font-size: 13px;
+
+    font-weight: 750;
+
+    line-height: 1.4;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   CYCLE STATUS
+========================================================= */
+
+.cycle-info-item > strong.cycle-status {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    width: fit-content;
+
+    margin-top: 0;
+
+    padding: 7px 10px;
+
+    border-radius: 7px;
+
+    font-size: 8px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+}
+
+.cycle-status.open {
+    background: #e4f7ec;
+    color: #22864d;
+}
+
+.cycle-status.finalized {
+    background: #eaf2fa;
+    color: #3e7095;
+}
+
+.cycle-status.archived {
+    background: #eef1f3;
+    color: #71818a;
+}
+
+
+/* =========================================================
+   BILLING CYCLE SELECTOR
+========================================================= */
+
+.cycle-selector-row {
+    width: 100%;
+
+    margin-top: 14px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 9px;
+
+    box-sizing: border-box;
+}
+
+.cycle-selector-row label {
+    color: #526f7d;
+
+    font-size: 10px;
+
+    font-weight: 600;
+
+    white-space: nowrap;
+}
+
+.cycle-selector-row select {
+    min-width: 170px;
+
+    height: 32px;
+
+    padding: 0 9px;
+
+    border: 1px solid #cbdfe5;
+    border-radius: 6px;
+
+    background: white;
+
+    color: #153b52;
+
+    font-family: inherit;
+
+    font-size: 9px;
+
+    outline: none;
+
+    cursor: pointer;
+}
+
+.cycle-selector-row select:focus {
+    border-color: #74c8d5;
+
+    box-shadow:
+            0 0 0 3px rgba(57, 184, 207, 0.08);
+}
+
+.generate-invoice-btn {
+    height: 32px;
+
+    padding: 0 13px;
+
+    border: none;
+    border-radius: 6px;
+
+    background: #087fa5;
+
+    color: white;
+
+    font-family: inherit;
+
+    font-size: 9px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.generate-invoice-btn:hover {
+    background: #066d8e;
+}
+
+.generate-invoice-btn:disabled {
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   CYCLE ACTION BUTTONS
+========================================================= */
+
+.cycle-action-btn {
+    height: 32px;
+
+    padding: 0 12px;
+
+    border-radius: 6px;
+
+    font-family: inherit;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.cycle-action-btn:disabled {
+    opacity: 0.5;
+
+    cursor: not-allowed;
+}
+
+.finalize-btn {
+    border: 1px solid #bfe4d0;
+
+    background: #effaf3;
+
+    color: #25834d;
+}
+
+.finalize-btn:hover {
+    background: #e2f6e9;
+}
+
+.archive-btn {
+    border: 1px solid #d5e0e5;
+
+    background: #f4f7f8;
+
+    color: #71818a;
+}
+
+.archive-btn:hover {
+    background: #e9eff1;
+}
+
+
+/* =========================================================
+   EMPTY BILLING STATE
+========================================================= */
+
+.empty-billing-state {
+    padding: 35px 20px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #dfedef;
+    border-radius: 13px;
+
+    background: white;
+
+    text-align: center;
+}
+
+.empty-billing-state h3 {
+    margin: 0 0 6px;
+
+    color: #153b52;
+
+    font-size: 13px;
+}
+
+.empty-billing-state p {
+    margin: 0;
+
+    color: #81959e;
+
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   BILLING TABLE
+========================================================= */
+
+.billing-table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+
+    border: 1px solid #dfedef;
+    border-radius: 13px;
+
+    background: white;
+
+    box-shadow:
+            0 4px 15px rgba(21, 59, 82, 0.025);
+}
+
+.billing-table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 720px;
+}
+
+.billing-table th {
+    padding: 12px 13px;
+
+    border-bottom: 1px solid #e4eef0;
+
+    background: #f8fbfc;
+
+    color: #8198a2;
+
+    text-align: left;
+
+    font-size: 8px;
+    font-weight: 800;
+
+    letter-spacing: 0.5px;
+}
+
+.billing-table td {
+    padding: 13px;
+
+    border-bottom: 1px solid #edf2f3;
+
+    color: #526f7d;
+
+    font-size: 9px;
+
+    white-space: nowrap;
+}
+
+.billing-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.billing-table tbody tr:hover {
+    background: #fbfdfe;
+}
+
+.billing-table .selected-row {
+    background: #f0fafb;
+}
+
+.billing-table td strong {
+    color: #153b52;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   INVOICE TABLE
+========================================================= */
+
+.invoice-table {
+    min-width: 950px;
+}
+
+
+/* =========================================================
+   TABLE BUTTONS
+========================================================= */
+
+.select-cycle-btn,
+.view-invoice-btn {
+    padding: 6px 10px;
+
+    border: 1px solid #c9e5ea;
+    border-radius: 6px;
+
+    background: white;
+
+    color: #087fa5;
+
+    font-family: inherit;
+
+    font-size: 8px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.select-cycle-btn:hover,
+.view-invoice-btn:hover {
+    background: #eaf7f9;
+}
+
+
+/* =========================================================
+   STATUS
+========================================================= */
+
+.table-status {
+    display: inline-block;
+
+    padding: 5px 8px;
+
+    border-radius: 6px;
+
+    font-size: 7.5px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.4px;
+}
+
+.table-status.open {
+    background: #e5f8ec;
+    color: #25834d;
+}
+
+.table-status.finalized {
+    background: #eaf2fa;
+    color: #3e7095;
+}
+
+.table-status.archived {
+    background: #eef1f3;
+    color: #71818a;
+}
+
+.table-status.paid {
+    background: #e4f7ec;
+    color: #22864d;
+}
+
+
+.table-status.unpaid {
+    background: #fff0f0;
+    color: #b65353;
+}
+
+
+
+
+/* =========================================================
+   COST DISTRIBUTION
+========================================================= */
+
+.cost-distribution-heading {
+    align-items: flex-end;
+}
+
+.generate-distribution-btn {
+    padding: 9px 13px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #087fa5;
+
+    color: white;
+
+    font-family: inherit;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+    transition: 0.2s ease;
+}
+
+.generate-distribution-btn:hover {
+    background: #066d8e;
+
+    transform: translateY(-1px);
+}
+
+.generate-distribution-btn:disabled {
+    opacity: 0.5;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+/* =========================================================
+   DISTRIBUTION SUMMARY
+========================================================= */
+
+.distribution-summary-grid {
+    display: grid;
+
+    grid-template-columns:
+        repeat(4, minmax(0, 1fr));
+
+    gap: 13px;
+
+    margin-bottom: 14px;
+}
+
+.distribution-summary-card {
+    min-width: 0;
+
+    padding: 14px 15px;
+
+    border: 1px solid #dfedef;
+
+    border-radius: 11px;
+
+    background: white;
+
+    box-shadow:
+            0 4px 15px rgba(21, 59, 82, 0.025);
+}
+
+.distribution-summary-card span {
+    display: block;
+
+    color: #8198a2;
+
+    font-size: 8px;
+}
+
+.distribution-summary-card strong {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #153b52;
+
+    font-size: 14px;
+
+    font-weight: 750;
+}
+
+
+.distribution-table {
+    min-width: 850px;
+}
+
+
+/* =========================================================
+   DISTRIBUTION METHOD
+========================================================= */
+
+.distribution-method {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 5px 8px;
+
+    border-radius: 6px;
+
+    font-size: 7px;
+
+    font-weight: 800;
+
+    letter-spacing: 0.3px;
+}
+
+.distribution-method.metered {
+    background: #e4f7ec;
+
+    color: #22864d;
+}
+
+.distribution-method.area_based {
+    background: #fff5df;
+
+    color: #a36c1e;
+}
+
+.allocated-cost {
+    color: #087fa5 !important;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   PAYMENT DELAY / OVERDUE
+========================================================= */
+
+.payment-delay-section {
+    margin-top: 30px;
+}
+
+.payment-delay-heading {
+    margin-bottom: 15px;
+}
+
+.payment-delay-heading > div {
+    width: 100%;
+}
+
+.payment-delay-heading p {
+    margin: 5px 0 0;
+
+    color: #8198a2;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   PAYMENT DELAY SUMMARY
+========================================================= */
+
+.payment-delay-summary {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 14px;
+
+    margin-bottom: 14px;
+}
+
+.delay-summary-card {
+    min-width: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 15px;
+
+    border: 1px solid #dfedef;
+
+    border-radius: 13px;
+
+    background: white;
+
+    box-shadow:
+            0 4px 15px rgba(21, 59, 82, 0.025);
+}
+
+.delay-summary-icon {
+    width: 38px;
+    height: 38px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 10px;
+
+    background: #fff0f0;
+
+    color: #d9535f;
+
+    font-size: 16px;
+
+    font-weight: 800;
+
+    flex-shrink: 0;
+}
+
+.delay-summary-card span {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #8198a2;
+
+    font-size: 10px;
+}
+
+.delay-summary-card strong {
+    display: block;
+
+    color: #153b52;
+
+    font-size: 16px;
+}
+
+
+/* =========================================================
+   PAYMENT DELAY TABLE
+========================================================= */
+
+.payment-delay-table-wrapper {
+    overflow-x: auto;
+}
+
+.payment-delay-table {
+    min-width: 760px;
+}
+
+.payment-delay-table th {
+    white-space: nowrap;
+}
+
+.payment-delay-table td {
+    vertical-align: middle;
+}
+
+.payment-delay-table td strong {
+    color: #153b52;
+}
+
+.delay-paid-amount {
+    display: block;
+
+    margin-top: 4px;
+
+    color: #9a8a62;
+
+    font-size: 9px;
+}
+
+.delay-badge {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 55px;
+
+    padding: 7px 10px;
+
+    border-radius: 8px;
+
+    background: #fff0f0;
+
+    color: #d9535f;
+
+    font-size: 10px;
+
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   NO PAYMENT DELAY
+========================================================= */
+
+.payment-delay-empty {
+    padding: 30px 20px;
+
+    border: 1px solid #dfecef;
+
+    border-radius: 13px;
+
+    background: white;
+
+    text-align: center;
+}
+
+.payment-delay-empty-icon {
+    width: 42px;
+    height: 42px;
+
+    margin: 0 auto 10px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #e7f8ef;
+
+    color: #09915b;
+
+    font-size: 19px;
+
+    font-weight: 800;
+}
+
+.payment-delay-empty h3 {
+    margin: 0;
+
+    color: #153b52;
+
+    font-size: 14px;
+}
+
+.payment-delay-empty p {
+    margin: 6px 0 0;
+
+    color: #8198a2;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   LOADING
+========================================================= */
+
+.billing-loading {
+    min-height: 300px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+}
+
+.billing-spinner {
+    width: 30px;
+    height: 30px;
+
+    border: 3px solid #dceff2;
+
+    border-top-color: #087fa5;
+
+    border-radius: 50%;
+
+    animation: billingSpin 0.8s linear infinite;
+}
+
+.billing-loading p {
+    margin-top: 12px;
+
+    color: #8198a2;
+
+    font-size: 10px;
+}
+
+@keyframes billingSpin {
+
+    to {
+        transform: rotate(360deg);
+    }
+
+}
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.billing-modal-header {
+    position: relative;
+
+    display: flex;
+
+    align-items: flex-start;
+    justify-content: space-between;
+
+    margin-bottom: 20px;
+
+    padding-right: 42px;
+}
+
+.billing-modal-header > div {
+    min-width: 0;
+}
+
+.billing-modal-header span {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #48a5b9;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+}
+
+.billing-modal-header h3 {
+    margin: 0;
+
+    color: #153b52;
+
+    font-size: 20px;
+
+    font-weight: 750;
+
+    line-height: 1.3;
+
+    word-break: break-word;
+}
+
+
+/* =========================================================
+   MODAL CLOSE BUTTON
+========================================================= */
+
+.billing-modal-close {
+    position: absolute;
+
+    top: 0;
+    right: 0;
+
+    width: 30px;
+    height: 30px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+
+    border: 1px solid #cbdfe5;
+    border-radius: 7px;
+
+    background: white;
+
+    color: #153b52;
+
+    font-family: Arial, sans-serif;
+
+    font-size: 17px;
+    font-weight: 500;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    transition:
+            background 0.2s ease,
+            border-color 0.2s ease,
+            color 0.2s ease,
+            transform 0.2s ease;
+}
+
+.billing-modal-close:hover {
+    background: #eaf7f9;
+
+    border-color: #087fa5;
+
+    color: #087fa5;
+
+    transform: scale(1.03);
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.billing-modal-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    z-index: 2000;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    background: rgba(21, 59, 82, 0.35);
+}
+.invoice-detail-modal {
+    width: min(600px, 100%);
+}
+
+/* =========================================================
+   CREATE BILLING CYCLE FORM
+========================================================= */
+
+.billing-modal form {
+    width: 100%;
+}
+
+.billing-modal form > label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #526f7d;
+
+    font-size: 9px;
+
+    font-weight: 700;
+}
+
+.billing-modal form > input {
+    display: block;
+
+    width: 100%;
+
+    height: 38px;
+
+    box-sizing: border-box;
+
+    margin-bottom: 16px;
+
+    padding: 9px 11px;
+
+    border: 1px solid #d8e8eb;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    color: #153b52;
+
+    background: #fbfdfe;
+
+    font-family: inherit;
+
+    font-size: 10px;
+}
+
+.billing-modal form > input:focus {
+    border-color: #74c8d5;
+
+    background: white;
+
+    box-shadow:
+            0 0 0 3px rgba(57, 184, 207, 0.08);
+}
+
+
+/* =========================================================
+   START DATE + END DATE
+========================================================= */
+
+.billing-cycle-date-row {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 14px;
+
+    width: 100%;
+}
+
+.billing-cycle-date-field {
+    min-width: 0;
+}
+
+.billing-cycle-date-field label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #526f7d;
+
+    font-size: 9px;
+
+    font-weight: 700;
+}
+
+.billing-cycle-date-field input {
+    display: block;
+
+    width: 100%;
+
+    height: 38px;
+
+    box-sizing: border-box;
+
+    margin-bottom: 16px;
+
+    padding: 9px 11px;
+
+    border: 1px solid #d8e8eb;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    color: #153b52;
+
+    background: #fbfdfe;
+
+    font-family: inherit;
+
+    font-size: 10px;
+}
+
+.billing-cycle-date-field input:focus {
+    border-color: #74c8d5;
+
+    background: white;
+
+    box-shadow:
+            0 0 0 3px rgba(57, 184, 207, 0.08);
+}
+
+
+/* =========================================================
+   DUE DATE
+========================================================= */
+
+.billing-due-date {
+    width: 100%;
+}
+
+.billing-due-date label {
+    display: block;
+
+    margin-bottom: 6px;
+
+    color: #526f7d;
+
+    font-size: 9px;
+
+    font-weight: 700;
+}
+
+.billing-due-date input {
+    display: block;
+
+    width: 50%;
+
+    height: 38px;
+
+    box-sizing: border-box;
+
+    margin-bottom: 4px;
+
+    padding: 9px 11px;
+
+    border: 1px solid #d8e8eb;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    color: #153b52;
+
+    background: #fbfdfe;
+
+    font-family: inherit;
+
+    font-size: 10px;
+}
+
+.billing-due-date input:focus {
+    border-color: #74c8d5;
+
+    background: white;
+
+    box-shadow:
+            0 0 0 3px rgba(57, 184, 207, 0.08);
+}
+
+/* =========================================================
+   DUE DATE
+========================================================= */
+
+.billing-modal form > .billing-due-date {
+    width: 100%;
+}
+.billing-modal {
+    width: min(520px, 100%);
+
+    max-height: 90vh;
+
+    overflow-y: auto;
+
+    padding: 24px;
+
+    border-radius: 15px;
+
+    background: white;
+
+    box-shadow:
+            0 20px 60px rgba(21, 59, 82, 0.18);
+}
+
+.invoice-detail-modal {
+    width: min(600px, 100%);
+}
+
+
+/* =========================================================
+   MODAL ACTIONS
+========================================================= */
+
+.billing-modal-actions {
+    margin-top: 20px;
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 8px;
+}
+
+.billing-cancel-btn {
+    padding: 9px 14px;
+
+    border: 1px solid #d7e6e9;
+    border-radius: 7px;
+
+    background: white;
+
+    color: #6f8791;
+
+    font-family: inherit;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.billing-save-btn {
+    padding: 9px 15px;
+
+    border: none;
+    border-radius: 7px;
+
+    background: #087fa5;
+
+    color: white;
+
+    font-family: inherit;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.billing-save-btn:hover {
+    background: #066d8e;
+}
+
+.billing-save-btn:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   INVOICE DETAILS
+========================================================= */
+
+.invoice-detail-info {
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, minmax(0, 1fr));
+
+    gap: 12px;
+
+    margin-bottom: 20px;
+}
+
+.invoice-detail-info > div {
+    padding: 12px;
+
+    border: 1px solid #e5eef0;
+
+    border-radius: 9px;
+
+    background: #f9fcfd;
+}
+
+.invoice-detail-info span,
+.invoice-breakdown span,
+.invoice-payment-summary span {
+    display: block;
+
+    color: #8198a2;
+
+    font-size: 8px;
+}
+
+.invoice-detail-info strong {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #153b52;
+
+    font-size: 10px;
+}
+
+.invoice-breakdown {
+    border-top: 1px solid #e3edef;
+}
+
+.invoice-breakdown > div {
+    padding: 11px 0;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: space-between;
+
+    border-bottom: 1px solid #edf2f3;
+}
+
+.invoice-breakdown strong {
+    color: #153b52;
+
+    font-size: 10px;
+}
+
+.invoice-total-row {
+    padding-top: 15px !important;
+}
+
+.invoice-total-row span {
+    color: #153b52;
+
+    font-size: 10px;
+
+    font-weight: 700;
+}
+
+.invoice-total-row strong {
+    color: #087fa5;
+
+    font-size: 15px;
+}
+
+.invoice-payment-summary {
+    margin-top: 17px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(2, 1fr);
+
+    gap: 10px;
+}
+
+.invoice-payment-summary > div {
+    padding: 12px;
+
+    border-radius: 9px;
+
+    background: #eaf7f9;
+}
+
+.invoice-payment-summary strong {
+    display: block;
+
+    margin-top: 5px;
+
+    color: #087fa5;
+
+    font-size: 13px;
+}
+
+.close-detail-btn {
+    width: 100%;
+
+    margin-top: 18px;
+
+    padding: 10px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #087fa5;
+
+    color: white;
+
+    font-family: inherit;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.close-detail-btn:hover {
+    background: #066d8e;
+}
+
+
+/* =========================================================
+   EMBEDDED ADMIN LAYOUT
+========================================================= */
+
+.embedded-billing-page {
+    width: 100%;
+
+    min-height: auto;
+}
+.billing-actions-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+/* =========================================================
+   TARIFF / SLAB BREAKDOWN
+========================================================= */
+
+.tariff-breakdown-section {
+    margin-top: 18px;
+    margin-bottom: 18px;
+    padding: 16px;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+    background: #fafcfd;
+}
+
+.tariff-breakdown-title {
+    margin-bottom: 12px;
+    margin-left: 10px;
+    font-size: 14px;
+    font-weight: 700;
+    color: #1f2937;
+}
+
+.tariff-breakdown-table {
+    width: 100%;
+    border: 1px solid #e5e7eb;
+    border-radius: 8px;
+    overflow: hidden;
+    background: #ffffff;
+}
+
+.tariff-breakdown-header,
+.tariff-tier-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    align-items: center;
+    column-gap: 16px;
+    padding: 11px 14px;
+}
+
+.tariff-breakdown-header {
+    background: #f3f6f8;
+    border-bottom: 1px solid #e5e7eb;
+    font-size: 12px;
+    font-weight: 700;
+    color: #6b7280;
+    text-transform: uppercase;
+}
+
+.tariff-tier-row {
+    border-bottom: 1px solid #eef1f3;
+    font-size: 13px;
+    color: #374151;
+}
+
+.tariff-tier-row:last-child {
+    border-bottom: none;
+}
+
+.tariff-tier-row strong {
+    text-align: right;
+    color: #111827;
+    font-weight: 700;
+}
+
+.tariff-breakdown-header span:last-child {
+    text-align: right;
+}
+
+/* =========================================================
+   BASE WATER RATE
+========================================================= */
+
+.base-water-rate-btn {
+    padding: 10px 16px;
+    border: 1px solid #d8dee8;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #26364d;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.base-water-rate-btn:hover {
+    background: #f5f7fa;
+}
+
+
+.invoice-modal-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.invoice-pdf-download-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+
+    border: 1px solid #cdd8e2;
+    background: #f5f9fc;
+    color: #193755;
+
+    padding: 8px 12px;
+    border-radius: 7px;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+            background 0.2s ease,
+            border-color 0.2s ease,
+            transform 0.2s ease;
+}
+
+.invoice-pdf-download-btn:hover {
+    background: #eaf3fa;
+    border-color: #9fb8cc;
+}
+
+.invoice-pdf-download-btn:active {
+    transform: translateY(1px);
+}
+
+.invoice-pdf-download-btn > span {
+    white-space: nowrap;
+}
+
+.invoice-pdf-download-btn:first-letter {
+    font-size: 17px;
+    font-weight: 700;
+}
+
+/* =========================================================
+   RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .billing-stats {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+    .current-cycle-card {
+        grid-template-columns:
+            repeat(3, minmax(0, 1fr));
+
+        gap: 18px;
+    }
+
+
+    .distribution-summary-grid {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - SMALL TABLET
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .current-cycle-card {
+        grid-template-columns:
+            repeat(2, minmax(0, 1fr));
+    }
+
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+========================================================= */
+
+@media (max-width: 750px) {
+
+    .billing-page-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .create-cycle-btn {
+        align-self: flex-start;
+    }
+
+
+    .current-cycle-card {
+        grid-template-columns: 1fr;
+
+        row-gap: 18px;
+    }
+
+
+    .cycle-selector-row {
+        flex-wrap: wrap;
+    }
+
+    .cycle-selector-row label {
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .cycle-selector-row select {
+        flex: 1;
+
+        min-width: 140px;
+    }
+
+    .generate-invoice-btn,
+    .cycle-action-btn {
+        flex-shrink: 0;
+    }
+
+
+    .payment-delay-summary {
+        grid-template-columns: 1fr;
+    }
+
+
+    .cost-distribution-heading {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .generate-distribution-btn {
+        align-self: flex-start;
+    }
+
+
+    .distribution-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 550px) {
+
+    .billing-stats {
+        grid-template-columns: 1fr;
+    }
+
+
+    .invoice-detail-info,
+    .invoice-payment-summary {
+        grid-template-columns: 1fr;
+    }
+
+
+    .billing-modal {
+        padding: 19px;
+    }
+
+
+    .current-cycle-card {
+        padding: 18px;
+    }
+
+
+    .current-cycle-card > div > strong {
+        white-space: normal;
+    }
+
+
+    .cycle-selector-row {
+        flex-direction: column;
+
+        align-items: stretch;
+    }
+
+    .cycle-selector-row label {
+        text-align: left;
+    }
+
+    .cycle-selector-row select,
+    .generate-invoice-btn,
+    .cycle-action-btn {
+        width: 100%;
+    }
+
+
+    .payment-delay-table {
+        min-width: 760px;
+    }
+
+
+}

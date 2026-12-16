@@ -1,0 +1,1249 @@
+/* =========================================================
+   MAIN ADMIN - SUPPORT & CONCERNS
+   Platform-level application ticket management
+   ========================================================= */
+
+.main-admin-support-page {
+    width: 100%;
+    min-height: calc(100vh - 70px);
+    padding: 28px 32px 40px;
+    background: #f5fafc;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   INTRO
+   ========================================================= */
+
+.main-admin-support-intro {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 24px;
+}
+
+.main-admin-support-eyebrow {
+    margin: 0 0 6px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #087fb4;
+}
+
+.main-admin-support-intro h1 {
+    margin: 0;
+    font-size: 28px;
+    line-height: 1.2;
+    color: #17324d;
+    font-weight: 700;
+}
+
+.main-admin-support-intro p {
+    margin: 8px 0 0;
+    color: #708090;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.main-admin-support-intro-icon {
+    width: 58px;
+    height: 58px;
+    flex-shrink: 0;
+    border-radius: 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #087fb4;
+    color: white;
+    font-size: 28px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(8, 127, 180, 0.18);
+}
+
+
+/* =========================================================
+   SUMMARY CARDS
+   ========================================================= */
+
+.main-admin-support-summary {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+    margin-bottom: 16px;
+}
+
+.main-admin-support-summary-card {
+    min-height: 100px;
+    padding: 18px;
+    background: #ffffff;
+    border: 1px solid #e2edf2;
+    border-radius: 14px;
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    box-sizing: border-box;
+    box-shadow: 0 3px 12px rgba(25, 70, 90, 0.04);
+}
+
+.main-admin-support-summary-icon {
+    width: 44px;
+    height: 44px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    font-size: 19px;
+    font-weight: 700;
+}
+
+.main-admin-support-summary-card.total
+.main-admin-support-summary-icon {
+    background: #e5f5fb;
+    color: #087fb4;
+}
+
+.main-admin-support-summary-card.open
+.main-admin-support-summary-icon {
+    background: #fff1df;
+    color: #d78300;
+}
+
+.main-admin-support-summary-card.progress
+.main-admin-support-summary-icon {
+    background: #eeeaff;
+    color: #6d5bd0;
+}
+
+.main-admin-support-summary-card.resolved
+.main-admin-support-summary-icon {
+    background: #e7f7ed;
+    color: #24945b;
+}
+
+.main-admin-support-summary-card span {
+    display: block;
+    margin-bottom: 4px;
+    color: #7b8b98;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.main-admin-support-summary-card strong {
+    display: block;
+    color: #18344e;
+    font-size: 25px;
+    line-height: 1;
+}
+
+
+/* =========================================================
+   SOURCE SUMMARY
+   ========================================================= */
+
+.main-admin-support-source-summary {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.main-admin-support-source-item {
+    min-height: 42px;
+    padding: 8px 14px;
+    background: #ffffff;
+    border: 1px solid #e2edf2;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    color: #637584;
+    font-size: 12px;
+    box-sizing: border-box;
+}
+
+.main-admin-support-source-item strong {
+    color: #18344e;
+    font-size: 13px;
+}
+
+.source-dot {
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    display: inline-block;
+}
+
+.source-dot.resident {
+    background: #087fb4;
+}
+
+.source-dot.community-admin {
+    background: #7a63d1;
+}
+
+
+/* =========================================================
+   MAIN TABLE CARD
+   ========================================================= */
+
+.main-admin-support-table-card {
+    width: 100%;
+    background: #ffffff;
+    border: 1px solid #e1edf2;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 4px 14px rgba(25, 70, 90, 0.045);
+}
+
+
+/* =========================================================
+   TABLE HEADER
+   ========================================================= */
+
+.main-admin-support-table-header {
+    min-height: 70px;
+    padding: 16px 20px;
+    border-bottom: 1px solid #edf2f5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-sizing: border-box;
+}
+
+.main-admin-support-table-header h2 {
+    margin: 0 0 3px;
+    color: #18344e;
+    font-size: 18px;
+    font-weight: 700;
+}
+
+.main-admin-support-table-header span {
+    color: #83929d;
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   REFRESH
+   ========================================================= */
+
+.main-admin-support-refresh {
+    width: 36px;
+    height: 36px;
+    border: 1px solid #dce9ee;
+    border-radius: 9px;
+    background: #f8fbfc;
+    color: #087fb4;
+    font-size: 19px;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+.main-admin-support-refresh:hover {
+    background: #e9f7fb;
+}
+
+.main-admin-support-refresh:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   TABS
+   ========================================================= */
+
+.main-admin-support-tabs {
+    padding: 0 20px;
+    border-bottom: 1px solid #edf2f5;
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    overflow-x: auto;
+}
+
+.main-admin-support-tabs button {
+    position: relative;
+    min-height: 46px;
+    padding: 0 15px;
+    border: 0;
+    background: transparent;
+    color: #718390;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.main-admin-support-tabs button::after {
+    content: "";
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 0;
+    height: 2px;
+    background: transparent;
+    border-radius: 3px 3px 0 0;
+}
+
+.main-admin-support-tabs button:hover {
+    color: #087fb4;
+}
+
+.main-admin-support-tabs button.active {
+    color: #087fb4;
+}
+
+.main-admin-support-tabs button.active::after {
+    background: #087fb4;
+}
+
+
+/* =========================================================
+   TOOLBAR
+   ========================================================= */
+
+.main-admin-support-toolbar {
+    min-height: 66px;
+    padding: 12px 20px;
+    background: #f8fbfc;
+    border-bottom: 1px solid #edf2f5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    box-sizing: border-box;
+}
+
+.main-admin-support-search {
+    flex: 1;
+    min-width: 220px;
+}
+
+.main-admin-support-search input {
+    width: 100%;
+    height: 37px;
+    padding: 0 12px;
+    border: 1px solid #dce8ed;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #29465d;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.main-admin-support-search input::placeholder {
+    color: #9ba9b1;
+}
+
+.main-admin-support-search input:focus {
+    border-color: #087fb4;
+    box-shadow: 0 0 0 2px rgba(8, 127, 180, 0.07);
+}
+
+.main-admin-support-toolbar-filters {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+}
+
+.main-admin-support-toolbar-filters select {
+    height: 37px;
+    min-width: 125px;
+    padding: 0 10px;
+    border: 1px solid #dce8ed;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #29465d;
+    font-family: inherit;
+    font-size: 11px;
+    outline: none;
+    cursor: pointer;
+}
+
+.main-admin-support-toolbar-filters select:focus {
+    border-color: #087fb4;
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+   ========================================================= */
+
+.main-admin-support-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.main-admin-support-table-wrapper::-webkit-scrollbar {
+    height: 6px;
+}
+
+.main-admin-support-table-wrapper::-webkit-scrollbar-thumb {
+    background: #c7dce4;
+    border-radius: 10px;
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.main-admin-support-table {
+    width: 100%;
+    min-width: 1000px;
+    border-collapse: collapse;
+    table-layout: auto;
+}
+
+.main-admin-support-table thead {
+    background: #f8fbfc;
+}
+
+.main-admin-support-table th {
+    padding: 11px 12px;
+    border-bottom: 1px solid #e7eef2;
+    color: #6f8190;
+    font-size: 9px;
+    font-weight: 700;
+    text-align: left;
+    text-transform: uppercase;
+    letter-spacing: 0.25px;
+    white-space: nowrap;
+}
+
+.main-admin-support-table td {
+    padding: 13px 12px;
+    border-bottom: 1px solid #edf2f5;
+    color: #536b7c;
+    font-size: 11px;
+    vertical-align: middle;
+}
+
+.main-admin-support-table tbody tr {
+    transition: background 0.16s ease;
+}
+
+.main-admin-support-table tbody tr:hover {
+    background: #f8fcfd;
+}
+
+.main-admin-support-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+
+/* =========================================================
+   TICKET ID
+   ========================================================= */
+
+.main-admin-support-ticket-id {
+    color: #087fb4;
+    font-size: 10px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   RAISED BY
+   ========================================================= */
+
+.main-admin-support-raised-name {
+    color: #405c70;
+    font-size: 11px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   TYPE
+   ========================================================= */
+
+.main-admin-support-type-badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 20px;
+    padding: 3px 7px;
+    border-radius: 5px;
+    background: #eef5f8;
+    color: #5c7382;
+    font-size: 9px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   SUBJECT
+   ========================================================= */
+
+.main-admin-support-subject {
+    display: block;
+    max-width: 210px;
+    color: #29465d;
+    font-size: 11px;
+    font-weight: 600;
+    line-height: 1.35;
+}
+
+
+/* =========================================================
+   DATE
+   ========================================================= */
+
+.main-admin-support-date {
+    color: #7f919d;
+    font-size: 10px;
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   ROLE BADGES
+   ========================================================= */
+
+.main-admin-support-role-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 21px;
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-size: 9px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.main-admin-support-role-badge.resident {
+    background: #e5f5fb;
+    color: #0879a8;
+}
+
+.main-admin-support-role-badge.community-admin {
+    background: #eeeafd;
+    color: #6b59c7;
+}
+
+
+/* =========================================================
+   PRIORITY BADGES
+   ========================================================= */
+
+.main-admin-support-priority-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 21px;
+    padding: 3px 8px;
+    border-radius: 5px;
+    font-size: 9px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.main-admin-support-priority-badge.low {
+    background: #edf5f0;
+    color: #4e7d61;
+}
+
+.main-admin-support-priority-badge.medium {
+    background: #fff5df;
+    color: #b77708;
+}
+
+.main-admin-support-priority-badge.high {
+    background: #fff0eb;
+    color: #d45b32;
+}
+
+.main-admin-support-priority-badge.urgent {
+    background: #ffe8eb;
+    color: #c7374d;
+}
+
+
+/* =========================================================
+   STATUS BADGES
+   ========================================================= */
+
+.main-admin-support-status-badge {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 23px;
+    padding: 3px 9px;
+    border-radius: 20px;
+    font-size: 9px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.main-admin-support-status-badge.open {
+    background: #fff1df;
+    color: #c87500;
+}
+
+.main-admin-support-status-badge.in-progress {
+    background: #eeeaff;
+    color: #6655c4;
+}
+
+.main-admin-support-status-badge.resolved {
+    background: #e5f7ec;
+    color: #238b55;
+}
+
+.main-admin-support-status-badge.large {
+    min-height: 30px;
+    padding: 5px 12px;
+    font-size: 11px;
+}
+
+
+/* =========================================================
+   ACTION BUTTON
+   ========================================================= */
+
+.main-admin-support-action-button {
+    min-height: 28px;
+    padding: 5px 9px;
+    border: 0;
+    background: transparent;
+    color: #087fb4;
+    font-size: 10px;
+    font-weight: 700;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.main-admin-support-action-button:hover {
+    color: #066d9b;
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   STATES
+   ========================================================= */
+
+.main-admin-support-state {
+    min-height: 300px;
+    padding: 40px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    text-align: center;
+    color: #82929c;
+    box-sizing: border-box;
+}
+
+.main-admin-support-state .state-icon {
+    width: 46px;
+    height: 46px;
+    margin-bottom: 12px;
+    border-radius: 50%;
+    background: #e8f6fa;
+    color: #087fb4;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.main-admin-support-state.error .state-icon {
+    background: #ffecee;
+    color: #d84a5d;
+}
+
+.main-admin-support-state h3 {
+    margin: 0 0 6px;
+    color: #38546a;
+    font-size: 15px;
+}
+
+.main-admin-support-state p {
+    max-width: 300px;
+    margin: 0;
+    color: #8a99a2;
+    font-size: 11px;
+    line-height: 1.5;
+}
+
+.main-admin-support-spinner {
+    width: 28px;
+    height: 28px;
+    margin-bottom: 12px;
+    border: 3px solid #dcecf1;
+    border-top-color: #087fb4;
+    border-radius: 50%;
+    animation: mainAdminSupportSpin 0.8s linear infinite;
+}
+
+@keyframes mainAdminSupportSpin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.main-admin-support-retry {
+    margin-top: 14px;
+    padding: 8px 16px;
+    border: 0;
+    border-radius: 7px;
+    background: #087fb4;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   CENTERED MODAL OVERLAY
+   ========================================================= */
+
+.main-admin-support-modal-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 2000;
+    padding: 30px;
+    background: rgba(16, 43, 61, 0.48);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+    backdrop-filter: blur(2px);
+}
+
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+.main-admin-support-modal {
+    width: min(920px, 100%);
+    max-height: calc(100vh - 60px);
+    background: #ffffff;
+    border: 1px solid #dce9ee;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow:
+            0 20px 60px rgba(22, 55, 72, 0.22),
+            0 5px 18px rgba(22, 55, 72, 0.08);
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* =========================================================
+   MODAL HEADER
+   ========================================================= */
+
+.main-admin-support-modal-header {
+    min-height: 82px;
+    padding: 18px 22px;
+    border-bottom: 1px solid #edf2f5;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    box-sizing: border-box;
+    flex-shrink: 0;
+}
+
+.main-admin-support-modal-header h2 {
+    margin: 0;
+    color: #18344e;
+    font-size: 21px;
+    line-height: 1.35;
+}
+
+.main-admin-support-modal-header-right {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.main-admin-support-modal-close {
+    width: 34px;
+    height: 34px;
+    border: 1px solid #dce8ed;
+    border-radius: 9px;
+    background: #f8fbfc;
+    color: #657985;
+    font-size: 23px;
+    line-height: 1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-admin-support-modal-close:hover:not(:disabled) {
+    background: #eef6f8;
+    color: #29465d;
+}
+
+.main-admin-support-modal-close:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   MODAL BODY
+   ========================================================= */
+
+.main-admin-support-modal-body {
+    overflow-y: auto;
+    padding: 0;
+}
+
+.main-admin-support-modal-body::-webkit-scrollbar {
+    width: 6px;
+}
+
+.main-admin-support-modal-body::-webkit-scrollbar-thumb {
+    background: #c7dce4;
+    border-radius: 10px;
+}
+
+
+/* =========================================================
+   DETAIL SECTIONS INSIDE MODAL
+   ========================================================= */
+
+.main-admin-support-modal .main-admin-support-detail-section {
+    padding: 20px 22px;
+    border-bottom: 1px solid #edf2f5;
+}
+
+.main-admin-support-modal .main-admin-support-detail-section h3 {
+    margin: 0 0 14px;
+    color: #29465d;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.main-admin-support-detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+}
+
+.main-admin-support-detail-grid > div {
+    min-width: 0;
+}
+
+.main-admin-support-detail-grid span {
+    display: block;
+    margin-bottom: 4px;
+    color: #91a0a9;
+    font-size: 10px;
+    font-weight: 500;
+}
+
+.main-admin-support-detail-grid strong {
+    display: block;
+    color: #405c70;
+    font-size: 12px;
+    line-height: 1.4;
+    word-break: break-word;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+   ========================================================= */
+
+.main-admin-support-description {
+    padding: 14px;
+    background: #f8fbfc;
+    border: 1px solid #e8f0f3;
+    border-radius: 9px;
+    color: #536b7c;
+    font-size: 12px;
+    line-height: 1.65;
+    white-space: pre-wrap;
+}
+
+
+/* =========================================================
+   EXISTING RESOLUTION
+   ========================================================= */
+
+.main-admin-support-existing-resolution {
+    margin: 18px 22px 0;
+    padding: 14px;
+    background: #f0faf4;
+    border: 1px solid #d9eee1;
+    border-radius: 10px;
+}
+
+.resolution-title {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+    margin-bottom: 7px;
+    color: #258552;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.resolution-title span {
+    width: 18px;
+    height: 18px;
+    border-radius: 50%;
+    background: #d9f1e2;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.main-admin-support-existing-resolution p {
+    margin: 0;
+    color: #526f5e;
+    font-size: 11px;
+    line-height: 1.55;
+}
+
+.main-admin-support-existing-resolution small {
+    display: block;
+    margin-top: 8px;
+    color: #81988a;
+    font-size: 9px;
+}
+
+
+/* =========================================================
+   MANAGE TICKET
+   ========================================================= */
+
+.main-admin-support-update {
+    padding: 20px 22px 22px;
+    background: #fbfdfe;
+}
+
+.main-admin-support-update h3 {
+    margin: 0 0 15px;
+    color: #29465d;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.main-admin-support-update-field {
+    margin-bottom: 14px;
+}
+
+.main-admin-support-update-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #718390;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.4px;
+}
+
+.main-admin-support-update-field select,
+.main-admin-support-update-field textarea {
+    width: 100%;
+    border: 1px solid #dce8ed;
+    border-radius: 8px;
+    background: #ffffff;
+    color: #29465d;
+    font-family: inherit;
+    font-size: 12px;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.main-admin-support-update-field select {
+    height: 39px;
+    padding: 0 11px;
+    cursor: pointer;
+}
+
+.main-admin-support-update-field textarea {
+    min-height: 105px;
+    padding: 11px;
+    resize: vertical;
+    line-height: 1.5;
+}
+
+.main-admin-support-update-field select:focus,
+.main-admin-support-update-field textarea:focus {
+    border-color: #087fb4;
+    box-shadow: 0 0 0 2px rgba(8, 127, 180, 0.08);
+}
+
+
+/* =========================================================
+   MODAL ACTIONS
+   ========================================================= */
+
+.main-admin-support-modal-actions {
+    display: grid;
+    grid-template-columns: 150px 1fr;
+    gap: 10px;
+    align-items: center;
+}
+
+.main-admin-support-cancel-button {
+    width: 100%;
+    min-height: 42px;
+    border: 1px solid #dce8ed;
+    border-radius: 9px;
+    background: #ffffff;
+    color: #5f7482;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.main-admin-support-cancel-button:hover:not(:disabled) {
+    background: #f5f9fa;
+}
+
+.main-admin-support-cancel-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.main-admin-support-update-button {
+    width: 100%;
+    min-height: 42px;
+    border: 0;
+    border-radius: 9px;
+    background: #087fb4;
+    color: #ffffff;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background 0.2s ease, transform 0.15s ease;
+}
+
+.main-admin-support-update-button:hover:not(:disabled) {
+    background: #066d9b;
+}
+
+.main-admin-support-update-button:active:not(:disabled) {
+    transform: translateY(1px);
+}
+
+.main-admin-support-update-button:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1180px) {
+
+    .main-admin-support-page {
+        padding: 24px;
+    }
+
+    .main-admin-support-table {
+        min-width: 950px;
+    }
+
+    .main-admin-support-modal {
+        width: min(850px, 100%);
+    }
+}
+
+
+@media (max-width: 900px) {
+
+    .main-admin-support-summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .main-admin-support-toolbar {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .main-admin-support-search {
+        width: 100%;
+    }
+
+    .main-admin-support-toolbar-filters {
+        width: 100%;
+    }
+
+    .main-admin-support-toolbar-filters select {
+        flex: 1;
+    }
+
+    .main-admin-support-modal-overlay {
+        padding: 20px;
+    }
+
+    .main-admin-support-modal {
+        max-height: calc(100vh - 40px);
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .main-admin-support-page {
+        padding: 18px 14px 30px;
+    }
+
+    .main-admin-support-intro {
+        align-items: flex-start;
+    }
+
+    .main-admin-support-intro h1 {
+        font-size: 23px;
+    }
+
+    .main-admin-support-intro p {
+        font-size: 12px;
+    }
+
+    .main-admin-support-intro-icon {
+        width: 46px;
+        height: 46px;
+        border-radius: 12px;
+        font-size: 21px;
+    }
+
+    .main-admin-support-summary {
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+    }
+
+    .main-admin-support-summary-card {
+        min-height: 85px;
+        padding: 13px;
+        gap: 10px;
+    }
+
+    .main-admin-support-summary-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 9px;
+        font-size: 16px;
+    }
+
+    .main-admin-support-summary-card strong {
+        font-size: 20px;
+    }
+
+    .main-admin-support-summary-card span {
+        font-size: 10px;
+    }
+
+    .main-admin-support-source-summary {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+
+    .main-admin-support-tabs {
+        padding: 0 12px;
+    }
+
+    .main-admin-support-tabs button {
+        padding: 0 10px;
+    }
+
+    .main-admin-support-toolbar {
+        padding: 12px;
+    }
+
+    .main-admin-support-toolbar-filters {
+        flex-direction: column;
+    }
+
+    .main-admin-support-toolbar-filters select {
+        width: 100%;
+    }
+
+    .main-admin-support-modal-overlay {
+        padding: 10px;
+        align-items: center;
+    }
+
+    .main-admin-support-modal {
+        width: 100%;
+        max-height: calc(100vh - 20px);
+        border-radius: 14px;
+    }
+
+    .main-admin-support-modal-header {
+        padding: 15px;
+        align-items: flex-start;
+    }
+
+    .main-admin-support-modal-header h2 {
+        font-size: 18px;
+    }
+
+    .main-admin-support-modal-header-right {
+        gap: 7px;
+    }
+
+    .main-admin-support-modal .main-admin-support-detail-section {
+        padding: 16px;
+    }
+
+    .main-admin-support-detail-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .main-admin-support-existing-resolution {
+        margin: 16px;
+    }
+
+    .main-admin-support-update {
+        padding: 16px;
+    }
+
+    .main-admin-support-modal-actions {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 420px) {
+
+    .main-admin-support-summary {
+        grid-template-columns: 1fr;
+    }
+
+    .main-admin-support-intro-icon {
+        display: none;
+    }
+
+    .main-admin-support-modal-header {
+        gap: 10px;
+    }
+
+    .main-admin-support-modal-header-right {
+        flex-shrink: 0;
+    }
+
+    .main-admin-support-status-badge.large {
+        display: none;
+    }
+
+}

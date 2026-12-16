@@ -1,0 +1,1083 @@
+/* =========================================================
+   ADMIN LAYOUT
+========================================================= */
+
+.admin-layout {
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+
+    background: #f6f9fc;
+
+    color: #153b52;
+
+    font-family:
+            "Inter",
+            "Segoe UI",
+            Arial,
+            sans-serif;
+}
+
+
+/* =========================================================
+   SIDEBAR
+========================================================= */
+
+.admin-layout .admin-sidebar {
+
+    width: 260px;
+    height: 100vh;
+
+    background: #123f5c;
+
+    color: white;
+
+    position: fixed;
+
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 100;
+
+    overflow: hidden;
+
+    transform: translateX(-100%);
+
+    transition:
+            transform 0.25s ease;
+
+}
+
+
+/* =========================================================
+   SIDEBAR OPEN
+========================================================= */
+
+.admin-layout.sidebar-open .admin-sidebar {
+
+    transform: translateX(0);
+
+}
+
+
+/* =========================================================
+   LOGO
+========================================================= */
+
+.admin-layout .admin-logo {
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    padding: 14px 18px 10px;
+
+    flex-shrink: 0;
+}
+
+
+.admin-layout .admin-logo-icon {
+
+    width: 46px;
+    height: 46px;
+
+    border-radius: 12px;
+
+    background: #4c8df6;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 26px;
+    font-weight: 700;
+
+    flex-shrink: 0;
+}
+
+
+.admin-layout .admin-logo h2 {
+
+    margin: 0;
+
+    font-size: 18px;
+
+    white-space: nowrap;
+}
+
+
+.admin-layout .admin-logo span {
+
+    display: block;
+
+    margin-top: 4px;
+
+    font-size: 13px;
+
+    color: #a9c3dc;
+}
+
+
+/* =========================================================
+   MENU
+========================================================= */
+
+.admin-layout .admin-menu {
+
+    padding: 4px 14px;
+
+    overflow: visible;
+
+    flex: 1;
+}
+
+
+.admin-layout .menu-item {
+
+    width: 100%;
+
+    border: none;
+
+    background: transparent;
+
+    color: #b9cbe0;
+
+    padding: 9px 15px;
+
+    margin-bottom: 2px;
+
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    font-size: 14px;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition: 0.2s;
+}
+
+
+.admin-layout .menu-item span {
+
+    width: 20px;
+
+    text-align: center;
+
+    font-size: 17px;
+
+    flex-shrink: 0;
+}
+
+
+.admin-layout .menu-item:hover {
+
+    background: rgba(255, 255, 255, 0.08);
+
+    color: white;
+}
+
+
+.admin-layout .menu-item.active {
+
+    background:
+            linear-gradient(
+                    90deg,
+                    #54b9e8,
+                    #4381ed
+            );
+
+    color: white;
+}
+
+
+/* =========================================================
+   LOGOUT
+========================================================= */
+
+.admin-layout .logout-btn {
+
+    margin: 8px 15px 12px;
+
+    padding: 11px 13px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: rgba(255, 255, 255, 0.08);
+
+    color: #fff;
+
+    cursor: pointer;
+
+    display: flex;
+
+    gap: 12px;
+
+    align-items: center;
+
+    font-size: 14px;
+
+    flex-shrink: 0;
+}
+
+
+.admin-layout .logout-btn:hover {
+
+    background: rgba(255, 255, 255, 0.15);
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+========================================================= */
+
+.admin-layout .admin-main {
+
+    margin-left: 0;
+
+    width: 100%;
+
+    min-height: 100vh;
+
+    padding: 120px 38px 30px;
+
+    box-sizing: border-box;
+
+    overflow-x: hidden;
+
+    transition:
+            margin-left 0.25s ease,
+            width 0.25s ease;
+}
+
+
+/* =========================================================
+   MAIN CONTENT WHEN SIDEBAR IS OPEN
+========================================================= */
+
+.admin-layout.sidebar-open .admin-main {
+
+    margin-left: 260px;
+
+    width: calc(100% - 260px);
+
+}
+
+
+/* =========================================================
+   COMMON ADMIN HEADER
+========================================================= */
+
+.admin-common-header {
+
+    position: fixed;
+
+    top: 0;
+
+    left: 0;
+
+    right: 0;
+
+    height: 90px;
+
+    background: #f6f9fc;
+
+    border-bottom: none;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    padding: 0 38px;
+
+    box-sizing: border-box;
+
+    z-index: 90;
+
+    transition:
+            left 0.25s ease;
+}
+
+
+/* =========================================================
+   HEADER WHEN SIDEBAR IS OPEN
+========================================================= */
+
+.admin-layout.sidebar-open .admin-common-header {
+
+    left: 260px;
+
+}
+
+
+/* =========================================================
+   HEADER LEFT
+========================================================= */
+
+.admin-header-left {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 18px;
+
+    min-width: 0;
+}
+
+
+.admin-header-left > div {
+
+    min-width: 0;
+}
+
+
+.admin-header-label {
+
+    margin: 0 0 3px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.2px;
+
+    color: #6f8ca3;
+}
+
+
+.admin-header-left h1 {
+
+    margin: 0;
+
+    font-size: 24px;
+
+    line-height: 1.2;
+
+    color: #153b52;
+}
+
+
+.admin-header-description {
+
+    margin: 4px 0 0;
+
+    font-size: 13px;
+
+    color: #7890a3;
+}
+
+
+/* =========================================================
+   MENU TOGGLE BUTTON
+========================================================= */
+
+.admin-menu-toggle {
+
+    width: 42px;
+
+    height: 42px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    background: #ffffff;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 5px;
+
+    cursor: pointer;
+
+    flex-shrink: 0;
+
+    padding: 0;
+
+    box-shadow:
+            0 2px 8px rgba(18, 63, 92, 0.08);
+
+    transition:
+            background 0.2s ease,
+            transform 0.2s ease;
+}
+
+
+.admin-menu-toggle:hover {
+
+    background: #eef5fb;
+
+}
+
+
+.admin-menu-toggle span {
+
+    display: block;
+
+    width: 20px;
+
+    height: 2px;
+
+    border-radius: 2px;
+
+    background: #123f5c;
+
+    transition:
+            transform 0.25s ease,
+            opacity 0.25s ease;
+}
+
+
+/* =========================================================
+   MENU BUTTON OPEN STATE
+========================================================= */
+
+
+
+/* =========================================================
+   PROFILE
+========================================================= */
+
+.admin-header-profile {
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    flex-shrink: 0;
+}
+
+
+.admin-header-avatar {
+
+    width: 42px;
+
+    height: 42px;
+
+    border-radius: 50%;
+
+    background: #4c8df6;
+
+    color: white;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    font-size: 16px;
+
+    font-weight: 700;
+}
+
+
+.admin-header-profile-info {
+
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+}
+
+
+.admin-header-profile-info strong {
+
+    font-size: 14px;
+
+    color: #153b52;
+}
+
+
+.admin-header-profile-info span {
+
+    font-size: 12px;
+
+    color: #7890a3;
+}
+
+
+/* =========================================================
+   BACK BUTTON
+========================================================= */
+
+.admin-header-back-btn {
+
+    border: none;
+
+    background: #eef5fb;
+
+    color: #28617f;
+
+    padding: 9px 13px;
+
+    border-radius: 8px;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.admin-header-back-btn:hover {
+
+    background: #e2eef8;
+}
+
+
+/* =========================================================
+   ADMIN VERIFICATION
+========================================================= */
+
+.admin-verification-page {
+    min-height: calc(100vh - 90px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 40px 24px;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   VERIFICATION CARD
+========================================================= */
+
+.admin-verification-card {
+    width: 100%;
+    max-width: 620px;
+
+    padding: 48px 52px;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    border-radius: 18px;
+
+    text-align: center;
+
+    box-shadow:
+            0 12px 35px rgba(18, 63, 92, 0.10);
+}
+
+
+/* =========================================================
+   ICON
+========================================================= */
+
+.admin-verification-icon {
+    width: 72px;
+    height: 72px;
+
+    margin: 0 auto 24px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 30px;
+    font-weight: 700;
+}
+
+
+/* PENDING ICON */
+
+.pending-icon {
+    background: #fff4d6;
+    color: #d89b00;
+}
+
+
+/* REJECTED ICON */
+
+.rejected-icon {
+    background: #ffe5e5;
+    color: #d93025;
+}
+
+
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.verification-content {
+    width: 100%;
+}
+
+
+/* =========================================================
+   SMALL LABEL
+========================================================= */
+
+.verification-label {
+    margin-bottom: 9px;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    letter-spacing: 1.8px;
+}
+
+
+/* PENDING LABEL */
+
+.pending-label {
+    color: #d89b00;
+}
+
+
+/* REJECTED LABEL */
+
+.rejected-label {
+    color: #d93025;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.admin-verification-card h1 {
+    margin: 0 0 16px;
+
+    color: #123d55;
+
+    font-size: 32px;
+    line-height: 1.2;
+
+    font-weight: 800;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.verification-description {
+    max-width: 500px;
+
+    margin: 0 auto 10px;
+
+    color: #667f90;
+
+    font-size: 15px;
+    line-height: 1.65;
+}
+
+
+/* =========================================================
+   STATUS BOX
+========================================================= */
+
+.verification-status-box {
+    width: 100%;
+
+    margin: 28px 0;
+
+    padding: 17px 20px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #f0dfb0;
+
+    border-radius: 11px;
+
+    background: #fffaf0;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    text-align: left;
+}
+
+
+.verification-status-box span {
+    color: #687f8f;
+
+    font-size: 13px;
+    font-weight: 600;
+}
+
+
+.verification-status-box strong {
+    color: #c58a00;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    letter-spacing: 0.8px;
+}
+
+
+/* =========================================================
+   REJECTION REASON
+========================================================= */
+
+.verification-reason {
+    width: 100%;
+
+    margin: 28px 0;
+
+    padding: 20px 22px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #f3c4c4;
+
+    border-left: 4px solid #d93025;
+
+    border-radius: 11px;
+
+    background: #fff7f7;
+
+    text-align: left;
+}
+
+
+.reason-title {
+    margin-bottom: 9px;
+
+    color: #b42318;
+
+    font-size: 13px;
+    font-weight: 800;
+}
+
+
+.verification-reason p {
+    margin: 0;
+
+    color: #5f6265;
+
+    font-size: 14px;
+    line-height: 1.65;
+
+    overflow-wrap: anywhere;
+}
+
+
+/* =========================================================
+   NOTE
+========================================================= */
+
+.verification-note {
+    margin: 26px auto 0;
+
+    max-width: 500px;
+
+    color: #7890a3;
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =========================================================
+   RESUBMIT BUTTON
+========================================================= */
+
+.verification-resubmit-btn {
+    min-width: 210px;
+
+    margin-top: 8px;
+
+    padding: 13px 24px;
+
+    border: none;
+    border-radius: 9px;
+
+    background: #d93025;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+            0 6px 16px rgba(217, 48, 37, 0.18);
+
+    transition:
+            background 0.2s ease,
+            transform 0.2s ease,
+            box-shadow 0.2s ease;
+}
+
+
+.verification-resubmit-btn:hover {
+    background: #b42318;
+
+    transform: translateY(-1px);
+
+    box-shadow:
+            0 8px 20px rgba(217, 48, 37, 0.22);
+}
+
+
+.verification-resubmit-btn:active {
+    transform: translateY(0);
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 600px) {
+
+    .admin-verification-page {
+        padding: 25px 16px;
+    }
+
+    .admin-verification-card {
+        padding: 36px 24px;
+        border-radius: 15px;
+    }
+
+    .admin-verification-icon {
+        width: 64px;
+        height: 64px;
+
+        margin-bottom: 20px;
+    }
+
+    .admin-verification-card h1 {
+        font-size: 27px;
+    }
+
+    .verification-description {
+        font-size: 14px;
+    }
+
+    .verification-status-box {
+        padding: 15px 16px;
+    }
+
+    .verification-reason {
+        padding: 18px;
+    }
+
+    .verification-resubmit-btn {
+        width: 100%;
+    }
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 900px) {
+
+    .admin-layout .admin-sidebar {
+
+        width: 220px;
+
+    }
+
+
+    .admin-layout.sidebar-open .admin-common-header {
+
+        left: 220px;
+
+    }
+
+    .admin-layout.sidebar-open .admin-main {
+        margin-left: 260px;
+        width: calc(100% - 260px);
+    }
+
+    .admin-common-header {
+
+        padding: 0 28px;
+
+    }
+
+
+    .admin-layout .admin-main {
+
+        padding: 120px 28px 25px;
+
+    }
+
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 700px) {
+
+    .admin-layout .admin-sidebar {
+
+        width: 280px;
+
+        max-width: 82vw;
+
+    }
+
+
+    .admin-layout.sidebar-open .admin-common-header {
+
+        left: 0;
+
+    }
+
+
+    .admin-layout.sidebar-open .admin-main {
+
+        margin-left: 0;
+
+        width: 100%;
+
+    }
+
+
+    .admin-common-header {
+
+        height: 80px;
+
+        padding: 0 16px;
+
+    }
+
+
+    .admin-header-left {
+
+        gap: 10px;
+
+    }
+
+
+    .admin-header-left h1 {
+
+        font-size: 19px;
+
+    }
+
+
+    .admin-header-profile-info {
+
+        display: none;
+
+    }
+
+
+    .admin-header-avatar {
+
+        width: 38px;
+
+        height: 38px;
+
+        font-size: 14px;
+
+    }
+
+
+    .admin-header-description {
+
+        display: none;
+
+    }
+
+
+    .admin-layout .admin-main {
+
+        padding: 100px 16px 20px;
+
+    }
+
+
+    .admin-menu-toggle {
+
+        width: 40px;
+
+        height: 40px;
+
+    }
+
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 450px) {
+
+    .admin-layout .admin-sidebar {
+
+        width: 270px;
+
+        max-width: 85vw;
+
+    }
+
+
+    .admin-common-header {
+
+        padding: 0 12px;
+
+    }
+
+
+    .admin-header-left h1 {
+
+        font-size: 17px;
+
+    }
+
+
+    .admin-header-label {
+
+        font-size: 9px;
+
+    }
+
+
+    .admin-header-back-btn {
+
+        padding: 7px 9px;
+
+        font-size: 12px;
+
+    }
+
+}

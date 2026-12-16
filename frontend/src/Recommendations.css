@@ -1,0 +1,375 @@
+/* =====================================================
+   RECOMMENDATIONS PAGE
+   ===================================================== */
+
+.recommendations-container {
+    margin-top: 28px;
+    padding: 30px;
+
+    background: #ffffff;
+
+    border: 1px solid #e4e9e7;
+    border-radius: 16px;
+
+    box-shadow: 0 4px 16px rgba(15, 23, 42, 0.04);
+}
+
+
+/* =====================================================
+   TOP HEADING
+   ===================================================== */
+
+.recommendations-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    gap: 30px;
+    padding-bottom: 24px;
+
+    border-bottom: 1px solid #edf0ee;
+}
+
+
+.recommendations-label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.8px;
+
+    color: #6d8d7b;
+}
+
+
+.recommendations-heading h2 {
+    margin: 0 0 8px;
+
+    font-size: 24px;
+    font-weight: 700;
+
+    color: #1d2a24;
+}
+
+
+.recommendations-heading p {
+    margin: 0;
+
+    max-width: 680px;
+
+    font-size: 14px;
+    line-height: 1.6;
+
+    color: #748079;
+}
+
+
+/* =====================================================
+   SEARCH
+   ===================================================== */
+
+.recommendations-search {
+    width: 400px;
+    height: 46px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 0 16px;
+
+    border: 1px solid #dfe5e2;
+    border-radius: 24px;
+
+    background: #ffffff;
+}
+
+
+.search-icon {
+    margin-right: 8px;
+
+    font-size: 20px;
+    color: #8a9690;
+}
+
+
+.recommendations-search input {
+    width: 100%;
+
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    font-size: 13px;
+    color: #26332d;
+}
+
+
+.recommendations-search input::placeholder {
+    color: #9aa49f;
+}
+
+
+/* =====================================================
+   RECOMMENDATION LIST
+   ===================================================== */
+
+.recommendation-list {
+    display: flex;
+    flex-direction: column;
+
+    gap: 14px;
+
+    margin-top: 24px;
+}
+
+
+/* =====================================================
+   RECOMMENDATION ITEM
+   ===================================================== */
+
+.recommendation-item {
+    display: flex;
+    align-items: center;
+
+    min-height: 86px;
+
+    padding: 18px 20px;
+
+    border: 1px solid #e1e7e3;
+    border-radius: 11px;
+
+    background: #f8faf9;
+
+    transition:
+            transform 0.2s ease,
+            box-shadow 0.2s ease,
+            border-color 0.2s ease;
+}
+
+
+.recommendation-item:hover {
+    transform: translateY(-2px);
+
+    border-color: #cfdad4;
+
+    box-shadow: 0 5px 14px rgba(15, 23, 42, 0.06);
+}
+
+
+/* =====================================================
+   NUMBER
+   ===================================================== */
+
+.recommendation-number {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-right: 17px;
+
+    border-radius: 50%;
+
+    background: #e7f1eb;
+
+    color: #4e715b;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   CONTENT
+   ===================================================== */
+
+.recommendation-content {
+    flex: 1;
+}
+
+
+.recommendation-content h3 {
+    margin: 0 0 6px;
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: #27352e;
+}
+
+
+.recommendation-content p {
+    margin: 0;
+
+    font-size: 13px;
+    line-height: 1.55;
+
+    color: #748079;
+}
+
+
+/* =====================================================
+   LIGHTBULB
+   ===================================================== */
+
+.recommendation-light {
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-left: 15px;
+
+    border-radius: 10px;
+
+    background: #edf5ef;
+
+    font-size: 18px;
+}
+
+
+/* =====================================================
+   EMPTY / ERROR
+   ===================================================== */
+
+.recommendations-empty {
+    padding: 45px 20px;
+
+    text-align: center;
+
+    border: 1px dashed #d9e0dc;
+    border-radius: 12px;
+
+    background: #fafcfb;
+}
+
+
+.recommendations-empty > span {
+    font-size: 28px;
+    color: #8c9992;
+}
+
+
+.recommendations-empty h3 {
+    margin: 10px 0 5px;
+
+    font-size: 16px;
+
+    color: #34423b;
+}
+
+
+.recommendations-empty p {
+    margin: 0;
+
+    font-size: 13px;
+
+    color: #87928c;
+}
+
+
+/* =====================================================
+   FOOTER NOTE
+   ===================================================== */
+
+.recommendations-footer {
+    display: flex;
+    align-items: flex-start;
+
+    gap: 14px;
+
+    margin-top: 22px;
+    padding: 18px 20px;
+
+    border-radius: 11px;
+
+    background: #f5f8f6;
+
+    border: 1px solid #e4e9e6;
+}
+
+
+.recommendations-footer-icon {
+    width: 34px;
+    height: 34px;
+    min-width: 34px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 9px;
+
+    background: #e8f1eb;
+
+    font-size: 17px;
+}
+
+
+.recommendations-footer strong {
+    display: block;
+
+    margin-bottom: 4px;
+
+    font-size: 14px;
+
+    color: #34423b;
+}
+
+
+.recommendations-footer p {
+    margin: 0;
+
+    font-size: 12px;
+    line-height: 1.5;
+
+    color: #7d8983;
+}
+
+
+/* =====================================================
+   RESPONSIVE
+   ===================================================== */
+
+@media (max-width: 900px) {
+
+    .recommendations-heading {
+        flex-direction: column;
+    }
+
+    .recommendations-search {
+        width: 100%;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .recommendations-container {
+        margin-top: 20px;
+        padding: 20px;
+    }
+
+    .recommendations-heading h2 {
+        font-size: 21px;
+    }
+
+    .recommendation-item {
+        align-items: flex-start;
+    }
+
+    .recommendation-light {
+        display: none;
+    }
+
+}

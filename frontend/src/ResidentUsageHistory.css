@@ -1,0 +1,391 @@
+.resident-page {
+    min-height: 100vh;
+    display: flex;
+    background: #f5f9fc;
+    color: #18324a;
+}
+
+
+/* SIDEBAR */
+
+.resident-sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #ffffff;
+    border-right: 1px solid #e4edf3;
+    display: flex;
+    flex-direction: column;
+    padding: 28px 18px;
+    box-sizing: border-box;
+}
+
+.resident-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 10px 30px;
+}
+
+.resident-logo-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 12px;
+    background: #0c8fc6;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.resident-logo h2 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.resident-logo span {
+    display: block;
+    margin-top: 4px;
+    font-size: 11px;
+    color: #8aa0b2;
+}
+
+
+/* MENU */
+
+.resident-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.resident-menu-item {
+    border: none;
+    background: transparent;
+    padding: 13px 15px;
+    border-radius: 10px;
+    text-align: left;
+    font-size: 14px;
+    color: #61788b;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.resident-menu-item span {
+    width: 22px;
+    font-size: 17px;
+}
+
+.resident-menu-item:hover {
+    background: #eef8fc;
+    color: #078bc2;
+}
+
+.resident-menu-item.active {
+    background: #e9f7fc;
+    color: #078bc2;
+    font-weight: 600;
+}
+
+
+/* LOGOUT */
+
+.resident-logout {
+    margin-top: auto;
+    border: none;
+    background: transparent;
+    padding: 13px 15px;
+    text-align: left;
+    font-size: 14px;
+    color: #7c8e9b;
+    cursor: pointer;
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.resident-logout:hover {
+    color: #d9534f;
+}
+
+
+/* MAIN */
+
+.resident-main {
+    flex: 1;
+    padding: 36px 48px;
+    overflow-x: hidden;
+}
+
+
+/* HEADER */
+
+.resident-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 30px;
+}
+
+.resident-welcome {
+    margin: 0 0 6px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #8499a9;
+}
+
+.resident-header h1 {
+    margin: 0;
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.resident-profile {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+}
+
+.resident-avatar {
+    width: 43px;
+    height: 43px;
+    border-radius: 50%;
+    background: #dff3fa;
+    color: #078bc2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 700;
+}
+
+.resident-profile strong,
+.resident-profile span {
+    display: block;
+}
+
+.resident-profile strong {
+    font-size: 14px;
+}
+
+.resident-profile span {
+    margin-top: 3px;
+    font-size: 11px;
+    color: #91a2af;
+}
+
+
+
+
+/* SECTION */
+
+.section-title {
+    margin-bottom: 17px;
+}
+
+.section-title > span {
+    font-size: 10px;
+    letter-spacing: 2px;
+    font-weight: 700;
+    color: #8da0ae;
+}
+
+.section-title h2 {
+    margin: 6px 0 0;
+    font-size: 20px;
+}
+
+
+/* SUMMARY */
+
+.usage-summary-section,
+.household-section,
+.history-section {
+    margin-bottom: 35px;
+}
+
+.usage-summary-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.history-card {
+    background: white;
+    border: 1px solid #e6eef3;
+    border-radius: 14px;
+    padding: 22px;
+}
+
+.history-icon {
+    width: 39px;
+    height: 39px;
+    border-radius: 10px;
+    background: #eaf8fc;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.history-card span {
+    display: block;
+    font-size: 12px;
+    color: #8296a5;
+}
+
+.history-card strong {
+    display: block;
+    font-size: 25px;
+    margin: 7px 0;
+}
+
+.history-card small {
+    color: #9aabb7;
+    font-size: 11px;
+}
+
+
+/* HOUSEHOLD */
+
+.household-cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+}
+
+.info-card {
+    background: white;
+    border: 1px solid #e6eef3;
+    border-radius: 14px;
+    padding: 21px;
+}
+
+.info-card span {
+    display: block;
+    color: #8296a5;
+    font-size: 12px;
+    margin-bottom: 8px;
+}
+
+.info-card strong {
+    font-size: 21px;
+}
+
+.active-status {
+    color: #18936a;
+}
+
+
+/* TABLE */
+
+.history-table-card {
+    background: white;
+    border: 1px solid #e6eef3;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.history-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.history-table-wrapper table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.history-table-wrapper th {
+    background: #f8fbfd;
+    color: #8296a5;
+    font-size: 10px;
+    letter-spacing: 1px;
+    font-weight: 700;
+    padding: 16px 20px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.history-table-wrapper td {
+    padding: 17px 20px;
+    border-top: 1px solid #edf2f5;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.history-table-wrapper tbody tr:hover {
+    background: #fbfdfe;
+}
+
+.usage-value {
+    color: #078bc2;
+    font-weight: 700;
+}
+
+
+/* MESSAGE */
+
+.history-message {
+    background: white;
+    border: 1px solid #e6eef3;
+    border-radius: 14px;
+    padding: 30px;
+    text-align: center;
+    color: #8296a5;
+    font-size: 13px;
+}
+
+.history-message.error {
+    color: #d9534f;
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+
+    .resident-sidebar {
+        width: 220px;
+    }
+
+    .resident-main {
+        padding: 28px;
+    }
+
+    .usage-summary-cards,
+    .household-cards {
+        grid-template-columns: 1fr;
+    }
+}
+
+
+@media (max-width: 650px) {
+
+    .resident-sidebar {
+        display: none;
+    }
+
+    .resident-main {
+        padding: 20px;
+    }
+
+    .resident-header {
+        align-items: flex-start;
+    }
+
+    .resident-community {
+        padding: 25px;
+    }
+
+    .community-drop {
+        display: none;
+    }
+
+    .resident-community h2 {
+        font-size: 22px;
+    }
+}

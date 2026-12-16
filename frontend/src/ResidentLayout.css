@@ -1,0 +1,481 @@
+/* =========================================
+   RESIDENT LAYOUT
+========================================= */
+
+.resident-layout {
+    min-height: 100vh;
+    background: #f5f9fc;
+    color: #18324a;
+}
+
+
+/* =========================================
+   SIDEBAR
+========================================= */
+
+.resident-layout .resident-sidebar {
+    width: 250px;
+    height: 100vh;
+
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+
+    background: #087fb4 !important;
+
+    border-right: none;
+
+    display: flex;
+    flex-direction: column;
+
+    padding: 28px 18px 25px;
+
+    box-sizing: border-box;
+
+    z-index: 1000;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+
+    transform: translateX(-100%);
+
+    transition: transform 0.25s ease;
+}
+
+
+/* OPEN */
+
+.resident-layout.resident-sidebar-open .resident-sidebar {
+    transform: translateX(0);
+}
+
+
+/* =========================================
+   LOGO
+========================================= */
+
+.resident-layout .resident-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    margin-bottom: 35px;
+}
+
+.resident-layout .resident-logo-icon {
+    width: 50px;
+    height: 50px;
+
+    border-radius: 14px;
+
+    background: rgba(255, 255, 255, 0.18);
+
+    color: #ffffff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 23px;
+    font-weight: 800;
+
+    flex-shrink: 0;
+}
+
+.resident-layout .resident-logo h2 {
+    margin: 0;
+
+    font-size: 19px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.resident-layout .resident-logo span {
+    display: block;
+
+    margin-top: 4px;
+
+    font-size: 11px;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+
+/* =========================================
+   MENU
+========================================= */
+
+.resident-layout .resident-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+.resident-layout .resident-menu-item {
+    width: 100%;
+
+    border: none;
+    background: transparent;
+
+    padding: 14px 13px;
+
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 13px;
+
+    color: #ffffff;
+
+    font-size: 13px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    text-align: left;
+
+    transition:
+            background 0.2s ease,
+            color 0.2s ease;
+}
+
+
+.resident-layout .resident-menu-item span {
+    width: 21px;
+
+    text-align: center;
+
+    font-size: 17px;
+}
+
+.resident-layout .resident-menu-item:hover {
+    background: rgba(255, 255, 255, 0.13);
+    color: #ffffff;
+}
+
+.resident-layout .resident-menu-item.active {
+    background: rgba(255, 255, 255, 0.22);
+    color: #ffffff;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   LOGOUT
+========================================= */
+
+.resident-layout .resident-logout {
+    margin-top: auto;
+
+    width: 100%;
+
+    border: none;
+    background: transparent;
+
+    padding: 12px 13px;
+
+    border-radius: 10px;
+
+    display: flex;
+    align-items: center;
+
+    gap: 12px;
+
+    color: #d9534f;
+
+    font-size: 12px;
+    font-weight: 600;
+
+    cursor: pointer;
+
+    text-align: left;
+}
+
+.resident-layout .resident-logout:hover {
+    background: #fff3f3;
+}
+
+
+/* =========================================
+   MAIN
+========================================= */
+
+.resident-layout .resident-main {
+    width: 100%;
+    margin-left: 0;
+
+    min-height: 100vh;
+
+    padding: 36px 48px;
+
+    box-sizing: border-box;
+
+    overflow-x: hidden;
+
+    transition:
+            margin-left 0.25s ease,
+            width 0.25s ease;
+}
+
+/* =========================================
+   SIDEBAR OPEN → MAIN CONTENT COMPRESSES
+========================================= */
+
+.resident-layout.resident-sidebar-open .resident-main {
+    margin-left: 250px;
+
+    width: calc(100% - 250px);
+}
+
+
+/* =========================================
+   HEADER
+========================================= */
+
+.resident-layout .resident-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 30px;
+}
+
+.resident-layout .resident-header-left {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.resident-layout .resident-welcome {
+    margin: 0 0 5px;
+
+    font-size: 9px;
+
+    font-weight: 700;
+
+    letter-spacing: 1.5px;
+
+    color: #8ba0ae;
+}
+
+.resident-layout .resident-header h1 {
+    margin: 0;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    color: #18324a;
+}
+
+
+/* =========================================
+   HAMBURGER
+========================================= */
+
+.resident-layout .resident-menu-toggle {
+    width: 43px;
+    height: 43px;
+
+    border: 1px solid #e2ebf1;
+
+    border-radius: 11px;
+
+    background: #ffffff;
+
+    display: flex;
+    flex-direction: column;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 5px;
+
+    cursor: pointer;
+
+    flex-shrink: 0;
+
+    box-shadow: 0 4px 14px rgba(25, 65, 90, 0.06);
+}
+
+.resident-layout .resident-menu-toggle span {
+    width: 19px;
+    height: 2px;
+
+    border-radius: 5px;
+
+    background: #2563eb;
+
+    transition:
+            transform 0.25s ease,
+            opacity 0.25s ease;
+}
+
+
+
+
+
+/* =========================================
+   HEADER RIGHT
+========================================= */
+
+.resident-layout .resident-header-right {
+    display: flex;
+    align-items: center;
+}
+
+.resident-layout .resident-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.resident-layout .resident-avatar {
+    width: 38px;
+    height: 38px;
+
+    border-radius: 50%;
+
+    background: #eaf2ff;
+
+    color: #2563eb;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.resident-layout .resident-profile strong {
+    display: block;
+
+    font-size: 12px;
+}
+
+.resident-layout .resident-profile span {
+    display: block;
+
+    margin-top: 2px;
+
+    font-size: 10px;
+
+    color: #91a3af;
+}
+
+
+/* =========================================
+   PAGE CONTENT
+========================================= */
+
+.resident-layout .resident-page-content {
+    width: 100%;
+}
+
+
+.resident-layout .resident-notification-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.resident-layout .resident-notification-badge {
+    min-width: 20px;
+    height: 20px;
+    padding: 0 6px;
+
+    border-radius: 10px;
+
+    background: #e53935;
+    color: #ffffff;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    box-sizing: border-box;
+}
+
+
+
+
+.resident-layout .resident-notification-badge {
+    min-width: 20px;
+    height: 20px;
+    padding: 0 6px;
+
+    border-radius: 10px;
+
+    background: #e53935;
+    color: #ffffff;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    box-sizing: border-box;
+}
+/* =========================================
+   MOBILE
+========================================= */
+
+
+
+
+@media (max-width: 650px) {
+
+    .resident-layout .resident-sidebar {
+        width: 280px;
+        max-width: 82vw;
+    }
+
+    .resident-layout .resident-main {
+        width: 100%;
+        margin-left: 0;
+
+        padding: 20px;
+
+        transition:
+                margin-left 0.25s ease,
+                width 0.25s ease;
+    }
+
+    .resident-layout.resident-sidebar-open .resident-main {
+        margin-left: 280px;
+        width: calc(100% - 280px);
+    }
+
+
+    .resident-layout .resident-header {
+        margin-bottom: 22px;
+    }
+
+    .resident-layout .resident-header h1 {
+        font-size: 21px;
+    }
+
+    .resident-layout .resident-header-right {
+        display: none;
+    }
+
+    .resident-layout .resident-welcome {
+        font-size: 8px;
+    }
+
+    .resident-layout .resident-menu-toggle {
+        width: 41px;
+        height: 41px;
+    }
+}

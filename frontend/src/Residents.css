@@ -1,0 +1,1457 @@
+/* =========================================================
+   RESIDENTS PAGE
+   ========================================================= */
+
+* {
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MAIN PAGE
+   ========================================================= */
+
+.residents-page {
+    min-height: 100vh;
+
+    display: flex;
+
+    background: #f7fbfd;
+
+    color: #18334d;
+
+    font-family:
+            Inter,
+            -apple-system,
+            BlinkMacSystemFont,
+            "Segoe UI",
+            sans-serif;
+}
+
+
+/* =========================================================
+   MAIN CONTENT
+   ========================================================= */
+
+.residents-main {
+    flex: 1;
+
+    min-width: 0;
+
+    padding: 10px 28px 40px 18px;
+
+    overflow-y: auto;
+}
+
+
+/* =========================================================
+   HEADER
+   ========================================================= */
+
+.residents-header {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 25px;
+
+    margin-bottom: 24px;
+}
+
+
+.page-label {
+    margin: 0 0 5px 0;
+
+    color: #159dcc;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    letter-spacing: 1px;
+}
+
+
+.residents-header h1 {
+    margin: 0;
+
+    color: #18334d;
+
+    font-size: 28px;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+}
+
+
+.header-description {
+    margin: 7px 0 0 0;
+
+    color: #71879a;
+
+    font-size: 14px;
+
+    line-height: 1.5;
+}
+
+
+.header-description strong {
+    color: #35536c;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   ADMIN PROFILE
+   ========================================================= */
+
+.admin-profile {
+    display: flex;
+
+    align-items: center;
+
+    gap: 11px;
+
+    flex-shrink: 0;
+}
+
+
+.profile-avatar {
+    width: 42px;
+
+    height: 42px;
+
+    border-radius: 50%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    background: #dff4fb;
+
+    color: #159dcc;
+
+    font-size: 16px;
+
+    font-weight: 700;
+}
+
+
+.admin-profile > div:last-child {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 2px;
+}
+
+
+.admin-profile strong {
+    color: #18334d;
+
+    font-size: 14px;
+
+    font-weight: 700;
+}
+
+
+.admin-profile span {
+    color: #7a8f9f;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   TOP TOOLBAR
+   ========================================================= */
+
+.directory-toolbar {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+    margin-bottom: 18px;
+}
+
+
+.household-count {
+    color: #5f778a;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+.add-resident-btn {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 8px;
+
+    min-height: 42px;
+
+    padding: 0 18px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #159dcc;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+            background 0.2s ease,
+            transform 0.2s ease;
+}
+
+
+.add-resident-btn span {
+    font-size: 20px;
+
+    line-height: 1;
+
+    font-weight: 400;
+}
+
+
+.add-resident-btn:hover {
+    background: #118db8;
+
+    transform: translateY(-1px);
+}
+
+
+/* =========================================================
+   FILTER ROW
+   ========================================================= */
+
+.filter-row {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+
+    gap: 18px;
+
+    margin-bottom: 18px;
+}
+
+
+/* =========================================================
+   SEARCH
+   ========================================================= */
+
+.search-box {
+    width: 430px;
+
+    max-width: 100%;
+
+    height: 44px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    padding: 0 14px;
+
+    background: #ffffff;
+
+    border: 1px solid #dbe7ed;
+
+    border-radius: 9px;
+
+    box-shadow: 0 2px 8px rgba(24, 51, 77, 0.03);
+}
+
+
+.search-box > span {
+    color: #7e95a5;
+
+    font-size: 21px;
+
+    line-height: 1;
+}
+
+
+.search-box input {
+    flex: 1;
+
+    min-width: 0;
+
+    border: none;
+
+    outline: none;
+
+    background: transparent;
+
+    color: #35536c;
+
+    font-family: inherit;
+
+    font-size: 13px;
+}
+
+
+.search-box input::placeholder {
+    color: #9aabb7;
+}
+
+
+/* =========================================================
+   SORT SECTION
+   ========================================================= */
+
+.sort-section {
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 9px;
+
+    color: #71879a;
+
+    font-size: 13px;
+}
+
+
+.sort-section select {
+    height: 40px;
+
+    padding: 0 32px 0 12px;
+
+    border: 1px solid #dbe7ed;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #49657a;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    outline: none;
+
+    cursor: pointer;
+}
+
+
+.sort-section select:focus {
+    border-color: #159dcc;
+}
+
+
+.sort-direction {
+    height: 40px;
+
+    padding: 0 13px;
+
+    border: 1px solid #dbe7ed;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #49657a;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.sort-direction:hover {
+    background: #f4f9fb;
+}
+
+
+/* =========================================================
+   TABLE CARD
+   ========================================================= */
+
+.residents-table-card {
+    width: 100%;
+
+    background: #ffffff;
+
+    border: 1px solid #e4edf2;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+
+    box-shadow:
+            0 3px 14px rgba(24, 51, 77, 0.04);
+}
+
+
+/* =========================================================
+   TABLE WRAPPER
+   ========================================================= */
+
+.table-wrapper {
+    width: 100%;
+
+    overflow-x: auto;
+}
+
+
+.table-wrapper table {
+    width: 100%;
+
+    min-width: 1050px;
+
+    border-collapse: collapse;
+}
+
+
+.table-wrapper thead {
+    background: #f7fafc;
+}
+
+
+.table-wrapper th {
+    padding: 14px 16px;
+
+    border-bottom: 1px solid #e5edf2;
+
+    color: #7890a1;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    letter-spacing: 0.7px;
+
+    text-align: left;
+
+    white-space: nowrap;
+}
+
+
+.table-wrapper td {
+    padding: 15px 16px;
+
+    border-bottom: 1px solid #edf2f5;
+
+    color: #49657a;
+
+    font-size: 13px;
+
+    vertical-align: middle;
+}
+
+
+.table-wrapper tbody tr:last-child td {
+    border-bottom: none;
+}
+
+
+.table-wrapper tbody tr:hover {
+    background: #fbfdfe;
+}
+
+
+/* =========================================================
+   RESIDENT NAME
+   ========================================================= */
+
+.resident-name {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    min-width: 190px;
+}
+
+
+.resident-avatar {
+    width: 36px;
+
+    height: 36px;
+
+    flex-shrink: 0;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background: #e5f6fb;
+
+    color: #159dcc;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+.resident-name > div:last-child {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 3px;
+
+    min-width: 0;
+}
+
+
+.resident-name strong {
+    color: #29465d;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+
+.resident-name span {
+    color: #8a9daa;
+
+    font-size: 11px;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.status {
+    display: inline-flex;
+
+    align-items: center;
+
+    gap: 6px;
+
+    padding: 5px 9px;
+
+    border-radius: 20px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+
+.status > span {
+    width: 6px;
+
+    height: 6px;
+
+    border-radius: 50%;
+
+    display: block;
+}
+
+
+.status.active {
+    background: #e8f8f1;
+
+    color: #16865b;
+}
+
+
+.status.active > span {
+    background: #24a66f;
+}
+
+
+.status.pending {
+    background: #fff6df;
+
+    color: #b17a15;
+}
+
+
+.status.pending > span {
+    background: #e5a72c;
+}
+
+
+/* =========================================================
+   ACTION BUTTONS
+   ========================================================= */
+
+.action-buttons {
+    display: flex;
+
+    align-items: center;
+
+    gap: 7px;
+
+    white-space: nowrap;
+}
+
+
+.edit-btn,
+.remove-btn {
+    height: 32px;
+
+    padding: 0 11px;
+
+    border-radius: 7px;
+
+    font-family: inherit;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+            background 0.2s ease,
+            border-color 0.2s ease;
+}
+
+
+.edit-btn {
+    border: 1px solid #cce7f0;
+
+    background: #f1fbfe;
+
+    color: #159dcc;
+}
+
+
+.edit-btn:hover {
+    background: #e2f7fc;
+
+    border-color: #9fd8e8;
+}
+
+
+.remove-btn {
+    border: 1px solid #f0d2d2;
+
+    background: #fff7f7;
+
+    color: #d95d5d;
+}
+
+
+.remove-btn:hover {
+    background: #fff0f0;
+
+    border-color: #e6b5b5;
+}
+
+
+/* =========================================================
+   LOADING STATE
+   ========================================================= */
+
+.loading-state {
+    min-height: 260px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    color: #7d93a3;
+
+    font-size: 14px;
+}
+
+
+/* =========================================================
+   EMPTY STATE
+   ========================================================= */
+
+.empty-state {
+    min-height: 300px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    justify-content: center;
+
+    padding: 40px 20px;
+
+    text-align: center;
+}
+
+
+.empty-icon {
+    width: 58px;
+
+    height: 58px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    margin-bottom: 15px;
+
+    border-radius: 50%;
+
+    background: #eaf7fb;
+
+    color: #159dcc;
+
+    font-size: 26px;
+}
+
+
+.empty-state h3 {
+    margin: 0 0 7px 0;
+
+    color: #29465d;
+
+    font-size: 17px;
+}
+
+
+.empty-state p {
+    margin: 0 0 18px 0;
+
+    color: #8498a6;
+
+    font-size: 13px;
+}
+
+
+.empty-state button {
+    height: 40px;
+
+    padding: 0 16px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #159dcc;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+}
+
+
+.empty-state button:hover {
+    background: #118db8;
+}
+
+
+/* =========================================================
+   SUMMARY
+   ========================================================= */
+
+.resident-summary {
+    display: flex;
+
+    gap: 16px;
+
+    margin-top: 20px;
+}
+
+
+.summary-card {
+    flex: 1;
+
+    min-height: 100px;
+
+    display: flex;
+
+    flex-direction: column;
+
+    justify-content: center;
+
+    gap: 7px;
+
+    padding: 18px 20px;
+
+    background: #ffffff;
+
+    border: 1px solid #e4edf2;
+
+    border-radius: 11px;
+
+    box-shadow:
+            0 3px 12px rgba(24, 51, 77, 0.03);
+}
+
+
+.summary-card span {
+    color: #7890a1;
+
+    font-size: 12px;
+
+    font-weight: 600;
+}
+
+
+.summary-card strong {
+    color: #18334d;
+
+    font-size: 25px;
+
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   EDIT RESIDENT MODAL OVERLAY
+   IMPORTANT:
+   OUTSIDE RESPONSIVE MEDIA QUERIES
+   ========================================================= */
+
+.edit-resident-modal-overlay {
+    position: fixed !important;
+
+    top: 0 !important;
+    left: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+
+    width: 100vw !important;
+    height: 100vh !important;
+
+    min-width: 100vw !important;
+    min-height: 100vh !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    padding: 20px !important;
+
+    margin: 0 !important;
+
+    background: rgba(15, 35, 55, 0.42) !important;
+
+    z-index: 999999 !important;
+
+    isolation: isolate !important;
+}
+
+
+/* =========================================================
+   EDIT RESIDENT MODAL BOX
+   ========================================================= */
+
+.edit-resident-modal {
+    position: relative !important;
+
+    width: 420px !important;
+
+    max-width: calc(100vw - 40px) !important;
+
+    max-height: calc(100vh - 40px) !important;
+
+    margin: 0 !important;
+
+    padding: 0 !important;
+
+    overflow-y: auto !important;
+
+    background: #ffffff !important;
+
+    border-radius: 14px !important;
+
+    box-shadow:
+            0 20px 60px rgba(0, 0, 0, 0.22) !important;
+
+    box-sizing: border-box !important;
+
+    z-index: 1000000 !important;
+}
+
+
+/* =========================================================
+   MODAL HEADER
+   ========================================================= */
+
+.edit-resident-modal-header {
+    display: flex !important;
+
+    align-items: flex-start !important;
+
+    justify-content: space-between !important;
+
+    gap: 15px !important;
+
+    padding: 24px 26px 20px !important;
+
+    border-bottom: 1px solid #e8eef3 !important;
+
+    background: #ffffff !important;
+
+    box-sizing: border-box !important;
+}
+
+
+.edit-resident-modal-header p {
+    margin: 0 0 7px 0 !important;
+
+    color: #159dcc !important;
+
+    font-size: 11px !important;
+
+    font-weight: 700 !important;
+
+    letter-spacing: 0.9px !important;
+}
+
+
+.edit-resident-modal-header h2 {
+    margin: 0 !important;
+
+    color: #18334d !important;
+
+    font-size: 23px !important;
+
+    font-weight: 700 !important;
+
+    line-height: 1.2 !important;
+}
+
+
+/* =========================================================
+   MODAL CLOSE BUTTON
+   ========================================================= */
+
+.edit-resident-modal-close {
+    width: 30px !important;
+
+    height: 30px !important;
+
+    flex-shrink: 0 !important;
+
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: center !important;
+
+    padding: 0 !important;
+
+    margin: 0 !important;
+
+    border: none !important;
+
+    background: transparent !important;
+
+    color: #71879a !important;
+
+    font-family: inherit !important;
+
+    font-size: 27px !important;
+
+    line-height: 1 !important;
+
+    font-weight: 400 !important;
+
+    cursor: pointer !important;
+}
+
+
+.edit-resident-modal-close:hover {
+    color: #18334d !important;
+}
+
+
+.edit-resident-modal-close:disabled {
+    opacity: 0.55 !important;
+
+    cursor: not-allowed !important;
+}
+
+
+/* =========================================================
+   MODAL FORM
+   ========================================================= */
+
+.edit-resident-modal form {
+    width: 100% !important;
+
+    margin: 0 !important;
+
+    padding: 22px 26px 26px !important;
+
+    background: #ffffff !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* =========================================================
+   INPUT GROUP
+   ========================================================= */
+
+.edit-resident-input-group {
+    width: 100% !important;
+
+    margin: 0 0 15px 0 !important;
+}
+
+
+.edit-resident-input-group label {
+    display: block !important;
+
+    margin: 0 0 7px 0 !important;
+
+    color: #49657a !important;
+
+    font-size: 12px !important;
+
+    font-weight: 600 !important;
+
+    text-align: left !important;
+}
+
+
+.edit-resident-input-group input {
+    display: block !important;
+
+    width: 100% !important;
+
+    height: 44px !important;
+
+    margin: 0 !important;
+
+    padding: 0 13px !important;
+
+    border: 1px solid #d5e1e9 !important;
+
+    border-radius: 8px !important;
+
+    outline: none !important;
+
+    background: #ffffff !important;
+
+    color: #304b61 !important;
+
+    font-family: inherit !important;
+
+    font-size: 13px !important;
+
+    box-sizing: border-box !important;
+
+    transition:
+            border-color 0.2s ease,
+            box-shadow 0.2s ease !important;
+}
+
+
+.edit-resident-input-group input:focus {
+    border-color: #159dcc !important;
+
+    box-shadow:
+            0 0 0 3px rgba(21, 157, 204, 0.10) !important;
+}
+
+
+.edit-resident-input-group input::placeholder {
+    color: #9aabb7 !important;
+}
+
+
+.edit-resident-input-group input:disabled {
+    background: #f2f6f8 !important;
+
+    color: #7b909f !important;
+
+    cursor: not-allowed !important;
+}
+
+
+/* =========================================================
+   MESSAGE
+   ========================================================= */
+
+.edit-resident-success {
+    margin: 2px 0 14px 0 !important;
+
+    color: #16865b !important;
+
+    font-size: 12px !important;
+
+    font-weight: 600 !important;
+
+    text-align: center !important;
+}
+
+
+.edit-resident-error {
+    margin: 2px 0 14px 0 !important;
+
+    color: #dc4b4b !important;
+
+    font-size: 12px !important;
+
+    font-weight: 600 !important;
+
+    text-align: center !important;
+}
+
+
+/* =========================================================
+   MODAL ACTIONS
+   ========================================================= */
+
+.edit-resident-modal-actions {
+    display: flex !important;
+
+    align-items: center !important;
+
+    justify-content: flex-end !important;
+
+    gap: 9px !important;
+
+    margin-top: 20px !important;
+
+    padding: 0 !important;
+}
+
+
+.edit-resident-cancel-btn {
+    height: 42px !important;
+
+    padding: 0 17px !important;
+
+    border: 1px solid #d5e1e9 !important;
+
+    border-radius: 8px !important;
+
+    background: #ffffff !important;
+
+    color: #49657a !important;
+
+    font-family: inherit !important;
+
+    font-size: 13px !important;
+
+    font-weight: 600 !important;
+
+    cursor: pointer !important;
+}
+
+
+.edit-resident-cancel-btn:hover {
+    background: #f5f8fa !important;
+}
+
+
+.edit-resident-save-btn {
+    height: 42px !important;
+
+    padding: 0 18px !important;
+
+    border: none !important;
+
+    border-radius: 8px !important;
+
+    background: #159dcc !important;
+
+    color: #ffffff !important;
+
+    font-family: inherit !important;
+
+    font-size: 13px !important;
+
+    font-weight: 600 !important;
+
+    cursor: pointer !important;
+}
+
+
+.edit-resident-save-btn:hover {
+    background: #118db8 !important;
+}
+
+
+.edit-resident-save-btn:disabled,
+.edit-resident-cancel-btn:disabled {
+    opacity: 0.6 !important;
+
+    cursor: not-allowed !important;
+}
+
+
+/* =========================================================
+   RESPONSIVE - TABLET
+   ========================================================= */
+
+@media (max-width: 1100px) {
+
+    .residents-main {
+        padding-right: 20px;
+
+        padding-left: 16px;
+    }
+
+
+    .filter-row {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .search-box {
+        width: 100%;
+    }
+
+
+    .sort-section {
+        width: 100%;
+
+        justify-content: flex-end;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - SMALL TABLET / MOBILE
+   ========================================================= */
+
+@media (max-width: 800px) {
+
+    .residents-page {
+        flex-direction: column;
+    }
+
+
+    .residents-main {
+        width: 100%;
+
+        padding: 15px;
+    }
+
+
+    .residents-header {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 16px;
+    }
+
+
+    .admin-profile {
+        width: 100%;
+    }
+
+
+    .directory-toolbar {
+        align-items: flex-start;
+
+        flex-direction: column;
+
+        gap: 12px;
+    }
+
+
+    .add-resident-btn {
+        width: 100%;
+    }
+
+
+    .filter-row {
+        width: 100%;
+    }
+
+
+    .sort-section {
+        width: 100%;
+
+        justify-content: space-between;
+    }
+
+
+    .sort-section select {
+        flex: 1;
+    }
+
+
+    .resident-summary {
+        flex-direction: column;
+    }
+
+
+    .summary-card {
+        width: 100%;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+   ========================================================= */
+
+@media (max-width: 600px) {
+
+    .residents-main {
+        padding: 12px;
+    }
+
+
+    .residents-header h1 {
+        font-size: 24px;
+    }
+
+
+    .header-description {
+        font-size: 13px;
+    }
+
+
+    .sort-section {
+        flex-wrap: wrap;
+    }
+
+
+    .sort-section select {
+        min-width: 130px;
+    }
+
+
+    .edit-resident-modal-overlay {
+        padding: 12px !important;
+    }
+
+
+    .edit-resident-modal {
+        width: 100% !important;
+
+        max-width: 420px !important;
+
+        max-height: calc(100vh - 24px) !important;
+    }
+
+
+    .edit-resident-modal-header {
+        padding: 20px 20px 17px !important;
+    }
+
+
+    .edit-resident-modal-header h2 {
+        font-size: 21px !important;
+    }
+
+
+    .edit-resident-modal form {
+        padding: 18px 20px 20px !important;
+    }
+
+
+    .edit-resident-input-group {
+        margin-bottom: 13px !important;
+    }
+
+
+    .edit-resident-input-group input {
+        height: 42px !important;
+    }
+
+}
+
+
+/* =========================================================
+   VERY SMALL MOBILE
+   ========================================================= */
+
+@media (max-width: 400px) {
+
+    .edit-resident-modal-actions {
+        flex-direction: column-reverse !important;
+
+        align-items: stretch !important;
+    }
+
+
+    .edit-resident-cancel-btn,
+    .edit-resident-save-btn {
+        width: 100% !important;
+    }
+
+    /* =========================================================
+   EMBEDDED ADMIN LAYOUT
+   Keeps existing Residents UI unchanged
+   ========================================================= */
+
+    .embedded-residents-page {
+        min-height: auto;
+        width: 100%;
+        display: block;
+    }
+
+    .embedded-residents-page .residents-main {
+        width: 100%;
+        padding: 0;
+        overflow: visible;
+    }
+
+}

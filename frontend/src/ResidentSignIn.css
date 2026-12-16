@@ -1,0 +1,409 @@
+/* ================================
+   RESIDENT SIGN IN PAGE
+================================ */
+
+.resident-signin-page {
+    min-height: 100vh;
+    width: 100%;
+
+    background: #f5f9fc;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 20px;
+
+    box-sizing: border-box;
+}
+
+
+/* ================================
+   CARD
+================================ */
+
+.resident-signin-card {
+    width: 400px;
+    max-width: 100%;
+
+    background: #ffffff;
+
+    padding: 42px 40px 36px;
+
+    border-radius: 18px;
+
+    box-shadow:
+            0 15px 40px rgba(0, 0, 0, 0.08);
+
+    box-sizing: border-box;
+}
+
+
+/* ================================
+   LOGO
+================================ */
+
+.resident-signin-logo {
+    width: 58px;
+    height: 58px;
+
+    border-radius: 14px;
+
+    background: #0c8fc6;
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    margin: 0 auto 22px;
+
+    font-size: 25px;
+    font-weight: 800;
+
+    line-height: 1;
+}
+
+
+/* ================================
+   HEADING
+================================ */
+
+.resident-signin-card h1 {
+    margin: 0 0 10px;
+
+    padding: 0;
+
+    text-align: left;
+
+    color: #18324a;
+
+    font-size: 27px;
+
+    font-weight: 700;
+
+    line-height: 1.2;
+}
+
+
+/* ================================
+   SUBTITLE
+================================ */
+
+.resident-signin-subtitle {
+    margin: 0 0 22px;
+
+    padding: 0;
+
+    text-align: left;
+
+    color: #8499a9;
+
+    font-size: 13px;
+
+    line-height: 1.6;
+}
+
+
+/* ================================
+   RESIDENT / ADMIN SWITCH
+================================ */
+
+.resident-signin-role-switch {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    background: #eef5f8;
+
+    border-radius: 7px;
+
+    padding: 3px;
+
+    margin-bottom: 22px;
+
+    box-sizing: border-box;
+}
+
+
+.resident-role-option {
+    flex: 1;
+
+    height: 32px;
+
+    border: none;
+
+    border-radius: 5px;
+
+    background: transparent;
+
+    color: #536b7b;
+
+    font-size: 12px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    transition:
+            background 0.2s ease,
+            color 0.2s ease,
+            box-shadow 0.2s ease;
+}
+
+
+.resident-role-option:hover {
+    color: #18324a;
+}
+
+
+.resident-role-option.active {
+    background: #ffffff;
+
+    color: #18324a;
+
+    box-shadow:
+            0 1px 4px rgba(0, 0, 0, 0.08);
+}
+
+
+/* ================================
+   FORM
+================================ */
+
+.resident-signin-card form {
+    display: flex;
+
+    flex-direction: column;
+
+    width: 100%;
+}
+
+
+/* ================================
+   LABEL
+================================ */
+
+.resident-signin-card label {
+    display: block;
+
+    margin: 0 0 7px;
+
+    color: #18324a;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+}
+
+
+/* ================================
+   INPUT
+================================ */
+
+.resident-signin-card input {
+    width: 100%;
+
+    padding: 13px 14px;
+
+    border: 1px solid #dce7ed;
+
+    border-radius: 9px;
+
+    margin: 0 0 18px;
+
+    outline: none;
+
+    font-size: 14px;
+
+    color: #18324a;
+
+    box-sizing: border-box;
+
+    background: #ffffff;
+
+    transition:
+            border-color 0.2s ease,
+            box-shadow 0.2s ease;
+}
+
+
+.resident-signin-card input::placeholder {
+    color: #9aaab5;
+}
+
+
+.resident-signin-card input:focus {
+    border-color: #0c8fc6;
+
+    box-shadow:
+            0 0 0 3px rgba(12, 143, 198, 0.08);
+}
+
+
+/* ================================
+   SIGN IN BUTTON
+================================ */
+
+.resident-signin-card form button[type="submit"] {
+    width: 100%;
+
+    padding: 14px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #0c8fc6;
+
+    color: white;
+
+    font-size: 14px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    margin-top: 2px;
+
+    transition:
+            background 0.2s ease,
+            transform 0.1s ease;
+}
+
+
+.resident-signin-card form button[type="submit"]:hover {
+    background: #087fb4;
+}
+
+
+.resident-signin-card form button[type="submit"]:active {
+    transform: translateY(1px);
+}
+
+
+/* ================================
+   ERROR MESSAGE
+================================ */
+
+.resident-signin-card .error-message {
+    color: #d9534f !important;
+
+    text-align: center;
+
+    font-size: 13px;
+
+    line-height: 1.4;
+
+    margin: 15px 0 0;
+
+    padding: 0;
+}
+
+
+/* ================================
+   FOOTER
+================================ */
+
+.resident-signin-footer {
+    margin-top: 18px;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    gap: 14px;
+}
+
+
+/* ================================
+   BACK HOME
+================================ */
+.resident-signin-card .back-home {
+    display: block;
+
+    width: auto;
+
+    margin: 20px auto 0;
+
+    padding: 12px;
+
+    border: none;
+
+    background: transparent;
+
+    color: #61788b;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    text-align: center;
+
+    transition: color 0.2s ease;
+}
+
+.resident-signin-card .back-home:hover {
+    color: #0c8fc6;
+}
+
+
+/* ================================
+   COMMUNITY ADMIN LOGIN
+================================ */
+
+.community-admin-login {
+    border: none;
+
+    background: transparent;
+
+    color: #0c8fc6;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    cursor: pointer;
+
+    padding: 6px;
+}
+
+
+.community-admin-login:hover {
+    text-decoration: underline;
+}
+
+
+/* ================================
+   MOBILE
+================================ */
+
+@media (max-width: 480px) {
+
+    .resident-signin-page {
+        padding: 20px 15px;
+    }
+
+    .resident-signin-card {
+        padding: 35px 25px 30px;
+    }
+
+    .resident-signin-card h1 {
+        font-size: 24px;
+    }
+
+    .resident-role-option {
+        font-size: 11px;
+    }
+
+    .resident-signin-footer {
+        gap: 8px;
+    }
+}

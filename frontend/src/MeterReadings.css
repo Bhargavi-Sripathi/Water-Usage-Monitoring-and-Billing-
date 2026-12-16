@@ -1,0 +1,1509 @@
+* {
+    box-sizing: border-box;
+}
+
+.meter-page {
+    min-height: 100vh;
+    display: flex;
+    background: #f6fafb;
+    color: #163b4d;
+}
+
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+.meter-sidebar {
+    width: 255px;
+    min-height: 100vh;
+    background: white;
+    border-right: 1px solid #e5eef1;
+    display: flex;
+    flex-direction: column;
+    padding: 25px 18px;
+}
+
+.meter-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 5px 10px 30px;
+    border-bottom: 1px solid #e5eef1;
+}
+
+.meter-logo-icon {
+    width: 42px;
+    height: 42px;
+    border-radius: 10px;
+    background: #087fa5;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+    font-weight: 700;
+}
+
+.meter-logo h2 {
+    margin: 0;
+    color: #163b4d;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.meter-logo span {
+    font-size: 11px;
+    color: #78909a;
+}
+
+.meter-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 22px;
+}
+
+.meter-menu button {
+    border: none;
+    background: transparent;
+    text-align: left;
+    padding: 12px 13px;
+    border-radius: 8px;
+    color: #48636e;
+    font-size: 12px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    transition: 0.2s;
+}
+
+.meter-menu button:hover {
+    background: #eff9fa;
+    color: #087fa5;
+}
+
+.meter-menu button.active {
+    background: #e8f7f9;
+    color: #087fa5;
+    font-weight: 700;
+}
+
+.meter-menu button span {
+    width: 18px;
+    text-align: center;
+}
+
+.logout-btn {
+    margin-top: auto;
+    border: none;
+    background: transparent;
+    color: #b65b5b;
+    padding: 14px;
+    text-align: left;
+    cursor: pointer;
+    font-size: 12px;
+}
+
+.logout-btn:hover {
+    color: #963f3f;
+}
+
+
+/* =====================================================
+   MAIN
+===================================================== */
+
+.meter-main {
+    flex: 1;
+    min-width: 0;
+    height: 100vh;
+
+    padding: 0 35px 50px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.meter-header {
+    height: 100px;
+    background: white;
+    margin: 0 -35px 30px;
+    padding: 20px 38px;
+    border-bottom: 1px solid #e5eef1;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.meter-header p {
+    margin: 0 0 5px;
+    font-size: 9px;
+    color: #39a6bb;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.meter-header h1 {
+    margin: 0 0 5px;
+    color: #153b52;
+    font-size: 27px;
+    font-weight: 700;
+    letter-spacing: -0.4px;
+}
+
+.meter-header span {
+    color: #78909a;
+    font-size: 11px;
+}
+
+
+/* =====================================================
+   HEADER ACTIONS
+===================================================== */
+
+.meter-header-actions {
+    display: flex;
+    align-items: center;
+    gap: 22px;
+}
+
+
+/* =====================================================
+   ALERT SETTINGS BUTTON
+===================================================== */
+
+.alert-settings-btn {
+    height: 42px;
+    padding: 0 16px;
+
+    border: 1px solid #d4e6ea;
+    border-radius: 9px;
+
+    background: white;
+    color: #087fa5;
+
+    font-family: inherit;
+    font-size: 10px;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.alert-settings-btn:hover {
+    background: #eff9fa;
+    border-color: #b9dce3;
+}
+
+
+/* =====================================================
+   ADMIN PROFILE
+===================================================== */
+
+.admin-profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.profile-circle {
+    width: 42px;
+    height: 42px;
+    background: #087fa5;
+    color: white;
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.admin-profile strong,
+.admin-profile span {
+    display: block;
+}
+
+.admin-profile strong {
+    color: #193f51;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.admin-profile span {
+    margin-top: 3px;
+    color: #78909a;
+    font-size: 10px;
+}
+
+
+/* =====================================================
+   READING FORM CARD
+===================================================== */
+
+.reading-form-card {
+    background: white;
+    border: 1px solid #e1ecef;
+    border-radius: 17px;
+
+    padding: 30px;
+
+    max-width: 1050px;
+
+    box-shadow:
+            0 12px 35px rgba(20, 70, 85, 0.06);
+}
+
+
+/* =====================================================
+   FORM HEADING
+   CENTER ALIGNED
+===================================================== */
+
+.form-heading {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    margin-bottom: 28px;
+}
+
+.form-heading > div {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.form-heading span {
+    font-size: 9px;
+    color: #39a6bb;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.form-heading h2 {
+    margin: 8px 0 7px;
+
+    color: #193f51;
+    font-size: 19px;
+    font-weight: 700;
+
+    text-align: center;
+}
+
+.form-heading p {
+    max-width: 720px;
+
+    margin: 0;
+
+    color: #78909a;
+    font-size: 11px;
+    line-height: 1.7;
+
+    text-align: center;
+}
+
+
+/* =====================================================
+   FORM GRID
+===================================================== */
+
+.form-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 19px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.form-group.full {
+    grid-column: 1 / -1;
+}
+
+.form-group label {
+    color: #48636e;
+    font-size: 10px;
+    font-weight: 700;
+}
+
+.form-group input,
+.form-group select {
+    width: 100%;
+    height: 43px;
+
+    border: 1px solid #dbe7ea;
+    border-radius: 8px;
+
+    padding: 0 13px;
+
+    outline: none;
+
+    background: #fbfdfe;
+    color: #254b5a;
+
+    font-family: inherit;
+    font-size: 11px;
+
+    transition: 0.2s;
+}
+
+.form-group input::placeholder {
+    color: #a9b8bd;
+}
+
+.form-group input:focus,
+.form-group select:focus {
+    border-color: #53b7c8;
+
+    background: white;
+
+    box-shadow:
+            0 0 0 3px rgba(83, 183, 200, 0.1);
+}
+
+.form-group small {
+    color: #78909a;
+    font-size: 9px;
+}
+
+
+/* =====================================================
+   METER SEARCH
+===================================================== */
+
+.meter-search-container {
+    position: relative;
+    width: 100%;
+}
+
+.meter-search-input {
+    width: 100%;
+    height: 43px;
+
+    padding: 0 13px;
+
+    border: 1px solid #dbe7ea;
+    border-radius: 8px;
+
+    outline: none;
+
+    background: #fbfdfe;
+    color: #254b5a;
+
+    font-family: inherit;
+    font-size: 11px;
+}
+
+.meter-search-input:focus {
+    border-color: #53b7c8;
+
+    box-shadow:
+            0 0 0 3px rgba(83, 183, 200, 0.1);
+}
+
+.meter-search-results {
+    position: absolute;
+
+    top: calc(100% + 6px);
+    left: 0;
+    right: 0;
+
+    background: #ffffff;
+
+    border: 1px solid #dbe7ea;
+    border-radius: 9px;
+
+    box-shadow:
+            0 8px 24px rgba(20, 70, 85, 0.10);
+
+    max-height: 240px;
+
+    overflow-y: auto;
+
+    z-index: 1000;
+}
+
+.meter-result-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    padding: 13px 15px;
+
+    cursor: pointer;
+
+    border-bottom: 1px solid #eef3f4;
+
+    transition:
+            background 0.15s ease;
+}
+
+.meter-result-item:last-child {
+    border-bottom: none;
+}
+
+.meter-result-item:hover {
+    background: #eff9fa;
+}
+
+.meter-result-main {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.meter-result-main strong {
+    color: #193f51;
+    font-size: 11px;
+}
+
+.meter-result-main span {
+    color: #66838d;
+    font-size: 10px;
+}
+
+.meter-result-flat {
+    color: #78909a;
+    font-size: 10px;
+}
+
+.no-meter-result {
+    padding: 16px;
+
+    text-align: center;
+
+    color: #78909a;
+    font-size: 10px;
+}
+
+
+/* =====================================================
+   USAGE PREVIEW
+===================================================== */
+
+.usage-preview {
+    margin-top: 22px;
+
+    background: #eff9fa;
+
+    border: 1px solid #dceff2;
+    border-radius: 9px;
+
+    padding: 15px;
+
+    display: grid;
+
+    grid-template-columns:
+        repeat(5, 1fr);
+
+    gap: 10px;
+}
+
+.usage-preview div {
+    padding: 5px 10px;
+
+    border-right:
+            1px solid #d8e9ec;
+}
+
+.usage-preview div:last-child {
+    border-right: none;
+}
+
+.usage-preview span,
+.usage-preview strong {
+    display: block;
+}
+
+.usage-preview span {
+    font-size: 9px;
+    color: #78909a;
+
+    margin-bottom: 5px;
+}
+
+.usage-preview strong {
+    color: #254b5a;
+    font-size: 12px;
+}
+
+.usage-highlight {
+    background: white;
+    border-radius: 7px;
+}
+
+.usage-highlight strong {
+    color: #087fa5;
+}
+
+
+/* =====================================================
+   SUBMIT BUTTON
+===================================================== */
+
+.submit-reading-btn {
+    width: 100%;
+
+    margin-top: 22px;
+
+    height: 40px;
+
+    border: none;
+    border-radius: 8px;
+
+    background: #087fa5;
+    color: white;
+
+    font-family: inherit;
+
+    font-size: 10px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+            0 6px 15px rgba(8, 127, 165, 0.18);
+
+    transition: 0.2s;
+}
+
+.submit-reading-btn:hover {
+    background: #066f91;
+}
+
+.submit-reading-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =====================================================
+   RECENT READINGS
+===================================================== */
+
+.recent-readings {
+    margin-top: 30px;
+
+    background: white;
+
+    border: 1px solid #e1ecef;
+    border-radius: 17px;
+
+    overflow: hidden;
+
+    box-shadow:
+            0 8px 25px rgba(20, 70, 85, 0.04);
+}
+
+.section-heading {
+    padding: 22px 24px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.section-heading h2 {
+    margin: 7px 0 0;
+
+    color: #193f51;
+
+    font-size: 17px;
+    font-weight: 700;
+}
+
+.section-heading > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.section-heading > div > span {
+    font-size: 9px;
+    color: #39a6bb;
+    font-weight: 800;
+    letter-spacing: 1.5px;
+}
+
+.reading-count {
+    background: #e8f7f9;
+
+    color: #087fa5 !important;
+
+    padding: 7px 12px;
+
+    border-radius: 20px;
+
+    font-size: 9px !important;
+    font-weight: 700;
+
+    letter-spacing: 0 !important;
+}
+
+
+/* =====================================================
+   TABLE
+===================================================== */
+
+.table-container {
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+
+    border-collapse: collapse;
+
+    min-width: 950px;
+}
+
+thead {
+    background: #f6fafb;
+}
+
+th {
+    padding: 13px 16px;
+
+    text-align: left;
+
+    font-size: 9px;
+
+    color: #66838d;
+
+    font-weight: 800;
+
+    letter-spacing: 0.4px;
+
+    border-top:
+            1px solid #e1ecef;
+
+    border-bottom:
+            1px solid #e1ecef;
+}
+
+td {
+    padding: 15px 16px;
+
+    color: #48636e;
+
+    font-size: 10px;
+
+    border-bottom:
+            1px solid #e8f0f2;
+}
+
+tbody tr:hover {
+    background: #fbfdfe;
+}
+
+.flat-link {
+    color: #087fa5;
+    font-weight: 700;
+}
+
+.usage-value {
+    color: #087fa5;
+    font-weight: 700;
+}
+
+.no-data {
+    text-align: center;
+
+    padding: 35px;
+
+    color: #78909a;
+
+    font-size: 10px;
+}
+
+
+/* =====================================================
+   ALERT SETTINGS MODAL
+===================================================== */
+
+.alert-settings-overlay {
+    position: fixed;
+    inset: 0;
+
+    background:
+            rgba(22, 59, 77, 0.28);
+
+    backdrop-filter: blur(5px);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    z-index: 5000;
+
+    padding: 20px;
+}
+
+.alert-settings-modal {
+    width: 100%;
+    max-width: 810px;
+
+    max-height: 92vh;
+
+    background: #ffffff;
+
+    border-radius: 20px;
+
+    border: 1px solid #dfecef;
+
+    box-shadow:
+            0 20px 55px rgba(20, 70, 85, 0.18);
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   ALERT SETTINGS HEADER
+===================================================== */
+
+.alert-settings-header {
+    min-height: 122px;
+
+    padding: 30px 30px 25px;
+
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+
+    border-bottom:
+            1px solid #e5eef1;
+}
+
+.alert-settings-header > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.alert-settings-header > div > span {
+    color: #39a6bb;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    letter-spacing: 1.5px;
+
+    margin-bottom: 8px;
+}
+
+.alert-settings-header h2 {
+    margin: 0;
+
+    color: #193f51;
+
+    font-size: 24px;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   ALERT CLOSE BUTTON
+===================================================== */
+
+.alert-settings-close {
+    width: 38px;
+    height: 38px;
+
+    border: none;
+
+    border-radius: 50%;
+
+    background: #f1f8fa;
+
+    color: #66838d;
+
+    font-size: 25px;
+
+    line-height: 1;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.alert-settings-close:hover {
+    background: #e5f3f6;
+    color: #087fa5;
+}
+
+
+/* =====================================================
+   ALERT LOADING
+===================================================== */
+
+.alert-settings-loading {
+    min-height: 300px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #78909a;
+
+    font-size: 11px;
+}
+
+
+/* =====================================================
+   ALERT MODAL CONTENT
+===================================================== */
+
+.alert-settings-content {
+    padding: 25px 30px 26px;
+}
+
+
+/* =====================================================
+   ALERT SECTION
+===================================================== */
+
+.alert-settings-section {
+    border: 1px solid #dcebef;
+
+    border-radius: 15px;
+
+    overflow: hidden;
+
+    background: #ffffff;
+}
+
+
+/* =====================================================
+   HIGH WATER USAGE HEADER
+===================================================== */
+
+.alert-section-title {
+    min-height: 105px;
+
+    padding: 20px 22px;
+
+    background: #f5fafb;
+
+    border-bottom:
+            1px solid #dcebef;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 16px;
+}
+
+
+/* =====================================================
+   ALERT ICON
+===================================================== */
+
+.alert-section-icon {
+    width: 48px;
+    height: 48px;
+
+    flex: 0 0 48px;
+
+    border-radius: 12px;
+
+    background: #e5f5f7;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 22px;
+}
+
+
+/* =====================================================
+   ALERT SECTION TITLE TEXT
+===================================================== */
+
+.alert-section-title > div:last-child {
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+}
+
+.alert-section-title h3 {
+    margin: 0 0 7px;
+
+    color: #193f51;
+
+    font-size: 18px;
+
+    font-weight: 700;
+}
+
+.alert-section-title p {
+    margin: 0;
+
+    color: #78909a;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+}
+
+
+/* =====================================================
+   ALERT SETTING ROW
+===================================================== */
+
+.alert-setting-row {
+    min-height: 96px;
+
+    padding: 18px 22px;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1fr) 220px;
+
+    align-items: center;
+
+    column-gap: 25px;
+
+    border-bottom:
+            1px solid #e3edef;
+}
+
+.alert-setting-row:last-child {
+    border-bottom: none;
+}
+
+
+/* =====================================================
+   ALERT ROW TEXT
+===================================================== */
+
+.alert-setting-row > div:first-child {
+    min-width: 0;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+
+    justify-content: center;
+}
+
+.alert-setting-row strong {
+    display: block;
+
+    margin: 0 0 6px;
+
+    color: #294f5f;
+
+    font-size: 12px;
+
+    font-weight: 700;
+}
+
+.alert-setting-row > div:first-child span {
+    display: block;
+
+    color: #78909a;
+
+    font-size: 9px;
+
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   THRESHOLD INPUT
+===================================================== */
+
+.threshold-input-wrapper {
+    width: 100%;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 9px;
+}
+
+.threshold-input-wrapper input {
+    width: 156px;
+    height: 48px;
+
+    border: 1px solid #d5e4e8;
+
+    border-radius: 9px;
+
+    padding: 0 13px;
+
+    background: #fbfdfe;
+
+    color: #294f5f;
+
+    font-family: inherit;
+
+    font-size: 11px;
+
+    outline: none;
+
+    transition: 0.2s;
+}
+
+.threshold-input-wrapper input:focus {
+    border-color: #53b7c8;
+
+    background: #ffffff;
+
+    box-shadow:
+            0 0 0 3px rgba(83, 183, 200, 0.10);
+}
+
+.threshold-input-wrapper > span {
+    color: #66838d;
+
+    font-size: 10px;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   TOGGLE
+===================================================== */
+
+.alert-setting-row > .alert-toggle {
+    justify-self: end;
+}
+
+.alert-toggle {
+    position: relative;
+
+    width: 48px;
+    height: 26px;
+
+    display: inline-block;
+}
+
+.alert-toggle input {
+    width: 0;
+    height: 0;
+
+    opacity: 0;
+}
+
+.alert-toggle-slider {
+    position: absolute;
+
+    inset: 0;
+
+    background: #cbd9dd;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    transition: 0.25s;
+}
+
+.alert-toggle-slider::before {
+    content: "";
+
+    position: absolute;
+
+    width: 20px;
+    height: 20px;
+
+    left: 3px;
+    top: 3px;
+
+    background: #ffffff;
+
+    border-radius: 50%;
+
+    box-shadow:
+            0 1px 4px rgba(0, 0, 0, 0.15);
+
+    transition: 0.25s;
+}
+
+.alert-toggle input:checked
++ .alert-toggle-slider {
+    background: #087fa5;
+}
+
+.alert-toggle input:checked
++ .alert-toggle-slider::before {
+    transform: translateX(22px);
+}
+
+
+/* =====================================================
+   ALERT MODAL FOOTER
+===================================================== */
+
+.alert-settings-footer {
+    min-height: 86px;
+
+    padding: 18px 30px;
+
+    background: #fbfdfe;
+
+    border-top:
+            1px solid #e3edef;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+}
+
+
+/* =====================================================
+   CANCEL
+===================================================== */
+
+.alert-cancel-btn {
+    height: 44px;
+
+    min-width: 85px;
+
+    border: 1px solid #d6e5e8;
+
+    border-radius: 9px;
+
+    background: #ffffff;
+
+    color: #66838d;
+
+    font-family: inherit;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+.alert-cancel-btn:hover {
+    background: #f4f9fa;
+
+    color: #48636e;
+}
+
+
+/* =====================================================
+   SAVE
+===================================================== */
+
+.alert-save-btn {
+    height: 44px;
+
+    min-width: 125px;
+
+    border: none;
+
+    border-radius: 9px;
+
+    background: #087fa5;
+
+    color: #ffffff;
+
+    font-family: inherit;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow:
+            0 6px 15px rgba(8, 127, 165, 0.18);
+
+    transition: 0.2s;
+}
+
+.alert-save-btn:hover {
+    background: #066f91;
+}
+
+.alert-save-btn:disabled {
+    opacity: 0.6;
+
+    cursor: not-allowed;
+}
+
+
+/* =====================================================
+   EMBEDDED ADMIN LAYOUT SUPPORT
+===================================================== */
+
+.embedded-meter-page {
+    min-height: auto;
+
+    width: 100%;
+
+    display: block;
+}
+
+.embedded-meter-page .meter-main {
+    width: 100%;
+
+    margin-left: 0;
+
+    padding: 0;
+
+    overflow: visible;
+}
+.meter-actions-row {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 20px;
+}
+
+/* Delete reading action */
+.reading-action {
+
+    width: 70px;
+    padding-left: 20px;
+    text-align: left;
+}
+
+.delete-reading-btn {
+    width: 28px;
+    height: 28px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #f0d5d5;
+    border-radius: 6px;
+    background: #fff7f7;
+    color: #d9534f;
+    font-size: 13px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+
+
+}
+
+.delete-reading-btn:hover {
+    background: #fdeaea;
+    border-color: #e5bcbc;
+    color: #c0392b;
+
+}
+
+.delete-reading-btn:active {
+    transform: scale(0.95);
+
+
+}
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 900px) {
+
+    .meter-sidebar {
+        width: 210px;
+    }
+
+    .meter-main {
+        padding-left: 20px;
+        padding-right: 20px;
+    }
+
+    .meter-header {
+        margin-left: -20px;
+        margin-right: -20px;
+
+        padding: 20px;
+    }
+
+    .usage-preview {
+        grid-template-columns:
+            repeat(2, 1fr);
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .alert-settings-overlay {
+        padding: 12px;
+    }
+
+    .alert-settings-modal {
+        max-height: 95vh;
+
+        border-radius: 16px;
+    }
+
+    .alert-settings-header {
+        padding: 23px 20px 20px;
+    }
+
+    .alert-settings-header h2 {
+        font-size: 21px;
+    }
+
+    .alert-settings-content {
+        padding: 18px 20px 20px;
+    }
+
+    .alert-settings-section-title {
+        padding: 18px;
+    }
+
+    .alert-setting-row {
+        grid-template-columns: 1fr;
+
+        gap: 15px;
+
+        padding: 18px;
+    }
+
+    .threshold-input-wrapper {
+        justify-content: flex-start;
+    }
+
+    .alert-setting-row > .alert-toggle {
+        justify-self: start;
+    }
+
+    .alert-settings-footer {
+        padding: 15px 20px;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .meter-page {
+        display: block;
+    }
+
+    .meter-sidebar {
+        width: 100%;
+
+        min-height: auto;
+    }
+
+    .meter-main {
+        padding: 0 15px 40px;
+    }
+
+    .meter-header {
+        height: auto;
+
+        margin: 0 -15px 25px;
+
+        padding: 20px;
+
+        gap: 20px;
+
+        align-items: flex-start;
+    }
+
+    .meter-header h1 {
+        font-size: 23px;
+    }
+
+    .meter-header-actions {
+        gap: 10px;
+    }
+
+    .admin-profile {
+        display: none;
+    }
+
+    .reading-form-card {
+        padding: 20px;
+    }
+
+    /* Center heading on mobile too */
+
+    .form-heading {
+        margin-bottom: 24px;
+    }
+
+    .form-heading h2 {
+        font-size: 17px;
+    }
+
+    .form-heading p {
+        font-size: 10px;
+    }
+
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .form-group.full {
+        grid-column: auto;
+    }
+
+    .usage-preview {
+        grid-template-columns:
+            1fr 1fr;
+    }
+
+    .usage-preview div {
+        border-right: none;
+    }
+
+    .section-heading {
+        padding: 18px;
+    }
+
+    .section-heading h2 {
+        font-size: 15px;
+    }
+
+    table {
+        min-width: 800px;
+    }
+
+}

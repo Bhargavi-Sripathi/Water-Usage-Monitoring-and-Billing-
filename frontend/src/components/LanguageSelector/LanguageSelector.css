@@ -1,0 +1,232 @@
+/* =========================================
+   LANGUAGE SELECTOR - COMMON
+   ========================================= */
+
+.language-selector {
+    position: absolute !important;
+
+    z-index: 2147483647 !important;
+
+    display: flex !important;
+    align-items: center;
+    gap: 6px;
+
+    height: 40px;
+    padding: 0 10px;
+
+    background: #ffffff;
+
+    border: 1px solid #e1e7ef;
+    border-radius: 8px;
+
+    box-sizing: border-box;
+
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.10);
+}
+
+
+/* =========================================
+   LANDING PAGE
+   ========================================= */
+
+.landing-language-selector {
+    top: 21px !important;
+    right: 350px !important;
+}
+
+
+/* =========================================
+   COMMUNITY ADMIN
+   ========================================= */
+
+.admin-language-selector {
+    top: 28px !important;
+    right: 300px !important;
+}
+
+
+/* =========================================
+   RESIDENT PORTAL
+   ========================================= */
+
+.resident-language-selector {
+    top: 40px !important;
+    right: 300px !important;
+}
+
+/* =========================================
+   MAIN ADMIN - LANGUAGE SELECTOR POSITION
+   ========================================= */
+.main-admin-language-selector {
+    position: absolute !important;
+    top: 20px !important;
+    right: 300px !important;
+}
+.language-globe {
+    font-size: 16px;
+    line-height: 1;
+}
+
+.language-select {
+    border: none;
+    outline: none;
+
+    background: transparent;
+
+    color: #222222;
+
+    font-size: 14px;
+    font-weight: 500;
+
+    font-family: inherit;
+
+    cursor: pointer;
+
+    padding: 2px 20px 2px 0;
+
+    min-width: 80px;
+}
+
+.language-select option {
+    color: #222222;
+    background: #ffffff;
+}
+
+.google-translate-hidden {
+    display: none !important;
+}
+.notranslate {
+    translate: no;
+}
+
+/* Google Translate banner */
+
+.goog-te-banner-frame,
+.goog-te-banner-frame.skiptranslate,
+iframe.goog-te-banner-frame {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+}
+
+body > .skiptranslate {
+    display: none !important;
+    visibility: hidden !important;
+    height: 0 !important;
+}
+
+.goog-te-balloon-frame {
+    display: none !important;
+}
+
+.goog-te-gadget {
+    display: none !important;
+}
+
+.goog-logo-link {
+    display: none !important;
+}
+
+.goog-te-gadget-icon {
+    display: none !important;
+}
+
+.goog-te-menu-frame {
+    display: none !important;
+}
+
+body {
+    top: 0 !important;
+}
+.language-dropdown-button {
+    min-width: 120px;
+    height: 36px;
+    padding: 0 10px;
+    border: 1px solid #d1d5db;
+    border-radius: 8px;
+    background: white;
+    color: #222;
+    font-size: 14px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+
+.dropdown-arrow {
+    font-size: 16px;
+    transition: transform 0.2s ease;
+}
+
+.dropdown-arrow.open {
+    transform: rotate(180deg);
+}
+
+.language-dropdown-menu {
+    position: absolute;
+    top: 42px;
+    right: 0;
+    width: 240px;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+    z-index: 99999;
+    overflow: hidden;
+}
+
+.language-search-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+    background: white;
+}
+
+.language-search-input {
+    width: 100%;
+    border: none;
+    outline: none;
+    font-size: 14px;
+    background: transparent;
+}
+
+.language-list {
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.language-option {
+    width: 100%;
+    padding: 9px 12px;
+    border: none;
+    background: #ffffff;
+    color: #222222 !important;
+    text-align: left;
+    font-size: 14px;
+    font-family: inherit;
+    cursor: pointer;
+    box-sizing: border-box;
+    -webkit-text-fill-color: #222222;
+}
+
+.language-option:hover {
+    background: #f3f4f6;
+    color: #222222 !important;
+}
+
+.language-option.selected {
+    font-weight: 600;
+    background: #eef2ff;
+    color: #222222 !important;
+    -webkit-text-fill-color: #222222;
+}
+
+.no-language {
+    padding: 15px;
+    text-align: center;
+    color: #777;
+    font-size: 14px;
+}

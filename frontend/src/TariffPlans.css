@@ -1,0 +1,2444 @@
+/* =========================================================
+   TARIFF PLANS PAGE
+========================================================= */
+
+.tariff-page {
+    width: 100%;
+    min-height: 100vh;
+    box-sizing: border-box;
+
+    color: #153b52;
+
+    font-family:
+            "Inter",
+            "Segoe UI",
+            Arial,
+            sans-serif;
+}
+
+
+/* =========================================================
+   HEADER
+========================================================= */
+
+.tariff-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+
+    padding: 0 0 22px;
+
+    border-bottom: 1px solid #dce8f1;
+
+    margin-bottom: 32px;
+}
+
+.tariff-eyebrow {
+    color: #1687d5;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    letter-spacing: 2px;
+
+    margin-bottom: 7px;
+}
+
+.tariff-header h1 {
+    margin: 0;
+
+    color: #123f5c;
+
+    font-size: 30px;
+    font-weight: 700;
+}
+
+.tariff-header p {
+    margin: 10px 0 0;
+
+    color: #66819b;
+
+    font-size: 15px;
+}
+
+
+.create-plan-btn {
+    border: none;
+
+    background:
+            linear-gradient(
+                    135deg,
+                    #238ee1,
+                    #1677d5
+            );
+
+    color: white;
+
+    padding: 13px 21px;
+
+    border-radius: 12px;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+
+    gap: 9px;
+
+    box-shadow:
+            0 8px 18px rgba(30, 130, 220, 0.18);
+
+    white-space: nowrap;
+}
+
+.create-plan-btn span {
+    font-size: 20px;
+    line-height: 1;
+}
+
+
+/* =========================================================
+   ERROR / LOADING
+========================================================= */
+
+.tariff-error {
+    background: #fff0f0;
+    color: #d34b4b;
+
+    border: 1px solid #ffd1d1;
+
+    padding: 12px 16px;
+
+    border-radius: 10px;
+
+    margin-bottom: 20px;
+}
+
+.tariff-loading {
+    min-height: 300px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    color: #63819a;
+
+    background: white;
+
+    border-radius: 18px;
+}
+
+
+/* =========================================================
+   TOP TWO COLUMN AREA
+========================================================= */
+
+.tariff-top-grid {
+    width: 100%;
+
+    display: grid;
+
+    grid-template-columns:
+        minmax(0, 1.65fr)
+        minmax(370px, 0.9fr);
+
+    gap: 20px;
+
+    align-items: start;
+}
+
+
+/* =========================================================
+   LEFT COLUMN
+========================================================= */
+
+.tariff-left-column {
+    min-width: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 18px;
+}
+
+
+/* =========================================================
+   ACTIVE PLAN CARD
+========================================================= */
+
+.active-plan-card {
+    background:
+            linear-gradient(
+                    135deg,
+                    #eaf8ff,
+                    #f4fbff
+            );
+
+    border: 1px solid #b9e1f8;
+
+    border-radius: 18px;
+
+    padding: 24px 26px;
+
+    box-sizing: border-box;
+}
+
+.active-plan-top {
+    display: grid;
+
+    grid-template-columns:
+        72px
+        minmax(0, 1fr)
+        auto;
+
+    gap: 18px;
+
+    align-items: center;
+}
+
+.water-drop {
+    width: 66px;
+    height: 66px;
+
+    border-radius: 50%;
+
+    background: #d9f1ff;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 31px;
+}
+
+.active-plan-info {
+    min-width: 0;
+}
+
+.active-badge {
+    display: inline-flex;
+
+    background: #c9f5df;
+
+    color: #09915b;
+
+    padding: 7px 12px;
+
+    border-radius: 8px;
+
+    font-size: 11px;
+    font-weight: 800;
+
+    margin-bottom: 9px;
+}
+
+.active-plan-info h2 {
+    margin: 0;
+
+    color: #07528d;
+
+    font-size: 23px;
+    font-weight: 700;
+}
+
+.active-plan-info p {
+    margin: 7px 0 0;
+
+    color: #5c7e99;
+
+    font-size: 14px;
+}
+
+.edit-plan-btn {
+    border: 1px solid #79bdf3;
+
+    background: white;
+
+    color: #147bd1;
+
+    border-radius: 11px;
+
+    padding: 10px 15px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+}
+
+.active-plan-divider {
+    height: 1px;
+
+    background: #c8e4f5;
+
+    margin: 22px 0 18px;
+}
+
+.active-plan-stats {
+    display: grid;
+
+    grid-template-columns:
+        repeat(3, 1fr);
+}
+
+.plan-stat {
+    text-align: center;
+
+    padding: 3px 15px;
+
+    border-right: 1px solid #c6dfef;
+}
+
+.plan-stat:last-child {
+    border-right: none;
+}
+
+.plan-stat strong {
+    display: block;
+
+    color: #07528d;
+
+    font-size: 18px;
+
+    margin-bottom: 7px;
+}
+
+.plan-stat span {
+    color: #6c879f;
+
+    font-size: 13px;
+}
+
+
+/* =========================================================
+   TARIFF TIERS CARD
+========================================================= */
+
+.tariff-tiers-card {
+    background: white;
+
+    border: 1px solid #dce8f1;
+
+    border-radius: 18px;
+
+    padding: 22px 20px 18px;
+
+    box-sizing: border-box;
+
+    min-width: 0;
+}
+
+
+/* =========================================================
+   TARIFF TIERS HEADING
+========================================================= */
+
+.section-heading {
+    position: relative;
+
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    padding: 0 8px 18px;
+
+    box-sizing: border-box;
+}
+
+.section-heading-icon {
+    position: absolute;
+
+    left: 8px;
+    top: 2px;
+
+    width: 30px;
+    height: 30px;
+
+    color: #1588d7;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+}
+
+.section-heading > div:last-child {
+    width: 100%;
+
+    display: flex;
+
+    flex-direction: column;
+
+    align-items: center;
+
+    text-align: center;
+}
+
+.section-heading h2 {
+    margin: 0;
+
+    color: #123f5c;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    text-align: center;
+}
+
+.section-heading p {
+    margin: 6px 0 0;
+
+    color: #7690a7;
+
+    font-size: 13px;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   TIER TABLE
+========================================================= */
+
+.tier-table {
+    width: 100%;
+
+    border: 1px solid #d8e7f1;
+
+    border-radius: 12px;
+
+    overflow: hidden;
+}
+
+
+.tier-table-header,
+.tier-table-row {
+    display: grid;
+
+    grid-template-columns:
+        0.85fr
+        1.65fr
+        1fr
+        0.95fr;
+
+    align-items: center;
+}
+
+
+/* =========================================================
+   TABLE HEADER
+========================================================= */
+
+.tier-table-header {
+    min-height: 44px;
+
+    background: #edf6fc;
+
+    color: #13527d;
+
+    font-size: 12px;
+
+    font-weight: 800;
+
+    text-align: center;
+}
+
+.tier-table-header > div {
+    min-width: 0;
+
+    padding: 0 13px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   TABLE ROW
+========================================================= */
+
+.tier-table-row {
+    min-height: 56px;
+
+    border-top: 1px solid #e2edf4;
+
+    color: #255b80;
+
+    font-size: 13px;
+
+    text-align: center;
+}
+
+.tier-table-row > div {
+    min-width: 0;
+
+    padding: 0 13px;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   TIER NUMBER
+========================================================= */
+
+.tier-number {
+    font-weight: 700;
+
+    color: #123f5c;
+
+    justify-content: center !important;
+
+    text-align: center !important;
+}
+
+
+/* =========================================================
+   RANGE
+========================================================= */
+
+.tier-table-row > div:nth-child(2) {
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   RATE
+========================================================= */
+
+.tier-table-row > div:nth-child(3) {
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   ACTIONS
+========================================================= */
+
+.tier-actions {
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    width: 100%;
+}
+
+.tier-edit-btn,
+.tier-delete-btn {
+    width: 38px;
+    height: 38px;
+
+    border: none;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+.tier-edit-btn {
+    background: #e9f5ff;
+
+    color: #1685d4;
+}
+
+.tier-delete-btn {
+    background: #fff0f0;
+
+    color: #e55d68;
+}
+
+
+/* =========================================================
+   ADD TIER
+========================================================= */
+
+.add-tier-wrapper {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding-top: 15px;
+}
+
+.add-tier-btn {
+    background: white;
+
+    border: 1px solid #54a9f2;
+
+    color: #1683d7;
+
+    padding: 9px 18px;
+
+    border-radius: 10px;
+
+    font-size: 13px;
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+
+/* =========================================================
+   RIGHT PREVIEW
+========================================================= */
+
+.tariff-preview-card {
+    background: white;
+
+    border: 1px solid #dce8f1;
+
+    border-radius: 18px;
+
+    padding: 22px 20px;
+
+    box-sizing: border-box;
+
+    min-width: 0;
+
+    margin-top: 12px;
+}
+
+
+/* =========================================================
+   PREVIEW HEADING
+========================================================= */
+
+.preview-heading {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 13px;
+
+    margin-bottom: 24px;
+}
+
+.preview-icon {
+    width: 40px;
+    height: 40px;
+
+    border-radius: 12px;
+
+    background: #eaf6ff;
+
+    color: #1685d5;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+
+    flex-shrink: 0;
+}
+
+.preview-heading h2 {
+    margin: 2px 0 0;
+
+    color: #123f5c;
+
+    font-size: 17px;
+}
+
+.preview-heading p {
+    margin: 6px 0 0;
+
+    color: #7790a7;
+
+    font-size: 12px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   SIMULATION CONTROLS
+========================================================= */
+
+.simulation-controls {
+    display: flex;
+
+    flex-direction: column;
+
+    gap: 22px;
+
+    margin-bottom: 0;
+}
+
+
+/* =========================================================
+   INDIVIDUAL SIMULATION CONTROL
+========================================================= */
+
+.simulation-control {
+    width: 100%;
+
+    min-width: 0;
+}
+
+
+/* =========================================================
+   SIMULATION TITLE
+========================================================= */
+
+.simulation-title {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 12px;
+
+    color: #15496e;
+
+    font-size: 13px;
+
+    margin-bottom: 14px;
+}
+
+.simulation-title strong:first-child {
+    font-weight: 700;
+}
+
+.simulation-value {
+    color: #1685d5;
+
+    font-size: 13px;
+
+    font-weight: 800;
+
+    text-align: right;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   PAYMENT DELAY TITLE + CONFIG BUTTON
+========================================================= */
+
+.payment-delay-title {
+    display: flex;
+
+    align-items: center;
+
+    gap: 10px;
+
+    min-width: 0;
+}
+
+.configure-delay-btn {
+    border: 1px solid #8bc5ee;
+
+    background: #f1f9ff;
+
+    color: #1683d3;
+
+    border-radius: 7px;
+
+    padding: 5px 9px;
+
+    font-family: inherit;
+
+    font-size: 10px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    white-space: nowrap;
+
+    transition: 0.2s ease;
+}
+
+.configure-delay-btn:hover {
+    background: #1685d5;
+
+    border-color: #1685d5;
+
+    color: white;
+}
+
+
+/* =========================================================
+   CONSUMPTION SLIDER
+========================================================= */
+
+.consumption-slider {
+    width: 100%;
+
+    accent-color: #238fe2;
+
+    cursor: pointer;
+
+    margin: 0;
+
+    height: 5px;
+}
+
+
+/* =========================================================
+   PAYMENT DELAY SLIDER
+========================================================= */
+
+.payment-delay-slider {
+    width: 100%;
+
+    accent-color: #f39a22;
+
+    cursor: pointer;
+
+    margin: 0;
+
+    height: 5px;
+}
+
+
+/* =========================================================
+   SLIDER LABELS
+========================================================= */
+
+.slider-labels {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-top: 8px;
+
+    color: #7690a5;
+
+    font-size: 10px;
+}
+
+
+/* =========================================================
+   DIVIDER BETWEEN CONTROLS AND CALCULATION
+========================================================= */
+
+.simulation-controls::after {
+    content: "";
+
+    width: 100%;
+
+    height: 1px;
+
+    background: #dce8f1;
+
+    margin-top: 1px;
+}
+
+
+/* =========================================================
+   PREVIEW CALCULATION
+========================================================= */
+
+.preview-calculation {
+    background:
+            linear-gradient(
+                    135deg,
+                    #f3faff,
+                    #f8fcff
+            );
+
+    border: 1px solid #e0edf5;
+
+    border-radius: 12px;
+
+    padding: 15px;
+
+    margin-top: 0;
+}
+
+
+/* =========================================================
+   PREVIEW TIER ROW
+========================================================= */
+
+.preview-tier-row {
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        1.3fr
+        auto;
+
+    gap: 8px;
+
+    align-items: center;
+
+    min-height: 38px;
+
+    color: #456d8d;
+
+    font-size: 12px;
+}
+
+.preview-tier-row strong {
+    color: #174d74;
+
+    text-align: right;
+}
+
+
+/* =========================================================
+   PREVIEW TOTAL ROW
+========================================================= */
+
+.preview-total-row {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 12px;
+
+    min-height: 34px;
+
+    color: #456d8d;
+
+    font-size: 12px;
+}
+
+.preview-total-row strong {
+    color: #174d74;
+
+    text-align: right;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   LATE FEE
+========================================================= */
+
+.late-fee-row strong {
+    color: #d87924;
+}
+
+
+/* =========================================================
+   PREVIEW TOTAL
+========================================================= */
+
+.preview-total {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    border-top: 1px solid #d7e7f1;
+
+    margin-top: 8px;
+
+    padding-top: 14px;
+
+    color: #123f5c;
+
+    font-size: 16px;
+
+    font-weight: 700;
+}
+
+.preview-total strong {
+    color: #123f5c;
+
+    font-size: 17px;
+}
+
+.no-preview {
+    color: #7891a6;
+
+    font-size: 12px;
+
+    text-align: center;
+
+    padding: 15px 0;
+}
+
+
+/* =========================================================
+   CONSUMPTION BREAKDOWN
+========================================================= */
+
+.consumption-breakdown {
+    border-top: 1px solid #dce8f1;
+
+    margin-top: 20px;
+
+    padding-top: 19px;
+}
+
+.breakdown-heading {
+    display: flex;
+
+    gap: 12px;
+
+    align-items: flex-start;
+
+    margin-bottom: 19px;
+}
+
+.breakdown-icon {
+    width: 38px;
+    height: 38px;
+
+    background: #edf7ff;
+
+    color: #1687d6;
+
+    border-radius: 11px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    flex-shrink: 0;
+}
+
+.breakdown-heading h3 {
+    margin: 1px 0 0;
+
+    color: #123f5c;
+
+    font-size: 14px;
+}
+
+.breakdown-heading p {
+    margin: 6px 0 0;
+
+    color: #7891a6;
+
+    font-size: 11px;
+}
+
+.breakdown-item {
+    margin-bottom: 14px;
+}
+
+.breakdown-label {
+    display: flex;
+
+    justify-content: space-between;
+
+    margin-bottom: 7px;
+
+    color: #587890;
+
+    font-size: 12px;
+}
+
+.breakdown-label strong {
+    color: #123f5c;
+}
+
+.breakdown-track {
+    height: 7px;
+
+    background: #e0edf5;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+.breakdown-fill {
+    height: 100%;
+
+    background:
+            linear-gradient(
+                    90deg,
+                    #4bbbe7,
+                    #2789df
+            );
+
+    border-radius: 20px;
+}
+
+
+/* =========================================================
+   HISTORY
+========================================================= */
+
+.tariff-history-card {
+    background: white;
+
+    border: 1px solid #dce8f1;
+
+    border-radius: 18px;
+
+    margin-top: 20px;
+
+    padding: 20px;
+
+    box-sizing: border-box;
+}
+
+.history-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    margin-bottom: 17px;
+}
+
+.history-title {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 12px;
+}
+
+.history-icon {
+    width: 31px;
+    height: 31px;
+
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    color: #1588d7;
+
+    font-size: 19px;
+}
+
+.history-title h2 {
+    margin: 0;
+
+    color: #123f5c;
+
+    font-size: 17px;
+}
+
+.history-title p {
+    margin: 5px 0 0;
+
+    color: #7891a6;
+
+    font-size: 12px;
+}
+
+.plan-search {
+    width: 220px;
+
+    height: 39px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d8e6f0;
+
+    border-radius: 10px;
+
+    padding: 0 12px;
+
+    outline: none;
+
+    color: #234f6f;
+}
+
+.plan-search:focus {
+    border-color: #65b4ec;
+}
+
+
+/* =========================================================
+   HISTORY TABLE
+========================================================= */
+
+.history-table {
+    width: 100%;
+
+    border: 1px solid #dce8f1;
+
+    border-radius: 11px;
+
+    overflow: hidden;
+}
+
+.history-table-header,
+.history-table-row {
+    display: grid;
+
+    grid-template-columns:
+        1.8fr
+        0.9fr
+        0.65fr
+        1fr
+        1.45fr;
+
+    align-items: center;
+}
+
+.history-table-header {
+    min-height: 43px;
+
+    background: #edf6fc;
+
+    color: #13527d;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+.history-table-header > div,
+.history-table-row > div {
+    min-width: 0;
+
+    padding: 0 13px;
+}
+
+.history-table-row {
+    min-height: 58px;
+
+    border-top: 1px solid #e4edf3;
+
+    color: #315e7d;
+
+    font-size: 12px;
+}
+
+.history-plan-name {
+    color: #123f5c;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+
+    overflow: hidden;
+
+    text-overflow: ellipsis;
+}
+
+.status-badge {
+    display: inline-flex;
+
+    padding: 7px 12px;
+
+    border-radius: 8px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+}
+
+.status-active {
+    background: #cef5df;
+
+    color: #07925b;
+}
+
+.status-inactive {
+    background: #eaf0f5;
+
+    color: #6c8295;
+}
+
+.history-actions {
+    display: flex;
+
+    gap: 8px;
+
+    align-items: center;
+
+    white-space: nowrap;
+}
+
+.view-plan-btn,
+.status-action-btn {
+    border: none;
+
+    border-radius: 9px;
+
+    padding: 8px 12px;
+
+    cursor: pointer;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    white-space: nowrap;
+}
+
+.view-plan-btn {
+    background: #e8f6ff;
+
+    color: #1685d5;
+}
+
+.status-action-btn {
+    background: #f0f5f9;
+
+    color: #607b91;
+}
+
+
+/* =========================================================
+   DELETE PLAN BUTTON
+========================================================= */
+
+.history-actions .delete-plan-btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-width: 66px;
+    height: 36px;
+
+    padding: 0 12px;
+
+    border: 1px solid #d9535f;
+    border-radius: 8px;
+
+    background: #fff0f0;
+    color: #d9535f;
+
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    box-shadow: none;
+    outline: none;
+
+    transition: 0.2s ease;
+}
+
+.history-actions .delete-plan-btn:hover {
+    background: #d9535f;
+    border-color: #d9535f;
+    color: #ffffff;
+}
+
+
+.empty-history {
+    text-align: center;
+
+    padding: 30px;
+
+    color: #7891a6;
+}
+
+.history-footer {
+    padding-top: 15px;
+
+    color: #66839b;
+
+    font-size: 12px;
+}
+
+
+/* =========================================================
+   MODAL
+========================================================= */
+
+.tariff-modal-overlay {
+    position: fixed;
+
+    inset: 0;
+
+    background: rgba(15, 48, 70, 0.42);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    z-index: 1000;
+
+    padding: 20px;
+}
+
+.tariff-modal {
+    width: min(500px, 100%);
+
+    background: white;
+
+    border-radius: 18px;
+
+    padding: 24px;
+
+    box-sizing: border-box;
+
+    box-shadow:
+            0 20px 60px rgba(0, 40, 70, 0.2);
+}
+
+.tier-modal {
+    width: min(520px, 100%);
+}
+
+
+/* =========================================================
+   PAYMENT DELAY MODAL
+========================================================= */
+
+.payment-delay-modal {
+    width: min(560px, 100%);
+}
+
+
+/* =========================================================
+   PAYMENT DELAY TABLE
+========================================================= */
+
+.delay-charge-table {
+    width: 100%;
+
+    border: 1px solid #dce8f1;
+
+    border-radius: 11px;
+
+    overflow: hidden;
+
+    margin-top: 5px;
+}
+
+.delay-charge-header,
+.delay-charge-row {
+    display: grid;
+
+    grid-template-columns:
+        1fr
+        1fr
+        80px;
+
+    align-items: center;
+}
+
+.delay-charge-header {
+    min-height: 42px;
+
+    background: #edf6fc;
+
+    color: #13527d;
+
+    font-size: 12px;
+
+    font-weight: 800;
+}
+
+.delay-charge-header > div {
+    padding: 0 12px;
+
+    text-align: center;
+}
+
+.delay-charge-row {
+    min-height: 58px;
+
+    border-top: 1px solid #e2edf4;
+
+    background: white;
+}
+
+.delay-charge-row > div {
+    padding: 0 10px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+}
+
+.delay-charge-row input {
+    width: 100%;
+
+    height: 37px;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d5e4ed;
+
+    border-radius: 8px;
+
+    padding: 0 10px;
+
+    color: #234f6e;
+
+    font-size: 13px;
+
+    font-weight: 600;
+
+    outline: none;
+}
+
+.delay-charge-row input:focus {
+    border-color: #59aceb;
+
+    box-shadow:
+            0 0 0 2px rgba(
+                    89,
+                    172,
+                    235,
+                    0.08
+            );
+}
+
+.delay-charge-row input:disabled {
+    background: #f1f6f9;
+
+    color: #668096;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   SURCHARGE INPUT
+========================================================= */
+
+.surcharge-input-wrapper {
+    position: relative;
+
+    width: 100%;
+}
+
+.surcharge-input-wrapper span {
+    position: absolute;
+
+    left: 10px;
+
+    top: 50%;
+
+    transform:
+            translateY(-50%);
+
+    color: #1685d5;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    z-index: 1;
+}
+
+.surcharge-input-wrapper input {
+    padding-left: 25px;
+}
+
+
+/* =========================================================
+   REQUIRED SLAB
+========================================================= */
+
+.required-slab-label {
+    color: #09915b;
+
+    background: #eaf9f1;
+
+    border-radius: 7px;
+
+    padding: 6px 8px;
+
+    font-size: 9px;
+
+    font-weight: 800;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   REMOVE DELAY SLAB
+========================================================= */
+
+.remove-delay-slab-btn {
+    width: 31px;
+    height: 31px;
+
+    border: 1px solid #f0b9be;
+
+    background: #fff1f2;
+
+    color: #d9535f;
+
+    border-radius: 8px;
+
+    font-size: 17px;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+}
+
+.remove-delay-slab-btn:hover {
+    background: #d9535f;
+
+    border-color: #d9535f;
+
+    color: white;
+}
+
+
+/* =========================================================
+   ADD DELAY SLAB
+========================================================= */
+
+.add-delay-slab-btn {
+    border: 1px dashed #55aaf0;
+
+    background: #f4faff;
+
+    color: #1685d5;
+
+    border-radius: 9px;
+
+    padding: 9px 15px;
+
+    margin-top: 14px;
+
+    font-family: inherit;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    width: 100%;
+
+    transition: 0.2s ease;
+}
+
+.add-delay-slab-btn:hover {
+    background: #e8f6ff;
+
+    border-color: #1685d5;
+}
+
+
+/* =========================================================
+   DELAY CHARGE NOTE
+========================================================= */
+
+.delay-charge-note {
+    display: flex;
+
+    align-items: flex-start;
+
+    gap: 8px;
+
+    margin-top: 14px;
+
+    padding: 10px 12px;
+
+    background: #f4faff;
+
+    border: 1px solid #dceef9;
+
+    border-radius: 9px;
+}
+
+.delay-charge-note > span {
+    color: #1685d5;
+
+    font-size: 13px;
+
+    font-weight: 800;
+}
+
+.delay-charge-note p {
+    margin: 0;
+
+    color: #66839b;
+
+    font-size: 10px;
+
+    line-height: 1.5;
+}
+
+
+/* =========================================================
+   MODAL HEADER
+========================================================= */
+
+.modal-header {
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: flex-start;
+
+    margin-bottom: 20px;
+}
+
+.modal-header h2 {
+    margin: 0;
+
+    color: #123f5c;
+
+    font-size: 20px;
+}
+
+.modal-header p {
+    margin: 6px 0 0;
+
+    color: #7891a6;
+
+    font-size: 12px;
+}
+
+.modal-close {
+    width: 34px;
+    height: 34px;
+
+    border: none;
+
+    background: #f1f6fa;
+
+    color: #59778d;
+
+    border-radius: 9px;
+
+    font-size: 21px;
+
+    cursor: pointer;
+}
+
+.tariff-modal label {
+    display: block;
+
+    color: #234f6e;
+
+    font-size: 13px;
+
+    font-weight: 700;
+
+    margin: 13px 0 7px;
+}
+
+.tariff-modal input,
+.tariff-modal textarea {
+    width: 100%;
+
+    box-sizing: border-box;
+
+    border: 1px solid #d5e4ed;
+
+    border-radius: 9px;
+
+    padding: 11px 12px;
+
+    font-family: inherit;
+
+    outline: none;
+}
+
+.tariff-modal textarea {
+    min-height: 85px;
+
+    resize: vertical;
+}
+
+.tariff-modal input:focus,
+.tariff-modal textarea:focus {
+    border-color: #59aceb;
+}
+
+.checkbox-row {
+    display: flex !important;
+
+    align-items: center;
+
+    gap: 9px;
+}
+
+.checkbox-row input {
+    width: auto;
+}
+
+.tier-form-grid {
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 14px;
+}
+
+.modal-actions {
+    display: flex;
+
+    justify-content: flex-end;
+
+    gap: 10px;
+
+    margin-top: 22px;
+}
+
+.cancel-btn,
+.save-btn {
+    border: none;
+
+    padding: 10px 17px;
+
+    border-radius: 9px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+}
+
+.cancel-btn {
+    background: #eef3f7;
+
+    color: #60798c;
+}
+
+.save-btn {
+    background: #1987d9;
+
+    color: white;
+}
+
+
+/* =========================================================
+   EMBEDDED ADMIN LAYOUT
+========================================================= */
+
+.embedded-tariff-page {
+    width: 100%;
+
+    min-height: auto;
+}
+
+.embedded-tariff-page .tariff-header {
+    width: 100%;
+}
+
+
+/* =========================================================
+   TARIFF HISTORY - NATIVE TABLE HORIZONTAL SCROLL
+========================================================= */
+
+.tariff-history-card .history-table {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    box-sizing: border-box;
+    border: 1px solid #dce8f1;
+    border-radius: 11px;
+}
+
+.tariff-history-table {
+    width: 100%;
+    min-width: 830px;
+    border-collapse: collapse;
+    table-layout: fixed;
+}
+
+.tariff-history-table th,
+.tariff-history-table td {
+    padding: 13px 18px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+.tariff-history-table th {
+    background: #f7fafc;
+    border-bottom: 1px solid #e8eff3;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 1.2px;
+    color: #8b9eac;
+}
+
+.tariff-history-table td {
+    min-height: 58px;
+    border-bottom: 1px solid #e4edf3;
+    color: #315e7d;
+    font-size: 12px;
+}
+
+.tariff-history-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.tariff-history-table tbody tr:hover {
+    background: #fbfdfe;
+}
+
+/* COLUMN WIDTHS */
+
+.tariff-history-table th:nth-child(1),
+.tariff-history-table td:nth-child(1) {
+    width: 250px;
+}
+
+.tariff-history-table th:nth-child(2),
+.tariff-history-table td:nth-child(2) {
+    width: 120px;
+}
+
+.tariff-history-table th:nth-child(3),
+.tariff-history-table td:nth-child(3) {
+    width: 90px;
+}
+
+.tariff-history-table th:nth-child(4),
+.tariff-history-table td:nth-child(4) {
+    width: 140px;
+}
+
+.tariff-history-table th:nth-child(5),
+.tariff-history-table td:nth-child(5) {
+    width: 230px;
+}
+
+/* PLAN NAME */
+
+.tariff-history-table .history-plan-name {
+    color: #123f5c;
+    font-weight: 700;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* ACTIONS */
+
+.tariff-history-table .history-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 8px;
+    white-space: nowrap;
+}
+
+.tariff-history-table .history-actions button {
+    flex-shrink: 0;
+}
+
+/* EXISTING BUTTONS */
+
+.tariff-history-table .view-plan-btn,
+.tariff-history-table .status-action-btn {
+    border: none;
+    border-radius: 9px;
+    padding: 8px 12px;
+    cursor: pointer;
+    font-size: 11px;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.tariff-history-table .delete-plan-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 66px;
+    height: 36px;
+    padding: 0 12px;
+    border: 1px solid #d9535f;
+    border-radius: 8px;
+    background: #fff0f0;
+    color: #d9535f;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: none;
+    outline: none;
+}
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 750px) {
+
+    .tariff-history-card .history-table {
+        width: 100% !important;
+        max-width: 100% !important;
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+        -webkit-overflow-scrolling: touch;
+        touch-action: pan-x;
+    }
+
+    .tariff-history-table {
+        width: 830px !important;
+        min-width: 830px !important;
+        max-width: none !important;
+        table-layout: fixed;
+    }
+
+    .tariff-history-table th,
+    .tariff-history-table td {
+        padding: 13px 18px;
+        white-space: nowrap;
+    }
+
+    .tariff-history-table .history-actions {
+        justify-content: flex-start !important;
+        white-space: nowrap !important;
+    }
+
+    .tariff-history-table .view-plan-btn,
+    .tariff-history-table .status-action-btn,
+    .tariff-history-table .delete-plan-btn {
+        flex-shrink: 0 !important;
+    }
+}
+
+/* =========================================================
+   RESPONSIVE - TABLET
+========================================================= */
+
+@media (max-width: 1100px) {
+
+    .tariff-top-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .tariff-preview-card {
+        margin-top: 0;
+    }
+
+}
+
+
+/* =========================================================
+   RESPONSIVE - MOBILE
+========================================================= */
+
+@media (max-width: 750px) {
+
+    .tariff-header {
+        flex-direction: column;
+
+        gap: 18px;
+    }
+
+    .create-plan-btn {
+        width: 100%;
+
+        justify-content: center;
+    }
+
+    .active-plan-top {
+        grid-template-columns:
+            58px
+            1fr;
+    }
+
+    .water-drop {
+        width: 54px;
+        height: 54px;
+    }
+
+    .edit-plan-btn {
+        grid-column: 1 / -1;
+
+        justify-self: start;
+    }
+
+
+    /* -----------------------------------------------------
+       TARIFF TIERS TABLE - HORIZONTAL SCROLL
+    ----------------------------------------------------- */
+
+    .tier-table {
+        width: 100%;
+
+        overflow-x: auto !important;
+        overflow-y: hidden;
+
+        -webkit-overflow-scrolling: touch;
+    }
+
+    .tier-table-header,
+    .tier-table-row {
+        min-width: 600px !important;
+    }
+
+
+    .tier-table-header > div,
+    .tier-table-row > div {
+        padding: 0 7px;
+
+        justify-content: center;
+
+        text-align: center;
+    }
+
+    .tier-actions {
+        gap: 5px;
+    }
+
+    .tier-edit-btn,
+    .tier-delete-btn {
+        width: 32px;
+        height: 32px;
+
+        font-size: 14px;
+    }
+
+    .history-header {
+        flex-direction: column;
+
+        align-items: stretch;
+
+        gap: 14px;
+    }
+
+    .plan-search {
+        width: 100%;
+    }
+
+
+    /* =====================================================
+       TARIFF HISTORY TABLE - HORIZONTAL SCROLL
+    ===================================================== */
+
+
+
+    /* -----------------------------------------------------
+       PAYMENT DELAY CONFIGURATION
+    ----------------------------------------------------- */
+
+    .payment-delay-title {
+        flex-wrap: wrap;
+
+        gap: 7px;
+    }
+
+    .configure-delay-btn {
+        font-size: 9px;
+
+        padding: 5px 8px;
+    }
+
+    .payment-delay-modal {
+        max-height: 90vh;
+
+        overflow-y: auto;
+    }
+
+}
+
+
+/* =========================================================
+   CREATE PLAN BUTTON - RIGHT SIDE
+========================================================= */
+
+.create-plan-wrapper {
+    width: 100%;
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    margin-bottom: 20px;
+}
+
+.create-plan-btn {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: 8px;
+
+    padding: 11px 18px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    cursor: pointer;
+
+    font-size: 14px;
+
+    font-weight: 600;
+}
+
+
+/* =========================================================
+   RESPONSIVE - SMALL MOBILE
+========================================================= */
+
+@media (max-width: 520px) {
+
+    .active-plan-stats {
+        grid-template-columns: 1fr;
+
+        gap: 14px;
+    }
+
+    .plan-stat {
+        border-right: none;
+
+        border-bottom: 1px solid #c6dfef;
+
+        padding-bottom: 12px;
+    }
+
+    .plan-stat:last-child {
+        border-bottom: none;
+    }
+
+
+    /* -----------------------------------------------------
+       TARIFF TIERS HEADING
+    ----------------------------------------------------- */
+
+    .tariff-tiers-card .section-heading {
+        width: 100%;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        text-align: center;
+    }
+
+    .tariff-tiers-card .section-heading-icon {
+        left: 8px;
+
+        top: 2px;
+    }
+
+    .tariff-tiers-card .section-heading > div:last-child {
+        width: 100%;
+
+        display: flex;
+
+        flex-direction: column;
+
+        align-items: center;
+
+        text-align: center;
+    }
+
+    .tariff-tiers-card .section-heading h2,
+    .tariff-tiers-card .section-heading p {
+        text-align: center;
+    }
+
+
+    /* -----------------------------------------------------
+       TARIFF TABLE
+    ----------------------------------------------------- */
+
+    .tariff-tiers-card .tier-table {
+        width: 100% !important;
+
+        max-width: 100% !important;
+
+        display: block !important;
+
+        overflow-x: auto !important;
+        overflow-y: hidden !important;
+
+        -webkit-overflow-scrolling: touch;
+
+        touch-action: pan-x pan-y;
+
+        box-sizing: border-box;
+    }
+
+    .tariff-tiers-card .tier-table-header,
+    .tariff-tiers-card .tier-table-row {
+        width: 600px !important;
+
+        min-width: 600px !important;
+
+        max-width: none !important;
+
+        display: grid !important;
+
+        grid-template-columns:
+            120px
+            210px
+            120px
+            150px !important;
+
+        box-sizing: border-box;
+    }
+
+
+    .tariff-tiers-card .tier-table-header > div,
+    .tariff-tiers-card .tier-table-row > div {
+        display: flex !important;
+
+        justify-content: center !important;
+
+        align-items: center !important;
+
+        text-align: center !important;
+
+        padding: 0 5px;
+    }
+
+    .tariff-tiers-card .tier-number {
+        justify-content: center !important;
+
+        text-align: center !important;
+    }
+
+    .tariff-tiers-card .tier-actions {
+        display: flex !important;
+
+        justify-content: center !important;
+
+        align-items: center !important;
+
+        gap: 5px;
+
+        width: 100%;
+    }
+
+    .tariff-tiers-card .tier-edit-btn,
+    .tariff-tiers-card .tier-delete-btn {
+        width: 30px;
+
+        height: 30px;
+
+        flex-shrink: 0;
+
+        font-size: 13px;
+    }
+
+
+    /* -----------------------------------------------------
+       ADD TIER
+    ----------------------------------------------------- */
+
+    .tariff-tiers-card .add-tier-wrapper {
+        width: 100%;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        margin-top: 18px;
+    }
+
+
+    /* -----------------------------------------------------
+       PREVIEW
+    ----------------------------------------------------- */
+
+    .tariff-preview-card {
+        margin-top: 0;
+    }
+
+    .simulation-controls {
+        gap: 20px;
+    }
+
+    .simulation-title {
+        align-items: flex-start;
+    }
+
+    .payment-delay-title {
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+
+
+    /* -----------------------------------------------------
+       PAYMENT DELAY TABLE
+    ----------------------------------------------------- */
+
+    .delay-charge-header,
+    .delay-charge-row {
+        grid-template-columns:
+            1fr
+            1fr
+            70px;
+    }
+
+    .delay-charge-header > div {
+        padding: 0 6px;
+    }
+
+    .delay-charge-row > div {
+        padding: 0 6px;
+    }
+
+    .delay-charge-row input {
+        height: 34px;
+
+        font-size: 12px;
+
+        padding-left: 8px;
+    }
+
+    .surcharge-input-wrapper input {
+        padding-left: 23px;
+    }
+
+
+    /* -----------------------------------------------------
+       TIER FORM
+    ----------------------------------------------------- */
+
+    .tier-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+}

@@ -1,0 +1,663 @@
+* {
+    box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    min-height: 100%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* =========================================
+   MAIN PAGE
+========================================= */
+
+.admin-register-page {
+    width: 100%;
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 50% 50%;
+    background: #f5fafb;
+    color: #123d55;
+}
+
+/* =========================================
+   LEFT PANEL
+========================================= */
+
+.admin-register-info {
+    min-height: 100vh;
+    padding: 60px 70px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-right: 1px solid #dce9ed;
+    background: #f5fafb;
+}
+
+/* BRAND */
+
+.admin-register-brand {
+    width: 100%;
+    max-width: 600px;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    margin-bottom: 70px;
+}
+
+.admin-register-logo {
+    width: 64px;
+    height: 64px;
+    border-radius: 12px;
+    background: #0b88ad;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 30px;
+    font-weight: 800;
+    flex-shrink: 0;
+}
+
+.admin-register-brand h2 {
+    margin: 0 0 5px;
+    color: #123d55;
+    font-size: 26px;
+    font-weight: 800;
+}
+
+.admin-register-brand span {
+    color: #5e8094;
+    font-size: 14px;
+}
+
+/* INTRO */
+
+.admin-register-intro {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+.admin-register-label {
+    display: block;
+    margin-bottom: 30px;
+    color: #2aa4be;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2.2px;
+}
+
+.admin-register-intro h1 {
+    margin: 0 auto 28px;
+    max-width: 560px;
+    color: #123d55;
+    font-size: 48px;
+    line-height: 1.2;
+    font-weight: 800;
+    letter-spacing: -1px;
+}
+
+.admin-register-intro p {
+    max-width: 570px;
+    margin: 0 auto;
+    color: #628299;
+    font-size: 18px;
+    line-height: 1.55;
+}
+
+/* NOTE */
+
+.admin-register-note {
+    width: 100%;
+    max-width: 490px;
+    margin-top: 45px;
+    padding: 22px 28px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    border-radius: 14px;
+    background: #e8f7fa;
+}
+
+.note-icon {
+    width: 40px;
+    height: 40px;
+    flex-shrink: 0;
+    border-radius: 9px;
+    background: #0b88ad;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 22px;
+}
+
+.admin-register-note strong {
+    display: block;
+    margin-bottom: 6px;
+    color: #123d55;
+    font-size: 15px;
+}
+
+.admin-register-note span {
+    display: block;
+    color: #628299;
+    font-size: 12px;
+}
+
+/* =========================================
+   RIGHT PANEL
+========================================= */
+
+.admin-register-form-area {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px 35px;
+    background: white;
+    overflow: hidden;
+}
+
+/* CARD */
+
+.admin-register-card {
+    width: 100%;
+    max-width: 650px;
+    padding: 25px 10px 15px;
+    background: white;
+}
+
+/* =========================================
+   FORM HEADER
+========================================= */
+
+.admin-form-header {
+    text-align: center;
+    margin-bottom: 22px;
+}
+
+.admin-form-header > span {
+    display: block;
+    margin-bottom: 8px;
+    color: #2aa4be;
+    font-size: 12px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.admin-form-header h2 {
+    margin: 0 0 7px;
+    color: #123d55;
+    font-size: 28px;
+    line-height: 1.2;
+    font-weight: 800;
+}
+
+.admin-form-header p {
+    margin: 0;
+    color: #6c899a;
+    font-size: 13px;
+    line-height: 1.4;
+}
+
+/* =========================================
+   FORM SECTIONS
+========================================= */
+
+.admin-form-section {
+    padding: 17px 0;
+    border-bottom: 1px solid #e1ecef;
+}
+
+.admin-form-section:first-of-type {
+    padding-top: 8px;
+}
+
+.admin-section-heading {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.admin-section-number {
+    width: 37px;
+    height: 37px;
+    flex-shrink: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    background: #e7f7fa;
+    color: #0784a8;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.admin-section-heading h3 {
+    margin: 0;
+    color: #123d55;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+/* =========================================
+   INPUTS
+========================================= */
+
+.admin-input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.admin-input-group label {
+    color: #244e63;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.admin-input-group input {
+    width: 100%;
+    height: 44px;
+    padding: 0 13px;
+    border: 1px solid #d5e3e7;
+    border-radius: 8px;
+    outline: none;
+    background: #fcfeff;
+    color: #244e63;
+    font-family: inherit;
+    font-size: 12px;
+    transition: 0.2s ease;
+}
+
+.admin-input-group input::placeholder {
+    color: #9aafb8;
+}
+
+.admin-input-group input:focus {
+    border-color: #2aa4be;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(42, 164, 190, 0.09);
+}
+
+/* =========================================
+   INPUT GRID
+========================================= */
+
+.admin-input-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px 20px;
+}
+
+.admin-full-width {
+    grid-column: 1 / -1;
+}
+
+/* =========================================
+   CREATE ACCOUNT BUTTON
+========================================= */
+
+.admin-create-btn {
+    width: 100%;
+    height: 45px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 8px;
+    background: #0b88ad;
+    color: white;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: 0 7px 18px rgba(11, 136, 173, 0.16);
+    transition: 0.2s ease;
+}
+
+.admin-create-btn:hover {
+    background: #087796;
+}
+
+.admin-create-btn:disabled {
+    opacity: 0.7;
+    cursor: not-allowed;
+}
+
+/* =========================================
+   SIGN IN
+========================================= */
+
+.admin-signin {
+    width: 100%;
+    margin-top: 14px;
+    padding: 5px 0 3px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    text-align: center;
+}
+
+.admin-signin span {
+    color: #718b99;
+    font-size: 12px;
+}
+
+.admin-signin button {
+    padding: 0;
+    border: none;
+    background: transparent;
+    color: #0784a8;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.admin-signin button:hover {
+    color: #055f78;
+    text-decoration: underline;
+}
+
+/* =========================================
+   PASSWORD SHOW / HIDE
+========================================= */
+
+.password-input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-input-wrapper input {
+    padding-right: 42px;
+}
+
+.password-toggle-btn {
+    position: absolute;
+    top: 50%;
+    right: 12px;
+    transform: translateY(-50%);
+
+    width: 24px;
+    height: 24px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 0;
+    border: none;
+    background: transparent;
+
+    color: #6f8795;
+    font-size: 15px;
+    line-height: 1;
+
+    cursor: pointer;
+}
+
+.password-toggle-btn:hover {
+    color: #0784a8;
+}
+
+.password-toggle-btn:focus {
+    outline: none;
+}
+
+.admin-document-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.admin-input-group input[type="file"] {
+    height: 48px;
+    padding: 12px 12px;
+    box-sizing: border-box;
+}
+
+/* =========================================
+   LAPTOP HEIGHT ADJUSTMENT
+========================================= */
+
+@media (max-height: 800px) and (min-width: 901px) {
+
+    .admin-register-info {
+        padding: 35px 55px;
+    }
+
+    .admin-register-brand {
+        margin-bottom: 40px;
+    }
+
+    .admin-register-logo {
+        width: 56px;
+        height: 56px;
+        font-size: 27px;
+    }
+
+    .admin-register-brand h2 {
+        font-size: 23px;
+    }
+
+    .admin-register-brand span {
+        font-size: 12px;
+    }
+
+    .admin-register-label {
+        margin-bottom: 20px;
+        font-size: 11px;
+    }
+
+    .admin-register-intro h1 {
+        margin-bottom: 20px;
+        font-size: 40px;
+    }
+
+    .admin-register-intro p {
+        font-size: 15px;
+    }
+
+    .admin-register-note {
+        margin-top: 30px;
+        padding: 17px 22px;
+    }
+
+    .admin-register-form-area {
+        padding: 10px 35px;
+    }
+
+    .admin-register-card {
+        padding-top: 10px;
+    }
+
+    .admin-form-header {
+        margin-bottom: 15px;
+    }
+
+    .admin-form-header h2 {
+        font-size: 25px;
+    }
+
+    .admin-form-section {
+        padding: 12px 0;
+    }
+
+    .admin-section-heading {
+        margin-bottom: 11px;
+    }
+
+    .admin-input-group input {
+        height: 40px;
+    }
+
+    .admin-create-btn {
+        margin-top: 13px;
+        height: 42px;
+    }
+
+    .admin-signin {
+        margin-top: 9px;
+    }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .admin-register-page {
+        grid-template-columns: 45% 55%;
+    }
+
+    .admin-register-info {
+        padding: 40px 30px;
+    }
+
+    .admin-register-brand {
+        margin-bottom: 45px;
+    }
+
+    .admin-register-intro h1 {
+        font-size: 36px;
+    }
+
+    .admin-register-intro p {
+        font-size: 15px;
+    }
+
+    .admin-register-form-area {
+        padding: 20px;
+    }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 750px) {
+
+    .admin-register-page {
+        display: block;
+    }
+
+    .admin-register-info {
+        min-height: auto;
+        padding: 35px 25px;
+        border-right: none;
+        border-bottom: 1px solid #dce9ed;
+    }
+
+    .admin-register-brand {
+        margin-bottom: 35px;
+    }
+
+    .admin-register-logo {
+        width: 50px;
+        height: 50px;
+        font-size: 24px;
+    }
+
+    .admin-register-brand h2 {
+        font-size: 20px;
+    }
+
+    .admin-register-brand span {
+        font-size: 11px;
+    }
+
+    .admin-register-label {
+        margin-bottom: 20px;
+        font-size: 10px;
+    }
+
+    .admin-register-intro h1 {
+        font-size: 32px;
+    }
+
+    .admin-register-intro p {
+        font-size: 14px;
+    }
+
+    .admin-register-note {
+        margin-top: 25px;
+    }
+
+    .admin-register-form-area {
+        min-height: auto;
+        padding: 25px 20px 35px;
+        overflow: visible;
+    }
+
+    .admin-register-card {
+        max-width: 600px;
+        padding: 0;
+    }
+
+    .admin-form-header h2 {
+        font-size: 24px;
+    }
+
+    .admin-input-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .admin-full-width {
+        grid-column: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .admin-document-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .admin-register-info {
+        padding: 25px 18px;
+    }
+
+    .admin-register-brand {
+        margin-bottom: 30px;
+    }
+
+    .admin-register-intro h1 {
+        font-size: 27px;
+    }
+
+    .admin-register-intro p {
+        font-size: 13px;
+    }
+
+    .admin-register-note {
+        padding: 16px;
+    }
+
+    .admin-register-form-area {
+        padding: 25px 16px 30px;
+    }
+
+    .admin-form-header h2 {
+        font-size: 22px;
+    }
+
+    .admin-signin {
+        flex-wrap: wrap;
+    }
+}

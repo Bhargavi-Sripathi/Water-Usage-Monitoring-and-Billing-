@@ -1,0 +1,1098 @@
+* {
+    box-sizing: border-box;
+}
+
+.resident-profile-page {
+    min-height: 100vh;
+    height: 100vh;
+    display: flex;
+    background: #f7fbfd;
+    color: #20265c;
+    font-family: Inter, Arial, sans-serif;
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   SIDEBAR
+===================================================== */
+
+.resident-profile-sidebar {
+    width: 250px;
+    height: 100vh;
+    min-height: 100vh;
+
+    position: fixed;
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    padding: 28px 18px 25px;
+
+    background: #ffffff;
+    border-right: 1px solid #e4edf3;
+
+    display: flex;
+    flex-direction: column;
+
+    z-index: 1000;
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   LOGO
+===================================================== */
+
+.resident-profile-logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 4px 10px 30px;
+}
+
+.resident-profile-logo-icon {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 12px;
+
+    background: #0c8fc6;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.resident-profile-logo h2 {
+    margin: 0;
+    font-size: 17px;
+}
+
+.resident-profile-logo span {
+    display: block;
+    margin-top: 4px;
+    font-size: 11px;
+    color: #8aa0b2;
+}
+
+
+/* =====================================================
+   MENU
+===================================================== */
+
+.resident-profile-menu {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.resident-profile-menu-item {
+    border: none;
+    background: transparent;
+
+    padding: 12px 15px;
+
+    border-radius: 10px;
+
+    text-align: left;
+
+    font-size: 14px;
+    color: #61788b;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.resident-profile-menu-item span {
+    width: 22px;
+    font-size: 17px;
+}
+
+.resident-profile-menu-item:hover {
+    background: #eef8fc;
+    color: #078bc2;
+}
+
+.resident-profile-menu-item.active {
+    background: #e9f7fc;
+    color: #078bc2;
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   LOGOUT
+===================================================== */
+
+.resident-profile-logout {
+    margin-top: auto;
+    margin-bottom: 8px;
+
+    border: none;
+    background: transparent;
+
+    padding: 13px 15px;
+
+    text-align: left;
+
+    font-size: 14px;
+    color: #7c8e9b;
+
+    cursor: pointer;
+
+    display: flex;
+    gap: 12px;
+    align-items: center;
+}
+
+.resident-profile-logout:hover {
+    color: #d9534f;
+}
+
+
+/* =====================================================
+   MAIN
+===================================================== */
+
+.resident-profile-main {
+    flex: 1;
+    min-width: 0;
+
+    margin-left: 250px;
+
+    height: 100vh;
+
+    padding: 10px 28px 18px 18px;
+
+    overflow-y: auto;
+    overflow-x: hidden;
+}
+
+
+/* =====================================================
+   HEADER
+===================================================== */
+
+.resident-profile-header {
+    height: 105px;
+
+    padding: 24px 32px;
+
+    border-radius: 25px;
+
+    background: rgba(255, 255, 255, 0.82);
+
+    box-shadow:
+            0 15px 45px rgba(80, 82, 150, 0.08);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+.resident-profile-label {
+    margin: 0 0 5px;
+
+    font-size: 10px;
+
+    letter-spacing: 1.5px;
+
+    font-weight: 800;
+
+    color: #8084b2;
+}
+
+
+.resident-profile-header h1 {
+    margin: 0;
+
+    font-size: 26px;
+
+    color: #22255b;
+}
+
+
+/* =====================================================
+   HEADER USER
+===================================================== */
+
+.resident-profile-user {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+
+.resident-profile-header-avatar {
+    width: 44px;
+    height: 44px;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+            135deg,
+            #69c5ff,
+            #4b82f5
+    );
+
+    color: white;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    box-shadow:
+            0 8px 20px rgba(70, 130, 240, 0.22);
+}
+
+
+.resident-profile-user strong,
+.resident-profile-user span {
+    display: block;
+}
+
+
+.resident-profile-user strong {
+    font-size: 13px;
+    color: #24285f;
+}
+
+
+.resident-profile-user span {
+    margin-top: 3px;
+    color: #8589b1;
+    font-size: 11px;
+}
+
+
+/* =====================================================
+   PROFILE CARD
+===================================================== */
+
+.resident-profile-card {
+    margin-top: 18px;
+
+    min-height: calc(100vh - 133px);
+
+    border-radius: 22px;
+
+    background: #ffffff;
+
+    border: 1px solid rgba(120, 125, 180, 0.10);
+
+    box-shadow:
+            0 15px 45px rgba(80, 82, 150, 0.08);
+
+    padding: 0 34px;
+
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   PROFILE MAIN INFO
+===================================================== */
+
+.resident-profile-main-info {
+    min-height: 145px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 20px;
+
+    border-bottom:
+            1px solid rgba(120, 125, 180, 0.12);
+}
+
+
+/* =====================================================
+   LARGE AVATAR
+===================================================== */
+
+.resident-large-avatar {
+    width: 88px;
+    height: 88px;
+
+    flex-shrink: 0;
+
+    border-radius: 50%;
+
+    background: linear-gradient(
+            135deg,
+            #69c5ff,
+            #477df2
+    );
+
+    border: 4px solid #edf6ff;
+
+    color: white;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 31px;
+    font-weight: 700;
+
+    box-shadow:
+            0 10px 25px rgba(70, 125, 240, 0.22);
+}
+
+
+/* =====================================================
+   IDENTITY
+===================================================== */
+
+.resident-profile-identity h2 {
+    margin: 0;
+
+    font-size: 24px;
+
+    color: #24285f;
+}
+
+
+.resident-profile-identity p {
+    margin: 6px 0 0;
+
+    color: #477df2;
+
+    font-size: 13px;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   DETAILS
+===================================================== */
+
+.resident-profile-details {
+    padding: 22px 0;
+
+    display: grid;
+
+    grid-template-columns: repeat(3, 1fr);
+
+    gap: 16px 18px;
+}
+
+
+/* =====================================================
+   DETAIL CARD
+===================================================== */
+
+.resident-detail {
+    min-height: 82px;
+
+    padding: 15px 17px;
+
+    border-radius: 14px;
+
+    background: #f8fbfd;
+
+    border:
+            1px solid rgba(120, 125, 180, 0.10);
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 13px;
+}
+
+
+/* =====================================================
+   DETAIL ICON
+===================================================== */
+
+.resident-detail-icon {
+    width: 38px;
+    height: 38px;
+
+    flex-shrink: 0;
+
+    border-radius: 10px;
+
+    background: #edf5ff;
+
+    color: #477df2;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    font-size: 16px;
+
+    font-weight: 700;
+}
+
+
+/* =====================================================
+   DETAIL TEXT
+===================================================== */
+
+.resident-detail span {
+    display: block;
+
+    font-size: 9px;
+
+    letter-spacing: 1px;
+
+    font-weight: 800;
+
+    color: #8589b1;
+}
+
+
+.resident-detail strong {
+    display: block;
+
+    margin-top: 6px;
+
+    font-size: 13px;
+
+    color: #303462;
+
+    font-weight: 700;
+
+    word-break: break-word;
+}
+
+
+/* =====================================================
+   ACTIVE STATUS
+===================================================== */
+
+.resident-active-status {
+    display: flex !important;
+
+    align-items: center;
+
+    gap: 7px;
+
+    color: #24885a !important;
+}
+
+
+.resident-active-status i {
+    width: 7px;
+    height: 7px;
+
+    border-radius: 50%;
+
+    background: #35b875;
+
+    display: inline-block;
+}
+
+
+/* =====================================================
+   FOOTER
+===================================================== */
+
+.resident-profile-footer {
+    margin-top: auto;
+
+    min-height: 68px;
+
+    border-top:
+            1px solid rgba(120, 125, 180, 0.12);
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: space-between;
+}
+
+
+.resident-profile-footer > span {
+    color: #8589ad;
+
+    font-size: 11px;
+
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   CHANGE PASSWORD
+===================================================== */
+
+.resident-change-password-btn {
+    border:
+            1px solid rgba(71, 125, 242, 0.22);
+
+    background: white;
+
+    color: #477df2;
+
+    border-radius: 10px;
+
+    padding: 9px 17px;
+
+    font-size: 12px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.resident-change-password-btn:hover {
+    background: #f3f8ff;
+
+    transform: translateY(-1px);
+}
+
+
+/* =====================================================
+   CHANGE PASSWORD MODAL
+===================================================== */
+
+.resident-password-modal-overlay {
+    position: fixed !important;
+
+    inset: 0 !important;
+
+    width: 100vw !important;
+    height: 100vh !important;
+
+    background: rgba(20, 45, 65, 0.42);
+
+    display: flex !important;
+
+    align-items: center !important;
+    justify-content: center !important;
+
+    z-index: 99999 !important;
+
+    padding: 20px;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+
+/* =====================================================
+   MODAL BOX
+===================================================== */
+
+.resident-password-modal {
+    position: relative !important;
+
+    width: 420px !important;
+    max-width: calc(100vw - 40px) !important;
+
+    background: #ffffff;
+
+    border-radius: 14px;
+
+    box-shadow:
+            0 20px 55px rgba(20, 55, 80, 0.25);
+
+    overflow: hidden;
+
+    flex-shrink: 0;
+
+    z-index: 100000 !important;
+
+    animation: residentPasswordModalAppear 0.2s ease-out;
+}
+
+
+/* =====================================================
+   MODAL HEADER
+===================================================== */
+
+.resident-password-modal-header {
+    padding: 20px 22px;
+
+    display: flex;
+
+    align-items: flex-start;
+
+    justify-content: space-between;
+
+    border-bottom: 1px solid #edf2f5;
+}
+
+
+.resident-password-modal-header h2 {
+    margin: 0;
+
+    font-size: 18px;
+
+    color: #20265c;
+}
+
+
+.resident-password-modal-header p {
+    margin: 5px 0 0;
+
+    font-size: 11px;
+
+    color: #8a9baa;
+}
+
+
+/* =====================================================
+   CLOSE BUTTON
+===================================================== */
+
+.resident-password-modal-close {
+    width: 30px;
+    height: 30px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #f5f8fa;
+
+    color: #738595;
+
+    font-size: 21px;
+
+    line-height: 1;
+
+    cursor: pointer;
+
+    display: flex;
+
+    align-items: center;
+
+    justify-content: center;
+
+    transition: 0.2s;
+}
+
+
+.resident-password-modal-close:hover {
+    background: #eef5f8;
+
+    color: #20265c;
+}
+
+
+.resident-password-modal-close:disabled {
+    cursor: not-allowed;
+
+    opacity: 0.6;
+}
+
+
+/* =====================================================
+   MODAL BODY
+===================================================== */
+
+.resident-password-modal-body {
+    padding: 20px 22px 18px;
+}
+
+
+.resident-password-field {
+    margin-bottom: 15px;
+}
+
+
+.resident-password-field:last-of-type {
+    margin-bottom: 0;
+}
+
+
+.resident-password-field label {
+    display: block;
+
+    margin-bottom: 7px;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    color: #586f80;
+}
+
+
+.resident-password-field input {
+    width: 100%;
+
+    height: 40px;
+
+    padding: 0 12px;
+
+    border: 1px solid #dce7ed;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    background: #fbfdfe;
+
+    color: #26334a;
+
+    font-family: Inter, Arial, sans-serif;
+
+    font-size: 12px;
+
+    transition: 0.2s;
+}
+
+/* =====================================================
+   PASSWORD SHOW / HIDE
+===================================================== */
+
+.resident-password-input-wrapper {
+    position: relative;
+
+    width: 100%;
+}
+
+.resident-password-input-wrapper input {
+    padding-right: 45px;
+}
+
+.resident-password-toggle {
+    position: absolute;
+
+    top: 0;
+    right: 10px;
+
+    width: 30px;
+    height: 40px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    background: transparent;
+
+    padding: 0;
+    margin: 0;
+
+    font-size: 17px;
+
+    cursor: pointer;
+}
+
+.resident-password-toggle:hover {
+    opacity: 0.75;
+}
+
+.resident-password-toggle:focus {
+    outline: none;
+}
+
+
+.resident-password-field input::placeholder {
+    color: #a7b5be;
+}
+
+
+.resident-password-field input:focus {
+    border-color: #69c5ff;
+
+    background: #ffffff;
+
+    box-shadow:
+            0 0 0 3px rgba(105, 197, 255, 0.10);
+}
+
+
+/* =====================================================
+   MESSAGE
+===================================================== */
+
+.resident-password-message {
+    margin-top: 15px;
+
+    padding: 9px 11px;
+
+    border-radius: 8px;
+
+    font-size: 11px;
+
+    font-weight: 600;
+
+    line-height: 1.4;
+}
+
+
+.resident-password-message.success {
+    background: #eefaf4;
+
+    color: #218653;
+
+    border: 1px solid #d5f1e1;
+}
+
+
+.resident-password-message.error {
+    background: #fff3f3;
+
+    color: #c84d4d;
+
+    border: 1px solid #f5dada;
+}
+
+
+/* =====================================================
+   ACTION BUTTONS
+===================================================== */
+
+.resident-password-modal-actions {
+    padding: 14px 22px 18px;
+
+    display: flex;
+
+    justify-content: flex-end;
+
+    align-items: center;
+
+    gap: 9px;
+
+    border-top: 1px solid #edf2f5;
+}
+
+
+.resident-password-cancel-btn {
+    height: 37px;
+
+    padding: 0 15px;
+
+    border: 1px solid #dce7ed;
+
+    border-radius: 8px;
+
+    background: #ffffff;
+
+    color: #718493;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.resident-password-cancel-btn:hover {
+    background: #f7fafb;
+
+    color: #4d6270;
+}
+
+
+.resident-password-submit-btn {
+    height: 37px;
+
+    padding: 0 17px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #0c8fc6;
+
+    color: #ffffff;
+
+    font-size: 11px;
+
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+
+    box-shadow:
+            0 5px 14px rgba(12, 143, 198, 0.18);
+}
+
+
+.resident-password-submit-btn:hover {
+    background: #087eae;
+
+    transform: translateY(-1px);
+}
+
+
+.resident-password-submit-btn:disabled,
+.resident-password-cancel-btn:disabled {
+    cursor: not-allowed;
+
+    opacity: 0.6;
+
+    transform: none;
+}
+
+
+/* =====================================================
+   ANIMATION
+===================================================== */
+
+@keyframes residentPasswordModalAppear {
+
+    from {
+        opacity: 0;
+
+        transform: translateY(8px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* =====================================================
+   RESPONSIVE
+===================================================== */
+
+@media (max-width: 1100px) {
+
+    .resident-profile-main {
+        padding-right: 18px;
+    }
+
+    .resident-profile-card {
+        padding: 0 25px;
+    }
+
+    .resident-profile-details {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+
+@media (max-width: 800px) {
+
+    .resident-profile-page {
+        height: auto;
+        min-height: 100vh;
+        overflow: auto;
+        flex-direction: column;
+    }
+
+    .resident-profile-sidebar {
+        position: fixed;
+        width: 250px;
+    }
+
+    .resident-profile-main {
+        margin-left: 250px;
+        height: 100vh;
+        overflow-y: auto;
+    }
+
+    .resident-profile-header {
+        height: auto;
+        min-height: 105px;
+
+        align-items: flex-start;
+
+        gap: 15px;
+
+        flex-direction: column;
+    }
+
+    .resident-profile-card {
+        height: auto;
+        min-height: 0;
+
+        padding: 0 22px;
+    }
+
+    .resident-profile-main-info {
+        min-height: 125px;
+
+        align-items: center;
+
+        flex-wrap: wrap;
+    }
+
+    .resident-profile-details {
+        grid-template-columns: 1fr;
+    }
+
+    .resident-profile-footer {
+        padding: 16px 0;
+
+        gap: 15px;
+
+        flex-direction: column;
+
+        align-items: flex-start;
+    }
+}
+
+
+@media (max-width: 500px) {
+
+    .resident-large-avatar {
+        width: 72px;
+        height: 72px;
+
+        font-size: 26px;
+    }
+
+    .resident-profile-identity h2 {
+        font-size: 20px;
+    }
+
+    .resident-profile-main-info {
+        gap: 14px;
+    }
+
+
+    /* =====================================================
+       MOBILE MODAL
+    ===================================================== */
+
+    .resident-password-modal {
+        width: 100% !important;
+
+        max-width: 360px !important;
+    }
+
+    .resident-password-modal-header {
+        padding: 18px;
+    }
+
+    .resident-password-modal-body {
+        padding: 18px;
+    }
+
+    .resident-password-modal-actions {
+        padding: 13px 18px 16px;
+    }
+
+}

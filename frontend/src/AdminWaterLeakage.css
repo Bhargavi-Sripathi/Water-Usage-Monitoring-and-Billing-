@@ -1,0 +1,604 @@
+.admin-water-leakage-page {
+    padding: 28px 30px 40px;
+    background: #f7f9fc;
+    min-height: 100%;
+    color: #172033;
+}
+
+
+/* =========================================================
+   PAGE HEADER
+   ========================================================= */
+
+.water-leakage-page-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 26px;
+}
+
+
+
+.water-leakage-page-header h1 {
+    margin: 0;
+    font-size: 28px;
+    font-weight: 700;
+    color: #182230;
+}
+
+.water-leakage-page-header p {
+    margin: 7px 0 0;
+    color: #667085;
+    font-size: 14px;
+}
+
+.report-leakage-btn {
+    border: none;
+    border-radius: 8px;
+    background: #176b87;
+    color: #ffffff;
+    padding: 11px 17px;
+    font-size: 14px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    white-space: nowrap;
+    margin-left: auto;
+    transform: translateX(1px);
+
+}
+
+.report-leakage-btn:hover {
+    background: #125970;
+}
+
+.report-leakage-btn span {
+    font-size: 20px;
+    line-height: 1;
+}
+
+
+/* =========================================================
+   SUMMARY CARDS
+   ========================================================= */
+
+.leakage-summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.leakage-summary-card {
+    background: #ffffff;
+    border: 1px solid #e6eaf0;
+    border-radius: 10px;
+    padding: 20px 22px;
+    min-height: 82px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.summary-label {
+    color: #667085;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.leakage-summary-card strong {
+    color: #182230;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+
+/* =========================================================
+   REPORT SECTION
+   ========================================================= */
+
+.leakage-reports-section {
+    background: #ffffff;
+    border: 1px solid #e6eaf0;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.leakage-section-title {
+    padding: 20px 22px 16px;
+    font-size: 18px;
+    font-weight: 700;
+    color: #182230;
+}
+
+
+/* =========================================================
+   FILTERS
+   ========================================================= */
+
+.leakage-filter-row {
+    display: grid;
+    grid-template-columns: minmax(220px, 1fr) 170px 190px 170px;
+    gap: 12px;
+    padding: 0 22px 18px;
+}
+
+.leakage-filter-row input,
+.leakage-filter-row select {
+    height: 40px;
+    border: 1px solid #d9dee7;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #344054;
+    padding: 0 12px;
+    font-size: 13px;
+    outline: none;
+}
+
+.leakage-filter-row input:focus,
+.leakage-filter-row select:focus {
+    border-color: #176b87;
+    box-shadow: 0 0 0 2px rgba(23, 107, 135, 0.08);
+}
+
+
+/* =========================================================
+   TABLE
+   ========================================================= */
+
+.leakage-table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+.leakage-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 760px;
+}
+
+.leakage-table thead {
+    background: #f8fafc;
+}
+
+.leakage-table th {
+    text-align: left;
+    padding: 13px 18px;
+    border-top: 1px solid #edf0f4;
+    border-bottom: 1px solid #edf0f4;
+    color: #667085;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.leakage-table td {
+    padding: 15px 18px;
+    border-bottom: 1px solid #edf0f4;
+    color: #344054;
+    font-size: 13px;
+    vertical-align: middle;
+}
+
+.leakage-table tbody tr:hover {
+    background: #fafcff;
+}
+
+.leakage-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.leakage-id {
+    font-weight: 700;
+    color: #344054;
+}
+
+.leakage-view-btn {
+    border: none;
+    background: transparent;
+    color: #176b87;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    padding: 4px 0;
+}
+
+.leakage-view-btn:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================================
+   PRIORITY
+   ========================================================= */
+
+.leakage-priority {
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.priority-low {
+    color: #027a48;
+}
+
+.priority-medium {
+    color: #b54708;
+}
+
+.priority-high {
+    color: #c4320a;
+}
+
+.priority-urgent {
+    color: #b42318;
+}
+
+
+/* =========================================================
+   STATUS
+   ========================================================= */
+
+.leakage-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 9px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 700;
+}
+
+.status-open {
+    background: #fff4e5;
+    color: #b54708;
+}
+
+.status-in_progress {
+    background: #eef4ff;
+    color: #175cd3;
+}
+
+.status-resolved {
+    background: #ecfdf3;
+    color: #027a48;
+}
+
+
+/* =========================================================
+   EMPTY CELL
+   ========================================================= */
+
+.leakage-empty-cell {
+    text-align: center !important;
+    padding: 35px !important;
+    color: #667085 !important;
+}
+
+
+/* =========================================================
+   OVERLAY
+   ========================================================= */
+
+.water-leakage-overlay {
+    position: fixed;
+    inset: 0;
+    background: rgba(15, 23, 42, 0.42);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+    z-index: 1000;
+}
+
+
+/* =========================================================
+   MODAL
+   ========================================================= */
+
+.water-leakage-modal {
+    width: min(720px, 100%);
+    max-height: calc(100vh - 48px);
+    overflow-y: auto;
+    background: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 22px 60px rgba(15, 23, 42, 0.18);
+}
+
+.report-modal {
+    width: min(700px, 100%);
+}
+
+.details-modal {
+    width: min(650px, 100%);
+}
+
+.water-leakage-modal-header {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 22px 24px;
+    border-bottom: 1px solid #edf0f4;
+}
+
+.water-leakage-modal-header h2 {
+    margin: 0;
+    color: #182230;
+    font-size: 20px;
+    font-weight: 700;
+}
+
+.water-leakage-modal-header p {
+    margin: 6px 0 0;
+    color: #667085;
+    font-size: 13px;
+}
+
+.water-leakage-close-btn {
+    width: 34px;
+    height: 34px;
+    border: none;
+    background: transparent;
+    color: #667085;
+    font-size: 25px;
+    line-height: 1;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.water-leakage-close-btn:hover {
+    background: #f2f4f7;
+    color: #344054;
+}
+
+
+/* =========================================================
+   FORM
+   ========================================================= */
+
+.water-leakage-form-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+    padding: 24px;
+}
+
+.water-leakage-form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
+
+.water-leakage-form-group.full-width {
+    grid-column: 1 / -1;
+}
+
+.water-leakage-form-group label,
+.leakage-detail-section label {
+    color: #344054;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.water-leakage-form-group input,
+.water-leakage-form-group select,
+.water-leakage-form-group textarea,
+.leakage-detail-section select,
+.leakage-detail-section textarea {
+    width: 100%;
+    border: 1px solid #d9dee7;
+    border-radius: 7px;
+    background: #ffffff;
+    color: #344054;
+    padding: 10px 12px;
+    font-size: 13px;
+    font-family: inherit;
+    outline: none;
+    box-sizing: border-box;
+}
+
+.water-leakage-form-group textarea,
+.leakage-detail-section textarea {
+    resize: vertical;
+}
+
+.water-leakage-form-group input:focus,
+.water-leakage-form-group select:focus,
+.water-leakage-form-group textarea:focus,
+.leakage-detail-section select:focus,
+.leakage-detail-section textarea:focus {
+    border-color: #176b87;
+    box-shadow: 0 0 0 2px rgba(23, 107, 135, 0.08);
+}
+
+
+/* =========================================================
+   DETAILS
+   ========================================================= */
+
+.leakage-details-body {
+    padding: 24px;
+}
+
+.leakage-details-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 24px;
+    margin-bottom: 24px;
+}
+
+.detail-item {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.detail-item span {
+    color: #667085;
+    font-size: 12px;
+}
+
+.detail-item strong {
+    color: #182230;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.leakage-detail-section {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 18px;
+}
+
+.leakage-detail-box {
+    border: 1px solid #e4e7ec;
+    background: #f8fafc;
+    border-radius: 7px;
+    padding: 13px;
+    color: #475467;
+    font-size: 13px;
+    line-height: 1.6;
+    min-height: 42px;
+    box-sizing: border-box;
+}
+
+
+/* =========================================================
+   MODAL ACTIONS
+   ========================================================= */
+
+.water-leakage-modal-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 10px;
+    padding: 18px 24px;
+    border-top: 1px solid #edf0f4;
+}
+
+.water-leakage-action-right {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.water-leakage-cancel-btn,
+.water-leakage-save-btn,
+.water-leakage-delete-btn {
+    min-height: 40px;
+    border-radius: 7px;
+    padding: 0 16px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.water-leakage-cancel-btn {
+    border: 1px solid #d0d5dd;
+    background: #ffffff;
+    color: #344054;
+}
+
+.water-leakage-cancel-btn:hover {
+    background: #f8fafc;
+}
+
+.water-leakage-save-btn {
+    border: none;
+    background: #176b87;
+    color: #ffffff;
+}
+
+.water-leakage-save-btn:hover {
+    background: #125970;
+}
+
+.water-leakage-delete-btn {
+    border: 1px solid #fecdca;
+    background: #ffffff;
+    color: #b42318;
+    margin-right: auto;
+}
+
+.water-leakage-delete-btn:hover {
+    background: #fef3f2;
+}
+
+.water-leakage-cancel-btn:disabled,
+.water-leakage-save-btn:disabled,
+.water-leakage-delete-btn:disabled,
+.water-leakage-close-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+   ========================================================= */
+
+@media (max-width: 1050px) {
+
+    .leakage-summary-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .leakage-filter-row {
+        grid-template-columns: 1fr 1fr;
+    }
+
+}
+
+
+@media (max-width: 700px) {
+
+    .admin-water-leakage-page {
+        padding: 20px 16px 30px;
+    }
+
+    .water-leakage-page-header {
+        align-items: flex-start;
+        flex-direction: column;
+    }
+
+    .report-leakage-btn {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .leakage-summary-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .leakage-filter-row {
+        grid-template-columns: 1fr;
+    }
+
+    .water-leakage-form-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .water-leakage-form-group.full-width {
+        grid-column: auto;
+    }
+
+    .leakage-details-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .water-leakage-modal-actions {
+        flex-wrap: wrap;
+    }
+
+    .water-leakage-action-right {
+        width: 100%;
+        justify-content: flex-end;
+    }
+
+    .water-leakage-delete-btn {
+        margin-right: 0;
+    }
+
+}

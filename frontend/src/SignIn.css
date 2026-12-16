@@ -1,0 +1,687 @@
+/* =========================================
+   SIGN IN PAGE
+========================================= */
+
+.signin-page {
+    width: 100%;
+    height: 100vh;
+
+    background: #f5f9fc;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   MAIN CONTAINER
+========================================= */
+
+.signin-container {
+    width: 100%;
+    height: 100vh;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    overflow: hidden;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   LEFT INFORMATION SECTION
+========================================= */
+
+.signin-info {
+    height: 100vh;
+
+    background: #f5f9fc;
+
+    padding: 42px 8%;
+
+    display: flex;
+    flex-direction: column;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   BRAND
+========================================= */
+
+.signin-brand {
+    display: flex;
+    align-items: center;
+
+    gap: 16px;
+}
+
+
+.signin-brand-logo {
+    width: 64px;
+    height: 64px;
+
+    border-radius: 14px;
+
+    background: #0c8fc6;
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 32px;
+    font-weight: 800;
+
+    flex-shrink: 0;
+}
+
+
+.signin-brand h2 {
+    margin: 0 0 4px;
+
+    color: #173d57;
+
+    font-size: 28px;
+    font-weight: 750;
+}
+
+
+.signin-brand p {
+    margin: 0;
+
+    color: #58758d;
+
+    font-size: 14px;
+}
+
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.signin-info-content {
+    margin-top: 65px;
+}
+
+
+.signin-info-label {
+    color: #0c8fc6;
+
+    font-size: 12px;
+    font-weight: 800;
+
+    letter-spacing: 2.5px;
+
+    margin-bottom: 22px;
+}
+
+
+.signin-info-content h1 {
+    margin: 0 0 18px;
+
+    color: #173d57;
+
+    font-size: 43px;
+    font-weight: 750;
+
+    line-height: 1.12;
+
+    letter-spacing: -0.7px;
+}
+
+
+.signin-description {
+    max-width: 610px;
+
+    margin: 0;
+
+    color: #58758d;
+
+    font-size: 16px;
+
+    line-height: 1.55;
+}
+
+
+/* =========================================
+   FEATURE BOX
+========================================= */
+
+.signin-feature-box {
+    max-width: 600px;
+
+    margin-top: 28px;
+
+    padding: 21px 24px;
+
+    background: #e5f7fb;
+
+    border-radius: 15px;
+
+    display: flex;
+
+    align-items: center;
+
+    gap: 17px;
+
+    box-sizing: border-box;
+}
+
+
+.signin-check {
+    width: 50px;
+    height: 50px;
+
+    border-radius: 10px;
+
+    background: #0c8fc6;
+
+    color: white;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    font-size: 27px;
+
+    flex-shrink: 0;
+}
+
+
+.signin-feature-box h3 {
+    margin: 0 0 6px;
+
+    color: #173d57;
+
+    font-size: 17px;
+}
+
+
+.signin-feature-box p {
+    margin: 0;
+
+    color: #67869c;
+
+    font-size: 13px;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================
+   FEATURES LIST
+========================================= */
+
+.signin-features {
+    margin-top: 23px;
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 13px;
+
+    color: #52748c;
+
+    font-size: 14px;
+}
+
+
+.signin-features div {
+    line-height: 1.3;
+}
+
+
+/* =========================================
+   RIGHT SECTION
+========================================= */
+
+.signin-form-section {
+    height: 100vh;
+
+    background: #ffffff;
+
+    display: flex;
+
+    justify-content: center;
+    align-items: center;
+
+    padding: 30px 7%;
+
+    box-sizing: border-box;
+
+    overflow: hidden;
+}
+
+
+/* =========================================
+   LOGIN CARD
+========================================= */
+
+.signin-card {
+    width: 100%;
+    max-width: 470px;
+
+    background: #ffffff;
+
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   LOGIN LOGO
+========================================= */
+
+.signin-logo {
+    width: 58px;
+    height: 58px;
+
+    border-radius: 14px;
+
+    background: #0c8fc6;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    margin-bottom: 21px;
+
+    font-size: 25px;
+}
+
+
+/* =========================================
+   HEADING
+========================================= */
+
+.signin-card h1 {
+    margin: 0 0 7px;
+
+    color: #173d57;
+
+    font-size: 31px;
+    font-weight: 750;
+
+    line-height: 1.2;
+}
+
+
+.signin-subtitle {
+    margin: 0 0 21px;
+
+    color: #7b94a5;
+
+    font-size: 14px;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================
+   ROLE SWITCH
+========================================= */
+
+.signin-role-switch {
+    width: 100%;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    background: #edf5f8;
+
+    border-radius: 8px;
+
+    padding: 3px;
+
+    margin-bottom: 23px;
+
+    box-sizing: border-box;
+}
+
+
+.signin-role-switch button {
+    border: none;
+
+    background: transparent;
+
+    color: #49677d;
+
+    padding: 10px 8px;
+
+    border-radius: 6px;
+
+    font-size: 13px;
+    font-weight: 650;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+
+.signin-role-switch button.active {
+    background: white;
+
+    color: #173d57;
+
+    box-shadow:
+            0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+
+.signin-role-switch button:hover {
+    color: #0c8fc6;
+}
+
+
+/* =========================================
+   FORM
+========================================= */
+
+.signin-card form {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+}
+
+
+/* =========================================
+   LABEL
+========================================= */
+
+.signin-card label {
+    margin-bottom: 6px;
+
+    color: #173d57;
+
+    font-size: 13px;
+    font-weight: 650;
+}
+
+
+/* =========================================
+   INPUT
+========================================= */
+
+.signin-card input {
+    width: 100%;
+
+    height: 50px;
+
+    padding: 0 14px;
+
+    margin-bottom: 17px;
+
+    border: 1px solid #d7e4ea;
+
+    border-radius: 8px;
+
+    outline: none;
+
+    background: white;
+
+    color: #173d57;
+
+    font-size: 14px;
+
+    box-sizing: border-box;
+
+    transition:
+            border-color 0.2s ease,
+            box-shadow 0.2s ease;
+}
+
+
+.signin-card input::placeholder {
+    color: #91a4b0;
+}
+
+
+.signin-card input:focus {
+    border-color: #0c8fc6;
+
+    box-shadow:
+            0 0 0 3px rgba(12, 143, 198, 0.08);
+}
+
+
+/* =========================================
+   SIGN IN BUTTON
+========================================= */
+
+.signin-card form > button {
+    width: 100%;
+
+    height: 51px;
+
+    border: none;
+
+    border-radius: 8px;
+
+    background: #0c8fc6;
+
+    color: white;
+
+    font-size: 14px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    margin-top: 1px;
+
+    transition:
+            background 0.2s ease,
+            transform 0.1s ease;
+}
+
+.signin-card form > button:hover {
+    background: #087fb4;
+}
+
+.signin-card form > button:active {
+    transform: translateY(1px);
+}
+
+.signin-card form > button:disabled {
+    opacity: 0.7;
+
+    cursor: not-allowed;
+}
+
+
+/* =========================================
+   SUCCESS MESSAGE
+========================================= */
+
+.success-message {
+    text-align: center;
+
+    color: #198754;
+
+    font-size: 12px;
+
+    margin: 10px 0 0;
+}
+
+
+/* =========================================
+   ERROR MESSAGE
+========================================= */
+
+.error-message {
+    text-align: center;
+
+    color: #d9534f;
+
+    font-size: 12px;
+
+    margin: 10px 0 0;
+}
+
+
+/* =========================================
+   BACK HOME
+========================================= */
+
+.back-home {
+    display: block;
+
+    margin: 18px auto 0;
+
+    border: none;
+
+    background: transparent;
+
+    color: #61788b;
+
+    font-size: 13px;
+
+    cursor: pointer;
+
+    padding: 6px 10px;
+
+    text-align: center;
+}
+
+
+.back-home:hover {
+    color: #0c8fc6;
+}
+
+
+/* =========================================
+   PASSWORD SHOW / HIDE
+========================================= */
+
+.signin-password-wrapper {
+    position: relative;
+
+    width: 100%;
+}
+
+.signin-password-wrapper input {
+    padding-right: 48px;
+}
+
+.signin-password-toggle {
+    position: absolute;
+
+    top: 0;
+    right: 12px;
+
+    width: 32px;
+    height: 50px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: none;
+    background: transparent;
+
+    padding: 0;
+    margin: 0;
+
+    font-size: 18px;
+
+    cursor: pointer;
+}
+
+.signin-password-toggle:hover {
+    opacity: 0.75;
+}
+
+.signin-password-toggle:focus {
+    outline: none;
+}
+
+
+.signin-forgot-password {
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: -8px;
+    margin-bottom: 18px;
+}
+
+.signin-forgot-password button {
+    border: none;
+    background: transparent;
+    padding: 0;
+    color: #0b7fab;
+    font-size: 13px;
+    cursor: pointer;
+}
+
+.signin-forgot-password button:hover {
+    text-decoration: underline;
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .signin-page {
+        height: auto;
+        min-height: 100vh;
+
+        overflow-y: auto;
+    }
+
+    .signin-container {
+        height: auto;
+        min-height: 100vh;
+
+        grid-template-columns: 1fr;
+
+        overflow: visible;
+    }
+
+    .signin-info {
+        display: none;
+    }
+
+    .signin-form-section {
+        min-height: 100vh;
+        height: auto;
+
+        padding: 35px 20px;
+
+        overflow: visible;
+    }
+
+    .signin-card {
+        max-width: 480px;
+    }
+}
+
+
+@media (max-width: 480px) {
+
+    .signin-form-section {
+        padding: 25px 18px;
+    }
+
+    .signin-card h1 {
+        font-size: 27px;
+    }
+
+    .signin-logo {
+        width: 55px;
+        height: 55px;
+    }
+
+    .signin-role-switch button {
+        font-size: 12px;
+    }
+}
