@@ -1,0 +1,8 @@
+{
+  "communityId": 1,
+  "invoiceId": 1,
+  "amount": 3780.41,
+  "paymentMethod": "UPI",
+  "referenceNumber": "UPI-TEST-001",
+  "notes": "Full invoice payment"
+}

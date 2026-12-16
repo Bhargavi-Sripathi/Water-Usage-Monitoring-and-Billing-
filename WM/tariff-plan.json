@@ -1,0 +1,26 @@
+{
+  "communityId": 1,
+  "planName": "Standard Water Tariff",
+  "description": "Standard tiered water tariff for Green Valley Apartments",
+  "active": true,
+  "tiers": [
+    {
+      "tierNumber": 1,
+      "fromKl": 0,
+      "toKl": 10,
+      "ratePerKl": 20
+    },
+    {
+      "tierNumber": 2,
+      "fromKl": 10,
+      "toKl": 20,
+      "ratePerKl": 30
+    },
+    {
+      "tierNumber": 3,
+      "fromKl": 20,
+      "toKl": null,
+      "ratePerKl": 40
+    }
+  ]
+}

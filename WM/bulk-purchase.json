@@ -1,0 +1,11 @@
+{
+  "communityId": 1,
+  "billingCycleId": 1,
+  "purchaseType": "TANKER",
+  "purchaseDate": "2026-09-06",
+  "volumeLiters": 10000,
+  "unitCost": 0.05,
+  "supplierName": "ABC Water Suppliers",
+  "referenceNumber": "TANK-1001",
+  "notes": "Emergency tanker supply"
+}
